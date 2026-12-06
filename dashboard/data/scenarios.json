@@ -1,0 +1,42 @@
+[
+{
+"id": "continuity",
+"name": "Continuity",
+"nda_low": 300,
+"nda_high": 345,
+"probability": 45,
+"story": "The NDA's 2025–26 state wins carry into 2029. Bengal and Bihar add seats, UP holds after 2027, and a divided opposition can't repeat 2024's UP surge.",
+"needs": "BJP keeps UP in 2027; INDIA bloc stays split on leadership; growth stays near 7%",
+"means": "BJP may cross 272 alone; delimitation and One Nation One Election get pushed hard"
+},
+{
+"id": "allies",
+"name": "Allies decide",
+"nda_low": 272,
+"nda_high": 299,
+"probability": 20,
+"story": "A repeat of 2024: the NDA governs, but the TDP, JDU and Shinde Sena hold the balance and extract a price.",
+"needs": "BJP loses ground in UP or Maharashtra; southern states push back on delimitation",
+"means": "Coalition bargaining over portfolios, special status and the census; slower big-ticket reform"
+},
+{
+"id": "hung",
+"name": "Hung house",
+"nda_low": 230,
+"nda_high": 271,
+"probability": 25,
+"story": "The NDA falls short. An opposition coalition assembled after the results, with Congress, SP, TMC, DMK and others, tries to form government.",
+"needs": "SP-Congress win UP in 2027; jobs and exam leaks dominate; 'vote chori' sticks",
+"means": "Weeks of coalition talks; regional parties and the President's role become decisive"
+},
+{
+"id": "wave",
+"name": "Opposition wave",
+"nda_low": 170,
+"nda_high": 229,
+"probability": 10,
+"story": "A broad anti-incumbency swing after 15 years in power, like 2004's surprise.",
+"needs": "An economic shock; the opposition unites behind one face; Modi doesn't lead the campaign",
+"means": "A clear opposition-led government and a reset of the institutional fights of 2024–26"
+}
+]

@@ -17,4 +17,4 @@ Built from YouTube channels with the `youtube-channel-insights` skill (`.claude/
 
 ## Dashboard
 
-[India Politics 2016–2031](https://claude.ai/artifact/RiMg3KMBtabSGo72NJWPTL) covers the decade's events, where things stand in December 2026, the 2027–2031 calendar, outlook estimates, and The Lallantop's coverage. Its page source and data files are in `../dashboard/`. To update it, edit `dashboard/data/*` and re-upload the changed file to the dashboard.
+[India Politics 2016–2031](https://claude.ai/artifact/RiMg3KMBtabSGo72NJWPTL) has six tabs, each telling the story a different way: Today (snapshot), The decade (six chapters), Shifting map (then vs now), Ballot box (election scorecard), 2027–2031 (2029 scenarios, calendar, odds) and The Lallantop (media lens). Its page source and data files are in `../dashboard/`. To update it, edit `dashboard/data/*` and re-upload the changed file to the dashboard.
