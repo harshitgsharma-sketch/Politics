@@ -1,0 +1,146 @@
+[
+{
+"id": "uttar-pradesh-2027",
+"year": 2027,
+"question": "BJP keeps Uttar Pradesh",
+"probability": 65,
+"why": "Incumbent with a strong organisation; SP-Congress 'PDA' won 43 LS seats in 2024, so it is closer than 2022.",
+"watch": "SP-Congress seat deal; non-Yadav OBC and Dalit swing; caste census politics"
+},
+{
+"id": "punjab-2027",
+"year": 2027,
+"question": "AAP keeps Punjab",
+"probability": 35,
+"why": "Second-term anti-incumbency, Congress revival and Akali-BJP talks.",
+"watch": "Opinion polls in late 2026; drug and law-and-order issues"
+},
+{
+"id": "gujarat-2027",
+"year": 2027,
+"question": "BJP wins Gujarat for an 8th time",
+"probability": 90,
+"why": "Has won every poll since 1995; 156 of 182 in 2022.",
+"watch": "AAP's vote share"
+},
+{
+"id": "president-2027",
+"year": 2027,
+"question": "NDA's nominee becomes President",
+"probability": 90,
+"why": "NDA gains in Bengal, Bihar and Maharashtra widen its electoral-college lead.",
+"watch": "Whether TDP, JDU and BJD back the nominee"
+},
+{
+"id": "census-caste-data",
+"year": 2028,
+"question": "Caste census figures published before the 2029 polls",
+"probability": 50,
+"why": "Count is set for Feb-Mar 2027; caste tables have historically taken years to release.",
+"watch": "Census Commissioner's release schedule"
+},
+{
+"id": "karnataka-2028",
+"year": 2028,
+"question": "Congress keeps Karnataka",
+"probability": 35,
+"why": "Karnataka has not re-elected a ruling party since 1985.",
+"watch": "Shivakumar's handling of the Siddaramaiah camp"
+},
+{
+"id": "hindi-belt-2028",
+"year": 2028,
+"question": "BJP keeps at least 2 of MP, Rajasthan and Chhattisgarh",
+"probability": 70,
+"why": "Strong 2023 mandates; Rajasthan alternates every five years.",
+"watch": "Rajasthan anti-incumbency"
+},
+{
+"id": "delimitation-2029",
+"year": 2029,
+"question": "2029 Lok Sabha poll held on newly delimited seats",
+"probability": 40,
+"why": "The law has passed, but the commission needs census data from 2027 and has a short window.",
+"watch": "Delimitation Commission notification; southern states' pushback"
+},
+{
+"id": "womens-quota-2029",
+"year": 2029,
+"question": "33% women's reservation in force for 2029",
+"probability": 35,
+"why": "Tied to delimitation by the 2023 Act.",
+"watch": "Same as delimitation"
+},
+{
+"id": "nda-2029",
+"year": 2029,
+"question": "NDA retains power in 2029",
+"probability": 65,
+"why": "Wins in 2025-26 state polls and a fragmented opposition; 2024 showed limits.",
+"watch": "Unemployment, exam leaks, INDIA bloc unity, EC credibility"
+},
+{
+"id": "bjp-majority-2029",
+"year": 2029,
+"question": "BJP wins 272+ on its own",
+"probability": 35,
+"why": "Fell to 240 in 2024; Bengal and Bihar gains help; UP is the swing.",
+"watch": "UP 2027 result"
+},
+{
+"id": "modi-face-2029",
+"year": 2029,
+"question": "Modi leads the 2029 campaign as PM candidate",
+"probability": 75,
+"why": "No succession signal yet; he will be 78.",
+"watch": "Party presidency, health, RSS signals"
+},
+{
+"id": "onoe-2029",
+"year": 2029,
+"question": "One Nation One Election passes Parliament",
+"probability": 25,
+"why": "Needs two-thirds in both houses; the delimitation vote failed once before passing.",
+"watch": "JPC report in the Winter Session"
+},
+{
+"id": "bihar-2030",
+"year": 2030,
+"question": "NDA keeps Bihar",
+"probability": 55,
+"why": "First election without Nitish Kumar at the top.",
+"watch": "Samrat Choudhary's record; PK's Jan Suraaj growth"
+},
+{
+"id": "pk-2030",
+"year": 2030,
+"question": "Jan Suraaj wins 15+ seats in Bihar",
+"probability": 30,
+"why": "Won zero in 2025 but took Bankipur in 2026.",
+"watch": "By-poll and panchayat results"
+},
+{
+"id": "bengal-2031",
+"year": 2031,
+"question": "BJP keeps West Bengal",
+"probability": 55,
+"why": "First BJP term; TMC still has a 40% vote base.",
+"watch": "TMC defections; Mamata's succession"
+},
+{
+"id": "tamil-nadu-2031",
+"year": 2031,
+"question": "TVK keeps Tamil Nadu",
+"probability": 45,
+"why": "Coalition government, a first for the state; the DMK is regrouping.",
+"watch": "Coalition stability; local body polls"
+},
+{
+"id": "growth-2031",
+"year": 2031,
+"question": "Real GDP averages 6.5%+ from FY27 to FY31",
+"probability": 65,
+"why": "FY26 grew 7.7%; tariff and global risks.",
+"watch": "US trade deal; private investment"
+}
+]

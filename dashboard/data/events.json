@@ -1,0 +1,370 @@
+[
+{
+"date": "2016-09-29",
+"category": "Security",
+"title": "Surgical strikes across the LoC",
+"detail": "Army strikes launch pads after the Uri attack.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2016-11-08",
+"category": "Economy",
+"title": "Demonetisation",
+"detail": "₹500 and ₹1,000 notes withdrawn overnight.",
+"impact": 3,
+"source": "public record"
+},
+{
+"date": "2017-03-11",
+"category": "Election",
+"title": "BJP sweeps Uttar Pradesh",
+"detail": "312 of 403 seats; Yogi Adityanath becomes CM.",
+"impact": 3,
+"source": "ECI"
+},
+{
+"date": "2017-07-01",
+"category": "Economy",
+"title": "GST launched",
+"detail": "One national goods and services tax replaces state and central levies.",
+"impact": 3,
+"source": "public record"
+},
+{
+"date": "2018-09-06",
+"category": "Courts",
+"title": "Section 377 read down",
+"detail": "Supreme Court decriminalises same-sex relations.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2018-12-11",
+"category": "Election",
+"title": "Congress wins Hindi-belt trio",
+"detail": "Rajasthan, Madhya Pradesh and Chhattisgarh go to Congress.",
+"impact": 2,
+"source": "ECI"
+},
+{
+"date": "2019-02-26",
+"category": "Security",
+"title": "Pulwama attack and Balakot strikes",
+"detail": "40 CRPF personnel killed on 14 Feb; IAF strikes Balakot on 26 Feb.",
+"impact": 3,
+"source": "public record"
+},
+{
+"date": "2019-05-23",
+"category": "Election",
+"title": "BJP wins 303 Lok Sabha seats",
+"detail": "NDA 353; BJP's first back-to-back majority.",
+"impact": 3,
+"source": "ECI"
+},
+{
+"date": "2019-08-05",
+"category": "Institutions",
+"title": "Article 370 abrogated",
+"detail": "J&K loses special status and is split into two union territories.",
+"impact": 3,
+"source": "public record"
+},
+{
+"date": "2019-11-09",
+"category": "Courts",
+"title": "Ayodhya verdict",
+"detail": "Supreme Court awards the disputed site for a Ram temple.",
+"impact": 3,
+"source": "public record"
+},
+{
+"date": "2019-12-11",
+"category": "Society",
+"title": "CAA passed, nationwide protests",
+"detail": "Citizenship (Amendment) Act; protests and Delhi riots follow in early 2020.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2020-03-24",
+"category": "Society",
+"title": "Covid-19 national lockdown",
+"detail": "Migrant exodus; economy contracts 5.8% in FY21.",
+"impact": 3,
+"source": "public record"
+},
+{
+"date": "2020-06-15",
+"category": "Security",
+"title": "Galwan clash with China",
+"detail": "20 Indian soldiers killed in eastern Ladakh.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2020-09-27",
+"category": "Society",
+"title": "Farm laws and the farmers' protest",
+"detail": "Year-long sit-in at Delhi's borders; laws repealed on 19 Nov 2021.",
+"impact": 3,
+"source": "public record"
+},
+{
+"date": "2021-05-02",
+"category": "Election",
+"title": "Mamata holds Bengal",
+"detail": "TMC 213, BJP 77 despite an all-out BJP campaign.",
+"impact": 2,
+"source": "ECI"
+},
+{
+"date": "2022-03-10",
+"category": "Election",
+"title": "BJP keeps UP, AAP takes Punjab",
+"detail": "BJP 255 in UP; AAP wins 92 of 117 in Punjab.",
+"impact": 2,
+"source": "ECI"
+},
+{
+"date": "2022-06-30",
+"category": "Election",
+"title": "Shiv Sena splits, Shinde becomes CM",
+"detail": "Maharashtra government falls; NCP splits a year later.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2022-09-07",
+"category": "Society",
+"title": "Bharat Jodo Yatra",
+"detail": "Rahul Gandhi's 4,000 km march from Kanyakumari to Kashmir.",
+"impact": 1,
+"source": "public record"
+},
+{
+"date": "2023-05-03",
+"category": "Society",
+"title": "Manipur violence begins",
+"detail": "Meitei-Kuki clashes; over 250 killed, President's rule in 2025.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2023-05-13",
+"category": "Election",
+"title": "Congress wins Karnataka",
+"detail": "135 of 224 seats.",
+"impact": 1,
+"source": "ECI"
+},
+{
+"date": "2023-09-21",
+"category": "Institutions",
+"title": "Women's reservation law passed",
+"detail": "33% of Lok Sabha and assembly seats, effective after census and delimitation.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2023-12-03",
+"category": "Election",
+"title": "BJP wins MP, Rajasthan, Chhattisgarh",
+"detail": "Congress takes Telangana.",
+"impact": 2,
+"source": "ECI"
+},
+{
+"date": "2024-01-22",
+"category": "Society",
+"title": "Ram temple consecrated in Ayodhya",
+"detail": "PM Modi leads the ceremony.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2024-02-15",
+"category": "Courts",
+"title": "Electoral bonds struck down",
+"detail": "Supreme Court rules the scheme unconstitutional.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2024-06-04",
+"category": "Election",
+"title": "BJP falls to 240, NDA governs",
+"detail": "NDA 293; Modi's third term depends on TDP and JDU; INDIA bloc 234.",
+"impact": 3,
+"source": "ECI"
+},
+{
+"date": "2024-10-08",
+"category": "Election",
+"title": "BJP third term in Haryana",
+"detail": "Defies exit polls; National Conference wins J&K.",
+"impact": 1,
+"source": "ECI"
+},
+{
+"date": "2024-11-23",
+"category": "Election",
+"title": "Mahayuti sweeps Maharashtra",
+"detail": "235 of 288; JMM keeps Jharkhand.",
+"impact": 2,
+"source": "ECI"
+},
+{
+"date": "2024-12-17",
+"category": "Institutions",
+"title": "One Nation One Election bill introduced",
+"detail": "129th Amendment sent to a Joint Parliamentary Committee; still pending.",
+"impact": 1,
+"source": "public record"
+},
+{
+"date": "2025-02-08",
+"category": "Election",
+"title": "BJP wins Delhi after 27 years",
+"detail": "48 of 70; Kejriwal loses his seat.",
+"impact": 2,
+"source": "ECI"
+},
+{
+"date": "2025-04-04",
+"category": "Institutions",
+"title": "Waqf (Amendment) Act passed",
+"detail": "Overhaul of Muslim endowment boards; challenged in court.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2025-04-30",
+"category": "Institutions",
+"title": "Caste count added to the census",
+"detail": "First caste enumeration since 1931, in Census 2027.",
+"impact": 3,
+"source": "public record"
+},
+{
+"date": "2025-05-07",
+"category": "Security",
+"title": "Pahalgam attack and Operation Sindoor",
+"detail": "26 killed on 22 Apr; India strikes Pakistan on 7 May; ceasefire 10 May.",
+"impact": 3,
+"source": "public record"
+},
+{
+"date": "2025-07-21",
+"category": "Institutions",
+"title": "Vice-President Dhankhar resigns",
+"detail": "C. P. Radhakrishnan elected on 9 Sep 2025.",
+"impact": 1,
+"source": "public record"
+},
+{
+"date": "2025-08-17",
+"category": "Institutions",
+"title": "SIR and the 'vote chori' fight",
+"detail": "Bihar roll revision removes 65 lakh names; opposition alleges vote theft.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2025-08-27",
+"category": "Economy",
+"title": "US imposes 50% tariffs on India",
+"detail": "Over Russian oil purchases; trade talks follow.",
+"impact": 2,
+"source": "public record"
+},
+{
+"date": "2025-11-14",
+"category": "Election",
+"title": "NDA sweeps Bihar",
+"detail": "202 of 243; Mahagathbandhan 34; Jan Suraaj wins none.",
+"impact": 2,
+"source": "ECI via Deccan Herald"
+},
+{
+"date": "2026-01-05",
+"category": "Media",
+"title": "Saurabh Dwivedi leaves The Lallantop",
+"detail": "Founder-editor exits after 12 years; Kuldeep Mishra takes over.",
+"impact": 1,
+"source": "BW Marketing World"
+},
+{
+"date": "2026-04-15",
+"category": "Election",
+"title": "Bihar gets its first BJP chief minister",
+"detail": "Nitish Kumar steps down; Samrat Choudhary becomes CM.",
+"impact": 2,
+"source": "Wikipedia"
+},
+{
+"date": "2026-04-17",
+"category": "Institutions",
+"title": "Delimitation amendment fails",
+"detail": "131st Amendment gets 298-230, short of two-thirds.",
+"impact": 2,
+"source": "Wikipedia"
+},
+{
+"date": "2026-05-04",
+"category": "Election",
+"title": "BJP wins Bengal; Vijay wins Tamil Nadu",
+"detail": "BJP ~207 of 294; TVK 108 in TN; UDF wins Kerala; BJP keeps Assam.",
+"impact": 3,
+"source": "Wikipedia, BOOM"
+},
+{
+"date": "2026-06-03",
+"category": "Election",
+"title": "D. K. Shivakumar becomes Karnataka CM",
+"detail": "Siddaramaiah resigns under a rotation deal.",
+"impact": 1,
+"source": "Business Standard"
+},
+{
+"date": "2026-06-05",
+"category": "Economy",
+"title": "GDP grows 7.7% in FY26",
+"detail": "Fastest in two years, on the new 2022-23 base.",
+"impact": 1,
+"source": "MoSPI"
+},
+{
+"date": "2026-07-25",
+"category": "Institutions",
+"title": "Education minister resigns over NEET leak",
+"detail": "Dharmendra Pradhan quits after 'Cockroach Janta Party' youth protests.",
+"impact": 2,
+"source": "CNN"
+},
+{
+"date": "2026-08-03",
+"category": "Election",
+"title": "Prashant Kishor wins Bankipur",
+"detail": "Ends BJP's hold since 1995; his first win.",
+"impact": 1,
+"source": "Business Standard"
+},
+{
+"date": "2026-10-12",
+"category": "Institutions",
+"title": "Opposition marches against the CEC",
+"detail": "INDIA bloc seeks Gyanesh Kumar's removal; Supreme Court plea pending.",
+"impact": 2,
+"source": "SC Observer"
+},
+{
+"date": "2026-12-01",
+"category": "Institutions",
+"title": "Delimitation bill passes Lok Sabha",
+"detail": "363-166; Rajya Sabha passes it 177-65 on 3 Dec.",
+"impact": 3,
+"source": "ThePrint"
+}
+]

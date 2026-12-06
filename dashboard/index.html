@@ -1,0 +1,561 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .ip { display: flex; flex-direction: column; gap: var(--cds-gap-xl); max-width: 1180px; margin: 0 auto; }
+  .ip h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .ip h2 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-heading); margin: 0; text-wrap: balance; }
+  .ip h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .ip-head { display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .ip-lede { margin: 0; max-width: 68ch; color: var(--color-fg); line-height: 1.55; }
+  .ip-note { margin: 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.5; max-width: 80ch; }
+  .ip-nav { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); }
+  .ip-nav a { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-decoration: none; border: 1px solid var(--color-border-line); border-radius: 999px; padding: 4px 10px; }
+  .ip-nav a:hover, .ip-nav a:focus-visible { color: var(--color-fg); border-color: var(--color-fg-muted); }
+  .ip-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--cds-gap-md); }
+  .ip-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-xs); min-width: 0; }
+  .ip-k { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); letter-spacing: .02em; }
+  .ip-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.1; min-height: 1.1em; }
+  .ip-of { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); color: var(--color-fg-muted); }
+  .ip-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .ip-section { display: flex; flex-direction: column; gap: var(--cds-gap-md); scroll-margin-top: 16px; }
+  .ip-section > header { display: flex; flex-direction: column; gap: var(--cds-gap-xs); }
+  .ip-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-md); }
+  .ip-chart { position: relative; min-height: 220px; width: 100%; }
+  .ip-chart svg { display: block; width: 100%; overflow: visible; }
+  .ip-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .ip-chart .ip-val { fill: var(--color-fg); font-variant-numeric: tabular-nums; }
+  .ip-chart .ip-lane { fill: var(--color-fg-muted); }
+  .ip-chart .domain, .ip-chart .tick line { stroke: var(--cds-chart-axis); }
+  .ip-chips { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); }
+  .ip-chip { font: inherit; font-size: var(--cds-font-size-caption); background: transparent; color: var(--color-fg-muted); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 4px 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .ip-chip[aria-pressed="true"] { color: var(--color-fg); border-color: var(--color-fg); }
+  .ip-chip:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+  .ip-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+  .ip-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .ip-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .ip-tip { position: absolute; pointer-events: none; z-index: 5; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); max-width: 260px; line-height: 1.45; color: var(--color-fg); }
+  .ip-tip b { display: block; font-weight: var(--cds-font-weight-medium); }
+  .ip-tip small { color: var(--cds-text-secondary); display: block; }
+  .ip-scroll { overflow: auto; max-height: 420px; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+  .ip-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
+  .ip-table th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: 8px 10px; border-bottom: 1px solid var(--color-border-line); position: sticky; top: 0; background: var(--color-bg); white-space: nowrap; }
+  .ip-table td { padding: 8px 10px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; line-height: 1.45; }
+  .ip-table td.ip-num { font-variant-numeric: tabular-nums; text-align: right; }
+  .ip-table th.ip-num { text-align: right; }
+  .ip-table td.ip-nowrap { white-space: nowrap; }
+  .ip-bloc { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .ip-years { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--cds-gap-md); }
+  .ip-year { display: flex; flex-direction: column; gap: var(--cds-gap-sm); border-top: 2px solid var(--color-fg); padding-top: var(--cds-pad-sm); min-width: 0; }
+  .ip-year h3 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-heading); }
+  .ip-ev { display: flex; flex-direction: column; gap: 2px; font-size: var(--cds-font-size-caption); line-height: 1.45; }
+  .ip-ev .ip-when { color: var(--color-fg-muted); letter-spacing: .03em; text-transform: uppercase; font-size: 11px; }
+  .ip-ev .ip-kind { color: var(--color-fg-muted); }
+  .ip-odds { display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+  .ip-oddyear { display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .ip-oddyear > h3 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-heading); }
+  .ip-odd { display: grid; grid-template-columns: minmax(0, 1fr) minmax(120px, 220px) 3.2em; gap: 4px var(--cds-gap-md); align-items: center; padding-block: 6px; border-bottom: 1px solid var(--color-border-line); }
+  .ip-odd .ip-q { font-size: var(--cds-font-size-body); min-width: 0; }
+  .ip-odd .ip-why { grid-column: 1 / -1; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.45; }
+  .ip-track { position: relative; height: 10px; background: var(--cds-chart-grid); border-radius: 5px; overflow: hidden; }
+  .ip-fill { position: absolute; inset: 0 auto 0 0; border-radius: 5px; }
+  .ip-half { position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: var(--cds-chart-reference); }
+  .ip-pct { font-variant-numeric: tabular-nums; text-align: right; font-weight: var(--cds-font-weight-medium); }
+  .ip-cov { display: grid; grid-template-columns: minmax(90px, 170px) minmax(0, 1fr) auto; gap: 6px var(--cds-gap-md); align-items: center; font-size: var(--cds-font-size-caption); }
+  .ip-cov .ip-bar { height: 12px; border-radius: 3px; }
+  .ip-cov .ip-meta { color: var(--color-fg-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ip-fail { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+  .ip details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.55; }
+  .ip details summary { cursor: pointer; color: var(--color-fg); }
+  .ip details ul { padding-left: 1.2em; margin: 8px 0; }
+  @media (max-width: 520px) {
+    .ip-odd { grid-template-columns: minmax(0, 1fr) 3.2em; }
+    .ip-odd .ip-track { grid-column: 1 / -1; grid-row: 2; }
+    .ip-cov { grid-template-columns: minmax(80px, 120px) minmax(0, 1fr); }
+    .ip-cov .ip-meta { grid-column: 2; }
+  }
+  @media print { .ip-scroll { max-height: none; overflow: visible; } .ip-nav { display: none; } }
+</style>
+
+<div class="ip">
+  <header class="ip-head" id="top">
+    <h1>India Politics 2016–2031</h1>
+    <p class="ip-lede">After its 2025–26 state wins, the BJP-led NDA runs states holding <b data-draw="lede-nda" data-source="bloc_seats" data-field="ls_seats" data-where="bloc=NDA">—</b> of the Lok Sabha's 543 seats, even though the BJP's own Lok Sabha tally fell to <b data-draw="lede-bjp" data-source="lok_sabha" data-field="bjp_seats" data-where="year=2024">—</b> in 2024. The next big test is Uttar Pradesh in early 2027, followed by the 2029 general election, which may be the first fought on redrawn seats.</p>
+    <p class="ip-note">As of 6 December 2026. Events and figures were compiled from public records, with 2026 items checked against news reports. The outlook percentages are Claude's judgment, not polls or betting odds.</p>
+    <nav class="ip-nav" aria-label="Sections">
+      <a href="#decade">The decade</a>
+      <a href="#today">Where things stand</a>
+      <a href="#next">The next five years</a>
+      <a href="#lens">Through The Lallantop</a>
+    </nav>
+  </header>
+
+  <section class="ip-tiles" id="tiles" aria-label="Headline figures">
+    <div class="ip-card" id="tile-nda">
+      <div class="ip-k">NDA seats in the Lok Sabha</div>
+      <div class="ip-big dash-skeleton" data-draw="tile-nda" data-source="lok_sabha" data-field="nda_seats" data-where="year=2024"></div>
+      <div class="ip-sub">Majority is 272 · elected June 2024</div>
+    </div>
+    <div class="ip-card" id="tile-bjp">
+      <div class="ip-k">BJP seats in the Lok Sabha</div>
+      <div class="ip-big dash-skeleton" data-draw="tile-bjp" data-source="lok_sabha" data-field="bjp_seats" data-where="year=2024"></div>
+      <div class="ip-sub"><span data-draw="tile-bjp-change" data-source="bjp_change">—</span> seats since 2019</div>
+    </div>
+    <div class="ip-card" id="tile-states">
+      <div class="ip-k">Large states run by the NDA</div>
+      <div class="ip-big"><span class="dash-skeleton" data-draw="tile-states" data-source="bloc_seats" data-field="states" data-where="bloc=NDA"></span><span class="ip-of"> of <span data-draw="tile-states-all" data-source="state_count">—</span></span></div>
+      <div class="ip-sub">States and UTs with 4 or more Lok Sabha seats</div>
+    </div>
+    <div class="ip-card" id="tile-gdp">
+      <div class="ip-k">Real GDP growth, FY26</div>
+      <div class="ip-big dash-skeleton" data-draw="tile-gdp" data-source="gdp" data-field="real_gdp_growth" data-where="label=FY26"></div>
+      <div class="ip-sub">Provisional estimate, released June 2026</div>
+    </div>
+  </section>
+
+  <section class="ip-section" id="decade">
+    <header>
+      <h2>The decade, 2016–2026</h2>
+      <p class="ip-note">Each dot is an event, and bigger dots had more national impact. Point at or tap a dot for details, or pick an area to filter.</p>
+    </header>
+    <div class="ip-chips" id="event-filter" role="group" aria-label="Filter events by area">
+      <button type="button" class="ip-chip" data-cat="all" aria-pressed="true">All areas</button>
+      <button type="button" class="ip-chip" data-cat="Election" aria-pressed="false"><i class="ip-dot" data-swatch="0"></i>Elections</button>
+      <button type="button" class="ip-chip" data-cat="Institutions" aria-pressed="false"><i class="ip-dot" data-swatch="1"></i>Institutions</button>
+      <button type="button" class="ip-chip" data-cat="Security" aria-pressed="false"><i class="ip-dot" data-swatch="2"></i>Security</button>
+      <button type="button" class="ip-chip" data-cat="Economy" aria-pressed="false"><i class="ip-dot" data-swatch="3"></i>Economy</button>
+      <button type="button" class="ip-chip" data-cat="Courts" aria-pressed="false"><i class="ip-dot" data-swatch="4"></i>Courts</button>
+      <button type="button" class="ip-chip" data-cat="Society" aria-pressed="false"><i class="ip-dot" data-swatch="5"></i>Society</button>
+      <button type="button" class="ip-chip" data-cat="Media" aria-pressed="false"><i class="ip-dot" data-swatch="6"></i>Media</button>
+    </div>
+    <div class="ip-card" id="timeline-card">
+      <div class="ip-chart" data-draw="timeline" data-source="events" style="min-height: 280px"></div>
+    </div>
+    <div class="ip-scroll" id="event-table">
+      <table class="ip-table" data-source="events" data-row-key="title">
+        <thead><tr><th data-field="date">Date</th><th data-field="category">Area</th><th data-field="title">Event</th><th data-field="detail">What happened</th><th data-field="source">Source</th></tr></thead>
+        <tbody data-draw="event-rows"></tbody>
+      </table>
+    </div>
+    <div class="ip-two">
+      <div class="ip-card" id="ls-card">
+        <h3>Lok Sabha seats won</h3>
+        <div class="ip-legend"><span><i class="ip-dot" data-swatch="0"></i>BJP</span><span><i class="ip-dot" data-swatch="1"></i>Congress</span><span>Dashed line: majority (272)</span></div>
+        <div class="ip-chart" data-draw="ls-chart" data-source="lok_sabha"></div>
+        <p class="ip-note">BJP vote share went from 31.3% to 37.4% to 36.6%. In 2024 the BJP lost seats but kept most of its votes; the INDIA bloc won 234.</p>
+      </div>
+      <div class="ip-card" id="gdp-card">
+        <h3>Real GDP growth by fiscal year</h3>
+        <div class="ip-chart" data-draw="gdp-chart" data-source="gdp"></div>
+        <p class="ip-note">The series switches to the new 2022-23 base year from FY25, so years on either side of the dashed line aren't strictly comparable.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ip-section" id="today">
+    <header>
+      <h2>Where things stand, December 2026</h2>
+      <p class="ip-note">Each box is a state, sized by its Lok Sabha seats and colored by the alliance that runs it. Tamil Nadu is under TVK, with Congress in the government; Punjab is under AAP, which left the INDIA bloc.</p>
+    </header>
+    <div class="ip-legend" data-draw="bloc-legend" data-source="bloc_seats"></div>
+    <div class="ip-card" id="treemap-card">
+      <div class="ip-chart" data-draw="treemap" data-source="states bloc_seats" style="min-height: 380px"></div>
+    </div>
+    <div class="ip-scroll" id="state-table">
+      <table class="ip-table" data-source="states" data-row-key="state">
+        <thead><tr><th data-field="state">State</th><th data-field="cm">Chief minister</th><th data-field="party">Party</th><th data-field="bloc">Bloc</th><th data-field="since" class="ip-num">CM since</th><th data-field="next_election" class="ip-num">Next poll</th><th data-field="ls_seats" class="ip-num">LS seats</th></tr></thead>
+        <tbody data-draw="state-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ip-section" id="next">
+    <header>
+      <h2>The next five years, 2027–2031</h2>
+      <p class="ip-note">Dates are expected windows based on when each term ends. The Election Commission hasn't announced them yet.</p>
+    </header>
+    <div class="ip-years" data-draw="calendar" data-source="calendar"></div>
+    <header>
+      <h3>What could happen, and how likely</h3>
+      <p class="ip-note">These are Claude's estimates as of 6 December 2026, from the record above. They aren't polls or betting odds. The line in each bar marks 50%. Under each question: why the estimate sits there, and what to watch.</p>
+    </header>
+    <div class="ip-odds" data-draw="outlook" data-source="outlook"></div>
+  </section>
+
+  <section class="ip-section" id="lens">
+    <header>
+      <h2>Through The Lallantop</h2>
+      <p class="ip-note">How often each figure appears in The Lallantop's video titles, and the median views of those videos. Counted from 3,121 videos found through 150 searches of the channel in December 2026. It's a relevance-ranked sample, not every upload.</p>
+    </header>
+    <div class="ip-card" id="coverage-card">
+      <div class="ip-cov" data-draw="coverage" data-source="coverage"></div>
+    </div>
+  </section>
+
+  <details id="method">
+    <summary>How this page was put together</summary>
+    <ul>
+      <li>Election results come from the Election Commission of India as reported. 2026 state results were checked against Wikipedia, BOOM and press reports, which differ by a few seats in West Bengal (206–210).</li>
+      <li>Chief ministers were checked against November 2026 listings and news of the 2026 changes: Bihar (April), Tamil Nadu, Kerala and West Bengal (May), Karnataka (June).</li>
+      <li>GDP figures are MoSPI estimates. FY23 and FY24 are revised figures on the old base; FY25 and FY26 use the 2022-23 base.</li>
+      <li>The outlook is a judgment call. Treat each percentage as "how surprised should I be", and revisit it after each signpost.</li>
+      <li>The Lallantop figures come from the channel study in this repo (knowledge/channels/TheLallantop.md).</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+  const lsRow = (rows, y) => rows.find((r) => String(r.year) === y);
+  dash.calc('bloc_seats', {
+    inputs: ['states'],
+    title: 'Lok Sabha seats by ruling bloc',
+    description: 'Adds up the Lok Sabha seats of the states each alliance runs.',
+    fn: (states) => ['NDA', 'INDIA', 'Other'].map((bloc) => {
+      const mine = states.filter((s) => s.bloc === bloc);
+      return { bloc, ls_seats: mine.reduce((t, s) => t + Number(s.ls_seats), 0), states: mine.length };
+    }),
+  });
+  dash.calc('state_count', {
+    inputs: ['states'],
+    title: 'States counted',
+    description: 'Number of states and UTs in the table.',
+    fn: (states) => states.length,
+  });
+  dash.calc('bjp_change', {
+    inputs: ['lok_sabha'],
+    title: 'BJP seat change, 2019 to 2024',
+    description: 'BJP Lok Sabha seats in 2024 minus 2019.',
+    fn: (lokSabha) => {
+      const a = lokSabha.find((r) => String(r.year) === '2024');
+      const b = lokSabha.find((r) => String(r.year) === '2019');
+      return a && b ? Number(a.bjp_seats) - Number(b.bjp_seats) : null;
+    },
+  });
+
+  window.ipCat = 'all';
+  window.ipCats = ['Election', 'Institutions', 'Security', 'Economy', 'Courts', 'Society', 'Media'];
+  window.ipBlocs = ['NDA', 'INDIA', 'Other'];
+
+  // Returns the rows of each id, or null after drawing a placeholder / failure note.
+  window.ipGet = (el, ...ids) => {
+    const ds = ids.map((id) => dash.data(id));
+    if (ds.some((d) => d.status === 'loading')) return null;
+    el.classList.remove('dash-skeleton');
+    const bad = ds.find((d) => d.status !== 'ok');
+    if (bad) {
+      const msg = bad.status === 'error' ? 'This part didn’t load.' : '—';
+      if (el.tagName === 'TBODY') {
+        const tr = document.createElement('tr'); const td = document.createElement('td');
+        td.colSpan = 7; td.textContent = msg; td.className = bad.status === 'error' ? 'ip-fail' : '';
+        tr.append(td); el.replaceChildren(tr);
+      } else { el.textContent = msg; if (bad.status === 'error') el.classList.add('ip-fail'); }
+      return null;
+    }
+    el.classList.remove('ip-fail');
+    return ds.map((d) => d.data);
+  };
+
+  window.ipNum = (name, id, pick, fmt) => dash.draw(name, (el) => {
+    const got = window.ipGet(el, id);
+    if (!got) return;
+    const v = pick(got[0]);
+    el.textContent = v == null || Number.isNaN(v) ? '—' : fmt(v);
+  });
+
+  window.ipTip = (wrap) => {
+    const tip = document.createElement('div');
+    tip.className = 'ip-tip'; tip.hidden = true; wrap.append(tip);
+    return {
+      show(parts, x, y) {
+        tip.replaceChildren(...parts.map(([tag, text]) => { const n = document.createElement(tag); n.textContent = text; return n; }));
+        tip.hidden = false;
+        const w = wrap.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
+        let left = x + 12; if (left + tw > w) left = Math.max(0, x - tw - 12);
+        let top = y - th - 10; if (top < 0) top = y + 14;
+        tip.style.left = left + 'px'; tip.style.top = top + 'px';
+      },
+      hide() { tip.hidden = true; },
+    };
+  };
+</script>
+
+<script>
+  document.querySelectorAll('[data-swatch]').forEach((s) => { s.style.background = dash.colors[Number(s.dataset.swatch) % dash.colors.length]; });
+  document.querySelectorAll('#event-filter .ip-chip').forEach((b) => {
+    b.addEventListener('click', () => {
+      window.ipCat = b.dataset.cat;
+      document.querySelectorAll('#event-filter .ip-chip').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      dash.draw('timeline'); dash.draw('event-rows');
+    });
+  });
+
+  const fmtInt = d3.format(',');
+  window.ipNum('lede-nda', 'bloc_seats', (r) => r.find((x) => x.bloc === 'NDA')?.ls_seats, fmtInt);
+  window.ipNum('lede-bjp', 'lok_sabha', (r) => Number(r.find((x) => String(x.year) === '2024')?.bjp_seats), fmtInt);
+  window.ipNum('tile-nda', 'lok_sabha', (r) => Number(r.find((x) => String(x.year) === '2024')?.nda_seats), fmtInt);
+  window.ipNum('tile-bjp', 'lok_sabha', (r) => Number(r.find((x) => String(x.year) === '2024')?.bjp_seats), fmtInt);
+  window.ipNum('tile-bjp-change', 'bjp_change', (v) => v, (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v));
+  window.ipNum('tile-states', 'bloc_seats', (r) => r.find((x) => x.bloc === 'NDA')?.states, fmtInt);
+  window.ipNum('tile-states-all', 'state_count', (v) => v, fmtInt);
+  window.ipNum('tile-gdp', 'gdp', (r) => Number(r.find((x) => x.label === 'FY26')?.real_gdp_growth), (v) => v.toFixed(1) + '%');
+</script>
+
+<script>
+  const parseDay = d3.utcParse('%Y-%m-%d');
+  const fmtDay = d3.utcFormat('%-d %b %Y');
+
+  dash.draw('timeline', (el) => {
+    const got = window.ipGet(el, 'events');
+    if (!got) return;
+    const rows = got[0].map((r) => ({ ...r, d: parseDay(r.date), impact: Number(r.impact) })).filter((r) => r.d);
+    const cats = window.ipCats;
+    const w = Math.max(280, el.clientWidth);
+    const narrow = w < 560;
+    const lane = narrow ? 30 : 34;
+    const m = { top: 8, right: 14, bottom: 26, left: narrow ? 78 : 92 };
+    const h = m.top + m.bottom + lane * cats.length;
+    const x = d3.scaleUtc().domain([parseDay('2016-06-01'), parseDay('2027-02-01')]).range([m.left, w - m.right]);
+    const y = (c) => m.top + lane * cats.indexOf(c) + lane / 2;
+    const r = (i) => [0, 3.5, 5.5, 8.5][i] || 4;
+    const color = (c) => dash.colors[cats.indexOf(c) % dash.colors.length];
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+      .attr('role', 'img').attr('aria-label', `Timeline of ${rows.length} major political events in India from 2016 to 2026, by area`);
+    svg.append('g').selectAll('line').data(cats).join('line')
+      .attr('x1', m.left).attr('x2', w - m.right).attr('y1', y).attr('y2', y)
+      .style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(cats).join('text').attr('class', 'ip-lane')
+      .attr('x', 0).attr('y', (c) => y(c) + 4).text((c) => c);
+    svg.append('g').attr('transform', `translate(0,${h - m.bottom})`)
+      .call(d3.axisBottom(x).ticks(d3.utcYear.every(narrow ? 2 : 1)).tickFormat(d3.utcFormat('%Y')).tickSizeOuter(0));
+    const today = parseDay('2026-12-06');
+    svg.append('line').attr('x1', x(today)).attr('x2', x(today)).attr('y1', m.top).attr('y2', h - m.bottom)
+      .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '3 3');
+    svg.append('text').attr('x', x(today) - 4).attr('y', m.top + 8).attr('text-anchor', 'end').text('Today');
+    const tip = window.ipTip(el);
+    const sel = window.ipCat;
+    svg.append('g').selectAll('circle').data(rows.sort((a, b) => b.impact - a.impact)).join('circle')
+      .attr('cx', (d) => x(d.d)).attr('cy', (d) => y(d.category)).attr('r', (d) => r(d.impact))
+      .style('fill', (d) => color(d.category)).style('fill-opacity', (d) => (sel === 'all' || sel === d.category ? 0.85 : 0.12))
+      .style('stroke', 'var(--color-bg)').style('stroke-width', 1).style('cursor', 'pointer')
+      .attr('tabindex', 0)
+      .on('pointerenter focus click', function (ev, d) {
+        const cx = x(d.d), cy = y(d.category);
+        tip.show([['b', d.title], ['small', `${fmtDay(d.d)} · ${d.category}`], ['span', d.detail], ['small', `Source: ${d.source}`]], cx, cy);
+      })
+      .on('pointerleave blur', () => tip.hide());
+  });
+
+  dash.draw('event-rows', (el) => {
+    const got = window.ipGet(el, 'events');
+    if (!got) return;
+    const sel = window.ipCat;
+    const rows = got[0].filter((r) => sel === 'all' || r.category === sel).slice().sort((a, b) => (a.date < b.date ? 1 : -1));
+    el.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      const cells = [[fmtDay(parseDay(r.date)), 'ip-nowrap'], [r.category, 'ip-nowrap'], [r.title, ''], [r.detail, ''], [r.source, '']];
+      cells.forEach(([t, c]) => { const td = document.createElement('td'); td.textContent = t; if (c) td.className = c; tr.append(td); });
+      return tr;
+    }));
+  });
+
+  dash.draw('ls-chart', (el) => {
+    const got = window.ipGet(el, 'lok_sabha');
+    if (!got) return;
+    const rows = got[0].map((r) => ({ year: String(r.year), BJP: Number(r.bjp_seats), INC: Number(r.inc_seats) }));
+    const w = Math.max(260, el.clientWidth), h = 230;
+    const m = { top: 18, right: 8, bottom: 24, left: 34 };
+    const x0 = d3.scaleBand().domain(rows.map((r) => r.year)).range([m.left, w - m.right]).padding(0.28);
+    const x1 = d3.scaleBand().domain(['BJP', 'INC']).range([0, x0.bandwidth()]).padding(0.12);
+    const y = d3.scaleLinear().domain([0, 350]).range([h - m.bottom, m.top]);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+      .attr('role', 'img').attr('aria-label', 'Lok Sabha seats won by BJP and Congress in 2014, 2019 and 2024');
+    svg.append('g').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(w - m.left - m.right)))
+      .call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').style('stroke', 'var(--cds-chart-grid)'));
+    svg.append('g').attr('transform', `translate(0,${h - m.bottom})`).call(d3.axisBottom(x0).tickSizeOuter(0));
+    const tip = window.ipTip(el);
+    const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (d) => `translate(${x0(d.year)},0)`);
+    ['BJP', 'INC'].forEach((k, i) => {
+      g.append('rect').attr('x', x1(k)).attr('width', x1.bandwidth()).attr('y', (d) => y(d[k])).attr('height', (d) => y(0) - y(d[k]))
+        .style('fill', dash.colors[i]).attr('rx', 2)
+        .on('pointerenter click', (ev, d) => tip.show([['b', `${k === 'BJP' ? 'BJP' : 'Congress'}, ${d.year}`], ['span', `${d[k]} seats`]], x0(d.year) + x1(k), y(d[k])))
+        .on('pointerleave', () => tip.hide());
+      g.append('text').attr('class', 'ip-val').attr('x', x1(k) + x1.bandwidth() / 2).attr('y', (d) => y(d[k]) - 4).attr('text-anchor', 'middle').text((d) => d[k]);
+    });
+    svg.append('line').attr('x1', m.left).attr('x2', w - m.right).attr('y1', y(272)).attr('y2', y(272))
+      .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+  });
+
+  dash.draw('gdp-chart', (el) => {
+    const got = window.ipGet(el, 'gdp');
+    if (!got) return;
+    const rows = got[0].map((r) => ({ label: r.label, v: Number(r.real_gdp_growth), base: r.base_note }));
+    const w = Math.max(260, el.clientWidth), h = 230;
+    const m = { top: 18, right: 8, bottom: 24, left: 30 };
+    const x = d3.scaleBand().domain(rows.map((r) => r.label)).range([m.left, w - m.right]).padding(0.22);
+    const y = d3.scaleLinear().domain([-7, 11]).range([h - m.bottom, m.top]);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+      .attr('role', 'img').attr('aria-label', 'India real GDP growth from FY17 to FY26, dipping to minus 5.8 percent in FY21 and 7.7 percent in FY26');
+    svg.append('g').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((d) => d + '%').tickSize(-(w - m.left - m.right)))
+      .call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').style('stroke', 'var(--cds-chart-grid)'));
+    const narrow = w < 380;
+    svg.append('g').attr('transform', `translate(0,${h - m.bottom})`)
+      .call(d3.axisBottom(x).tickSizeOuter(0).tickFormat((d, i) => (narrow && i % 2 ? '' : d)));
+    svg.append('line').attr('x1', m.left).attr('x2', w - m.right).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-axis)');
+    const split = x('FY25');
+    if (split != null) {
+      svg.append('line').attr('x1', split - x.step() * x.padding() / 2).attr('x2', split - x.step() * x.padding() / 2)
+        .attr('y1', m.top).attr('y2', h - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '3 3');
+    }
+    const tip = window.ipTip(el);
+    svg.append('g').selectAll('rect').data(rows).join('rect')
+      .attr('x', (d) => x(d.label)).attr('width', x.bandwidth())
+      .attr('y', (d) => (d.v >= 0 ? y(d.v) : y(0))).attr('height', (d) => Math.abs(y(d.v) - y(0)))
+      .style('fill', (d) => (d.v < 0 ? 'var(--color-bad)' : dash.colors[0])).attr('rx', 2)
+      .on('pointerenter click', (ev, d) => tip.show([['b', d.label], ['span', `${d.v.toFixed(1)}% real growth`], ['small', d.base]], x(d.label), y(Math.max(0, d.v))))
+      .on('pointerleave', () => tip.hide());
+    if (!narrow) {
+      svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'ip-val')
+        .attr('x', (d) => x(d.label) + x.bandwidth() / 2).attr('y', (d) => (d.v >= 0 ? y(d.v) - 4 : y(d.v) + 12))
+        .attr('text-anchor', 'middle').text((d) => d.v.toFixed(1));
+    }
+  });
+</script>
+
+<script>
+  const blocColor = (b) => dash.colors[window.ipBlocs.indexOf(b) % dash.colors.length];
+
+  dash.draw('bloc-legend', (el) => {
+    const got = window.ipGet(el, 'bloc_seats');
+    if (!got) return;
+    const names = { NDA: 'NDA', INDIA: 'INDIA bloc', Other: 'Other' };
+    el.replaceChildren(...got[0].map((r) => {
+      const s = document.createElement('span');
+      const dot = document.createElement('i'); dot.className = 'ip-dot'; dot.style.background = blocColor(r.bloc);
+      const n = document.createElement('b'); n.textContent = r.ls_seats;
+      n.dataset.source = 'bloc_seats'; n.dataset.field = 'ls_seats'; n.dataset.where = `bloc=${r.bloc}`;
+      const st = document.createElement('span'); st.textContent = r.states;
+      st.dataset.source = 'bloc_seats'; st.dataset.field = 'states'; st.dataset.where = `bloc=${r.bloc}`;
+      s.append(dot, `${names[r.bloc]}: `, n, ' seats in ', st, r.states === 1 ? ' state' : ' states');
+      return s;
+    }));
+  });
+
+  dash.draw('treemap', (el) => {
+    const got = window.ipGet(el, 'states');
+    if (!got) return;
+    const rows = got[0].map((r) => ({ ...r, seats: Number(r.ls_seats) }));
+    const w = Math.max(280, el.clientWidth);
+    const h = w < 600 ? 520 : 400;
+    const root = d3.hierarchy({ children: rows }).sum((d) => d.seats || 0).sort((a, b) => b.value - a.value);
+    d3.treemap().size([w, h]).paddingInner(3).round(true)(root);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+      .attr('role', 'img').attr('aria-label', 'States sized by Lok Sabha seats and colored by ruling alliance');
+    const tip = window.ipTip(el);
+    const cell = svg.selectAll('g').data(root.leaves()).join('g').attr('transform', (d) => `translate(${d.x0},${d.y0})`);
+    cell.append('clipPath').attr('id', (d, i) => `ip-clip-${i}`).append('rect')
+      .attr('width', (d) => d.x1 - d.x0).attr('height', (d) => d.y1 - d.y0);
+    cell.append('rect').attr('width', (d) => d.x1 - d.x0).attr('height', (d) => d.y1 - d.y0).attr('rx', 3)
+      .style('fill', (d) => blocColor(d.data.bloc)).style('fill-opacity', 0.2)
+      .style('stroke', (d) => blocColor(d.data.bloc)).style('stroke-width', 1.2)
+      .on('pointerenter click', (ev, d) => tip.show([
+        ['b', d.data.state],
+        ['span', `${d.data.cm} (${d.data.party})`],
+        ['small', `${d.data.bloc} · CM since ${d.data.since} · next poll ${d.data.next_election}`],
+        ['small', `${d.data.seats} Lok Sabha seats`],
+      ], (d.x0 + d.x1) / 2, d.y0 + 10))
+      .on('pointerleave', () => tip.hide());
+    const t = cell.append('text').attr('clip-path', (d, i) => `url(#ip-clip-${i})`).style('pointer-events', 'none');
+    t.filter((d) => d.x1 - d.x0 > 44 && d.y1 - d.y0 > 26).append('tspan').attr('x', 6).attr('y', 16)
+      .style('fill', 'var(--color-fg)').style('font-weight', 600).text((d) => d.data.state);
+    t.filter((d) => d.x1 - d.x0 > 44 && d.y1 - d.y0 > 42).append('tspan').attr('x', 6).attr('y', 31)
+      .text((d) => `${d.data.seats} seats`);
+    t.filter((d) => d.x1 - d.x0 > 110 && d.y1 - d.y0 > 60).append('tspan').attr('x', 6).attr('y', 46)
+      .text((d) => d.data.cm);
+  });
+
+  dash.draw('state-rows', (el) => {
+    const got = window.ipGet(el, 'states');
+    if (!got) return;
+    const rows = got[0].slice().sort((a, b) => Number(b.ls_seats) - Number(a.ls_seats));
+    el.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      const add = (text, cls) => { const td = document.createElement('td'); td.textContent = text; if (cls) td.className = cls; tr.append(td); return td; };
+      add(r.state, 'ip-nowrap'); add(r.cm); add(r.party);
+      const bloc = add('', 'ip-nowrap');
+      const s = document.createElement('span'); s.className = 'ip-bloc';
+      const dot = document.createElement('i'); dot.className = 'ip-dot'; dot.style.background = blocColor(r.bloc);
+      s.append(dot, r.bloc); bloc.append(s);
+      add(r.since, 'ip-num'); add(r.next_election, 'ip-num'); add(r.ls_seats, 'ip-num');
+      return tr;
+    }));
+  });
+
+  dash.draw('calendar', (el) => {
+    const got = window.ipGet(el, 'calendar');
+    if (!got) return;
+    const years = d3.groups(got[0], (r) => String(r.year)).sort((a, b) => a[0].localeCompare(b[0]));
+    el.replaceChildren(...years.map(([year, items]) => {
+      const col = document.createElement('div'); col.className = 'ip-year';
+      const h = document.createElement('h3'); h.textContent = year; col.append(h);
+      items.forEach((r) => {
+        const ev = document.createElement('div'); ev.className = 'ip-ev';
+        const when = document.createElement('span'); when.className = 'ip-when'; when.textContent = `${r.window} · ${r.kind}`;
+        const what = document.createElement('span'); what.textContent = r.event;
+        ev.append(when, what);
+        if (r.seats_at_stake) { const k = document.createElement('span'); k.className = 'ip-kind'; k.textContent = `Seats: ${r.seats_at_stake}`; ev.append(k); }
+        col.append(ev);
+      });
+      return col;
+    }));
+  });
+
+  dash.draw('outlook', (el) => {
+    const got = window.ipGet(el, 'outlook');
+    if (!got) return;
+    const years = d3.groups(got[0], (r) => String(r.year)).sort((a, b) => a[0].localeCompare(b[0]));
+    el.replaceChildren(...years.map(([year, items]) => {
+      const box = document.createElement('div'); box.className = 'ip-oddyear';
+      const h = document.createElement('h3'); h.textContent = `By ${year}`; box.append(h);
+      items.slice().sort((a, b) => Number(b.probability) - Number(a.probability)).forEach((r) => {
+        const p = Number(r.probability);
+        const row = document.createElement('div'); row.className = 'ip-odd'; row.id = `odds-${r.id}`;
+        const q = document.createElement('div'); q.className = 'ip-q'; q.textContent = r.question;
+        const track = document.createElement('div'); track.className = 'ip-track';
+        track.setAttribute('role', 'img'); track.setAttribute('aria-label', `${p}% likely`);
+        const fill = document.createElement('div'); fill.className = 'ip-fill'; fill.style.width = `${p}%`; fill.style.background = dash.colors[0];
+        const half = document.createElement('div'); half.className = 'ip-half';
+        track.append(fill, half);
+        const pct = document.createElement('div'); pct.className = 'ip-pct';
+        const num = document.createElement('span'); num.textContent = p; num.dataset.source = 'outlook'; num.dataset.field = 'probability'; num.dataset.where = `id=${r.id}`;
+        pct.append(num, '%');
+        const why = document.createElement('div'); why.className = 'ip-why';
+        why.textContent = `${r.why} Watch: ${r.watch}.`;
+        row.append(q, track, pct, why);
+        box.append(row);
+      });
+      return box;
+    }));
+  });
+
+  dash.draw('coverage', (el) => {
+    const got = window.ipGet(el, 'coverage');
+    if (!got) return;
+    const rows = got[0].map((r) => ({ ...r, t: Number(r.titles), v: Number(r.median_views) })).sort((a, b) => b.t - a.t);
+    const max = d3.max(rows, (r) => r.t) || 1;
+    const k = d3.format('.3~s');
+    const nodes = [];
+    rows.forEach((r) => {
+      const name = document.createElement('span'); name.textContent = r.figure;
+      const bar = document.createElement('div'); bar.className = 'ip-bar'; bar.style.width = `${(r.t / max) * 100}%`; bar.style.background = dash.colors[0];
+      const meta = document.createElement('span'); meta.className = 'ip-meta';
+      const t = document.createElement('span'); t.textContent = r.t; t.dataset.source = 'coverage'; t.dataset.field = 'titles'; t.dataset.where = `figure=${r.figure}`;
+      const v = document.createElement('span'); v.textContent = k(r.v).replace('k', 'K'); v.dataset.source = 'coverage'; v.dataset.field = 'median_views'; v.dataset.where = `figure=${r.figure}`;
+      meta.append(t, ' titles · ', v, ' median views');
+      nodes.push(name, bar, meta);
+    });
+    el.replaceChildren(...nodes);
+  });
+</script>
