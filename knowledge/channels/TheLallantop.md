@@ -8,7 +8,7 @@ Studied 2026-12-06. Inventory: `data/youtube/TheLallantop/videos_inventory.csv` 
 - **Language:** Hindi, with English names in the titles. Transcripts are Devanagari auto-captions, and they read fine.
 - **Cadence:** about 390 long-form uploads in the last 2 weeks, roughly 28 a day, plus Shorts and long live streams on results days (3 to 7 hours each).
 - **Audience pitch:** "दिनभर की ख़बरों का ठिकाना" (your place for the whole day's news). It mixes politics with history, books, films, sports and the economy, so politics is one strand among several.
-- **Founder-editor Saurabh Dwivedi** fronted the flagship interviews and results nights until late 2025. On 2026-01-10 Rajdeep Sardesai sent a farewell-style message on Netanagri about "missing" him (v4kdas-wj8E), and Netanagri has been hosted by **Kuldeep Mishra** since. Treat anything before 2026 as Saurabh-era editorial and anything after as post-Saurabh.
+- **Founder-editor Saurabh Dwivedi resigned on 2026-01-05** after 12 years (verified: BW Marketing World, Bridge Chronicle). **Kuldeep Mishra** became editorial head and Rajat Sain heads production. No official reason was given. Some outlets tie the exit to his critical last shows (the Indore water crisis in BJP-ruled MP), but that's speculation. Treat anything before 2026 as Saurabh-era editorial and anything after as post-Saurabh. Whether the channel has become less critical of the government since his exit is worth testing: the 2026 Netanagri episodes read here still covered the EC and "vote chori" critically.
 
 ## Formats that matter for politics
 
@@ -45,8 +45,15 @@ Studied 2026-12-06. Inventory: `data/youtube/TheLallantop/videos_inventory.csv` 
 | Date | Call | Outcome |
 |---|---|---|
 | 2024-06-01 | Exit poll relayed: NDA 67–72 of 80 in UP, SP 7–9, INC 1–3 | **Miss.** SP won 37, BJP 33, INC 6. The host did flag shrinking margins and caste-vote uncertainty. |
-| 2025-11-07 | Ground report: "no major mood for change", women's ₹10K scheme resonating, Mahagathbandhan stronger in phase 2 | **Hit** on the direction: the NDA won Bihar comfortably. |
-| 2022-01-13 | Yogi (guest): BJP will win about 70% of the ~80 seats it lost in 2017 | Unchecked. The BJP won the state; the seat-level check is still open. |
+| 2025-11-07 | Ground report: "no major mood for change", women's ₹10K scheme resonating, Mahagathbandhan stronger in phase 2 | **Hit** on the direction: the NDA won 202/243 and the Mahagathbandhan 34. It underestimated the scale: "MGB stronger in phase 2" didn't show in the result. |
+| 2022-01-13 | Yogi (guest): BJP will win about 70% of the ~80 seats it lost in 2017 | Still open. The BJP won 255 seats alone; scoring it needs a seat-level ECI comparison. |
+| 2026-10-09 | Panelist: CEC Gyanesh Kumar "will not resign under any circumstances" | Holding as of 2026-12-06. The SC declined to suspend him and the plea is pending. |
+
+**How accurate its reporting was (checked 2026-12-06):** 11 of the 13 reported events in `knowledge/timeline.md` were confirmed by outside sources, with two differences in framing:
+- **Delimitation bill:** the channel described it as "narrow", but it passed 363–166. The "winning after losing" story refers to April's failed amendment.
+- **Dharmendra Pradhan:** he resigned in July, and the October episode discussed it in hindsight.
+
+Its results-day seat figures (Bengal BJP 207, TMC 80) matched the final tallies. Only the panel's anecdote about offers to MPs remains unconfirmed.
 
 See `knowledge/predictions.csv`.
 

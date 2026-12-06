@@ -13,4 +13,4 @@ Built from YouTube channels with the `youtube-channel-insights` skill (`.claude/
 
 | Channel | Studied | Listed / read | One-line takeaway |
 |---|---|---|---|
-| [@TheLallantop](channels/TheLallantop.md) | 2026-12-06 | 3,121 / 17 | India Today group's Hindi channel (35M subs): centrist, opens interviews with a tough question to every party, reads elections through caste, nationalist on security; its exit-poll relays (Axis My India) missed badly in UP 2024; founder-editor Saurabh Dwivedi left in about Jan 2026 |
+| [@TheLallantop](channels/TheLallantop.md) | 2026-12-06 | 3,121 / 17 | India Today group's Hindi channel (35M subs): centrist, opens interviews with a tough question to every party, reads elections through caste, nationalist on security; its exit-poll relays (Axis My India) missed badly in UP 2024; founder-editor Saurabh Dwivedi resigned 2026-01-05; 11/13 reported events independently confirmed |

@@ -1,16 +1,25 @@
 # Political timeline as reported by channels studied
 
-Events as the channels report them. The source video is in brackets. Anything from 2026 is **unverified against primary sources** (ECI, PIB, court orders) and needs checking before it's cited.
+Events as the channels reported them, checked against outside sources on 2026-12-06. The **Check** column gives the result:
+- ✅ confirmed
+- ⚠️ confirmed, but the channel's framing or a detail differs
+- ❓ not independently confirmed
 
-| Date | Event | Source |
-|---|---|---|
-| 2024-06-04 | LS 2024: BJP 240 seats, short of a majority on its own; NDA forms the government; SP 37, INC ~99 | Lallantop `_ws1bZ3VnqQ` |
-| 2025-05-07 | Operation Sindoor strikes in Pakistan after the Pahalgam attack | Lallantop `zeKcqtI-LD0` |
-| 2025-08-17 | ECI press conference on Bihar SIR (65 lakh deletions) and "vote chori" allegations | Lallantop `XXY1wGyEpqA` |
-| 2025-11-14 | Bihar 2025: NDA wins; women's turnout 8.8 pts higher and the ₹10K Mukhyamantri Mahila Rozgar Yojana cited | Lallantop `VVJ-n119cdQ` |
-| ~2026-01 | Saurabh Dwivedi no longer hosting Netanagri (Kuldeep Mishra takes over) | Lallantop `v4kdas-wj8E` |
-| 2026-05-04 | State results: BJP wins West Bengal (207 v TMC 80, per Netanagri), Suvendu Adhikari becomes CM; TVK largest party in TN; UDF wins Kerala; BJP holds Assam | Lallantop `3ISj5sMfv4E`, `gICRsduraOI` |
-| ~2026-08 | Prashant Kishor wins the Bankipur (Patna) by-election, a seat vacated by BJP national president Nitin Nabin | Lallantop `W47Ew5RTNYU` |
-| ~2026-09/10 | Dharmendra Pradhan resigns; "CJP" youth protests; opposition demands CEC Gyanesh Kumar resign; Rahul Gandhi's dharna at Jantar Mantar | Lallantop `OMK8KAAFCak` |
-| 2026-12-04 | A bill tied to delimitation passes Lok Sabha narrowly; allegations of offers to opposition MPs; the INDIA bloc in disarray | Lallantop `aoNv0zLoFCw` |
-| 2026-12-05 | UPPCS exam after protests; Rahul Gandhi meets aspirants | Lallantop uploads grid |
+Most sources are news outlets and Wikipedia, not ECI or PRS primary records, so confirm exact seat counts on results.eci.gov.in before citing them.
+
+| Date | Event | Channel source | Check | Independent evidence |
+|---|---|---|---|---|
+| 2024-06-04 | LS 2024: BJP 240, short of a majority on its own; NDA forms the government; SP 37, INC 99 | Lallantop `_ws1bZ3VnqQ` | ✅ | ECI final results |
+| 2025-05-07 | Operation Sindoor strikes in Pakistan after the Pahalgam attack | Lallantop `zeKcqtI-LD0` | ✅ | widely reported |
+| 2025-08-17 | ECI press conference on Bihar SIR (65 lakh deletions) and "vote chori" allegations | Lallantop `XXY1wGyEpqA` | ✅ | widely reported |
+| 2025-11-14 | Bihar 2025: NDA wins **202/243** (BJP 89, JDU 85, LJP(RV) 19, HAM 5, RLM 4); Mahagathbandhan **34** (RJD 25, INC 6); Jan Suraaj wins 0 | Lallantop `VVJ-n119cdQ` | ✅ | [Deccan Herald](https://www.deccanherald.com/elections/bihar/bihar-assembly-elections-2025-results-nda-cruises-to-victory-by-winning-202-seats-and-a-vote-share-of-over-40-3798063), [AIR](https://www.newsonair.gov.in/ruling-nda-sweeps-bihar-assembly-elections-with-massive-mandate/) |
+| 2026-01-05 | Saurabh Dwivedi resigns from The Lallantop after 12 years; **Kuldeep Mishra** becomes editorial head and Rajat Sain runs production. No reason was given; some outlets link it to his critical last shows (Indore water crisis), which is speculation | Lallantop `v4kdas-wj8E` | ✅ | [BW Marketing World](https://www.bwmarketingworld.com/article/saurabh-dwivedi-quits-the-lallantop-after-12-years-with-india-today-group-586068), [Bridge Chronicle](https://www.thebridgechronicle.com/news/nation/saurabh-dwivedi-quits-lallantop-kuldeep-mishra-editorial-mp99) |
+| 2026-04-17 | The 131st Constitution Amendment (delimitation) **fails** in Lok Sabha, 298–230, short of the two-thirds needed | (context for `aoNv0zLoFCw`) | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/Constitution_(131st_Amendment)_Bill,_2026) |
+| 2026-05-04 | **West Bengal:** BJP 206–210 (sources vary; the channel said 207), TMC 80; Suvendu Adhikari becomes CM; Mamata loses Bhabanipur | Lallantop `3ISj5sMfv4E`, `gICRsduraOI` | ✅ | [Wikipedia](https://en.wikipedia.org/wiki/2026_West_Bengal_Legislative_Assembly_election), [BOOM](https://elections.boomlive.in/elections/west-bengal) |
+| 2026-05-04 | **Tamil Nadu:** TVK largest party with 108, short of the 118 majority (DMK 59, AIADMK 47). **Kerala:** UDF 101–102/140. **Assam:** BJP 82/126 | Lallantop `3ISj5sMfv4E` | ✅ | [Wikipedia TN](https://en.wikipedia.org/wiki/2026_Tamil_Nadu_Legislative_Assembly_election), [GK365 roundup](https://gk365.in/current-affairs-articles/national/india-assembly-election-results-2026/) |
+| 2026-07-25 | **Dharmendra Pradhan resigns** as Education Minister after the NEET-UG paper leak and the **"Cockroach Janta Party" (CJP)** youth protests; Pralhad Joshi takes over | Lallantop `OMK8KAAFCak` | ⚠️ | [CNN](https://www.cnn.com/2026/07/25/india/india-education-minister-resignation-intl). The resignation came in July; the channel's October Netanagri discussed it in hindsight. "CJP" is the protest group itself. |
+| 2026-08-03 | **Prashant Kishor wins the Bankipur by-poll** by ~19K votes over the BJP's Neeraj Kumar Sinha, the BJP's first loss there since 1995. The seat was vacated when Nitin Nabin went to the Rajya Sabha | Lallantop `W47Ew5RTNYU` | ✅ | [Business Standard](https://www.business-standard.com/elections/bihar-elections/bankipur-bypoll-jansuraj-party-prashant-kishor-leads-bjp-trails-126080300778_1.html), [Deccan Herald](https://www.deccanherald.com/elections/bihar/bankipur-bypoll-results-prashant-kishor-ends-bjps-31-year-reign-with-stunning-victory-4097549). Margin varies by source (18,953 or 19,324). |
+| 2026-09-29 → Oct | The CWC demands that CEC Gyanesh Kumar resign; INDIA bloc marches to the SC on 12 Oct; Rahul Gandhi's petition against SIR. The SC declined to suspend the CEC; the plea is pending | Lallantop `OMK8KAAFCak`, `hWHYMADB0uc` | ✅ | [SC Observer](https://www.scobserver.in/journal/delhi-cec-protests-updates-from-the-supreme-court/), [Wikipedia](https://en.wikipedia.org/wiki/2026_Indian_electoral_controversy) |
+| 2026-12-01 | **Delimitation (Second) Bill passes Lok Sabha 363–166**; Rajya Sabha follows on 3 Dec, 177–65 | Lallantop `aoNv0zLoFCw` | ⚠️ | [ThePrint](https://theprint.in/politics/delimitation-bill-clears-rajya-sabha-test-with-177-votes-in-favour-65-against/3116509/), [Wikipedia](https://en.wikipedia.org/wiki/Constitution_(132nd_Amendment)_Bill,_2026). It was not narrow. The channel's "हार कर जीतना" (winning after losing) framing refers to April's failure followed by December's success. |
+| 2026-12 | Netanagri claims that MPs were offered RS seats or money ahead of a delimitation vote | Lallantop `aoNv0zLoFCw` | ❓ | Panel anecdote only; no independent reporting found |
+| 2026-12-05 | UPPCS exam after protests; Rahul Gandhi meets aspirants | Lallantop uploads grid | ❓ | not checked |
