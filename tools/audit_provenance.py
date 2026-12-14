@@ -48,9 +48,13 @@ LED = pd.read_csv(ROOT / "data/provenance/ledger.csv", dtype=str)
 assert set(LED.source_id) <= set(SRC.source_id), "ledger cites an unknown source"
 ROWKEY = {"assembly.csv": "key", "lok_sabha.csv": "year", "gdp.csv": "label", "calendar.csv": "event",
           "lallantop_coverage.csv": "figure", "calls.csv": "video_id", "states.csv": "state",
-          "state_history.csv": "state", "outlook.json": "id", "scenarios.json": "id", "events.json": "title"}
+          "state_history.csv": "state", "outlook.json": "id", "scenarios.json": "id", "events.json": "title",
+          "findings.csv": "id", "media_channels.csv": "key", "interview_openers.csv": "video_id", "attention_votes.csv": "key",
+          "exit_polls.csv": "election", "forecast_benchmark.csv": "election", "up_swing.csv": "swing_pp", "delimitation.csv": "state",
+          "cash_transfers.csv": "key", "provenance_status.csv": "file"}
 TEXT_ONLY = {"why", "watch", "story", "needs", "means", "detail", "evidence", "claim", "title", "question", "name",
-             "event", "figure", "state", "key", "id", "label", "fiscal_year", "video_id", "who"}
+             "event", "figure", "state", "key", "id", "label", "fiscal_year", "video_id", "who",
+             "idea", "verdict", "tone", "key_result", "first_q_summary", "guest", "file"}
 
 
 def cells():

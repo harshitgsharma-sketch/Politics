@@ -1,0 +1,11 @@
+election,incumbent,returned,n_polls,p_exit,p_base,p_coin
+2024 Lok Sabha,NDA,1,15,0.867,0.488,0.5
+2024 Haryana,BJP,1,7,0.143,0.488,0.5
+2024 Maharashtra,Mahayuti,1,13,0.846,0.488,0.5
+2024 Jharkhand,MGB,1,9,0.333,0.488,0.5
+2025 Bihar,NDA,1,11,1.0,0.521,0.5
+2025 Delhi,AAP,0,16,0.0,0.521,0.5
+2026 Assam,NDA,1,9,1.0,0.52,0.5
+2026 Kerala,LDF,0,10,0.0,0.52,0.5
+2026 Tamil Nadu,SPA,0,15,0.733,0.52,0.5
+2026 West Bengal,AITC+,0,5,0.2,0.52,0.5

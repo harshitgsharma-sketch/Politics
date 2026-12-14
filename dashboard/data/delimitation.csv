@@ -1,0 +1,37 @@
+state,region,ls_seats_now,bill,pop2026
+Jammu and Kashmir,North,5,8,8
+Himachal Pradesh,North,4,6,4
+Punjab,North,13,20,18
+Chandigarh,North,1,2,1
+Uttarakhand,Hindi belt,5,8,7
+Haryana,North,10,15,18
+Delhi,North,7,11,13
+Rajasthan,Hindi belt,25,38,48
+Uttar Pradesh,Hindi belt,80,120,140
+Bihar,Hindi belt,40,60,76
+Sikkim,Northeast,1,2,1
+Arunachal Pradesh,Northeast,2,3,1
+Nagaland,Northeast,1,2,1
+Manipur,Northeast,2,3,2
+Mizoram,Northeast,1,2,1
+Tripura,Northeast,2,3,2
+Meghalaya,Northeast,2,3,2
+Assam,Northeast,14,21,21
+West Bengal,East,42,63,58
+Jharkhand,Hindi belt,14,21,24
+Odisha,East,21,32,26
+Chhattisgarh,Hindi belt,11,17,18
+Madhya Pradesh,Hindi belt,29,44,52
+Gujarat,West,26,39,43
+Dadra and Nagar Haveli and Daman and Diu,West,2,3,1
+Maharashtra,West,48,72,74
+Andhra Pradesh,South,25,38,31
+Karnataka,South,28,42,40
+Goa,West,2,3,1
+Lakshadweep,South,1,2,1
+Kerala,South,20,30,21
+Tamil Nadu,South,39,59,45
+Puducherry,South,1,2,1
+Andaman and Nicobar Islands,East,1,2,1
+Telangana,South,17,26,22
+Ladakh,North,1,2,1

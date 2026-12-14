@@ -1,0 +1,12 @@
+id,idea,question,verdict,tone,key_result
+1,Lallantop after Saurabh Dwivedi,"Did it turn more critical of the government, relative to Aaj Tak?",Not supported,bad,5.0% → 6.4% critical; the gap is Aaj Tak falling to 0% (p = 0.13)
+2,Five-channel media prism,"Do Hindi channels differ in stance, and who sits in the middle?",Supported,ok,Cramér's V 0.40; the Lallantop is closest to the centre in 95% of resamples
+3,Forecast ledger,Do relayed exit polls beat a base rate at naming the winner?,Supported,ok,Brier 0.18 vs 0.26; 22 of our own forecasts now locked
+4,Interview hot seat,"Are most interviews opened with a hostile question, equally across sides?",Not supported,bad,"41% of 27 openers adversarial; NDA 44%, others 39%, evenness not proven"
+5,UP 2027 swing model,"Does uniform swing work in UP, and what does 2027 need?",Supported,ok,Calls 79% of seats; NDA needs +2.2 pts of margin back from 2024
+5b,Yogi's 2022 claim,Did the BJP win ~70% of the seats it lost in 2017?,Miss,bad,It won 17 of 78 (22%)
+6,Delimitation what-if,Does the 824-seat bill under-represent the Hindi belt?,Supported,ok,308 seats vs 365 on 2026 population
+7,Women's cash transfers,Are incumbents with a cash scheme for women returned more often?,Not supported,bad,58% vs 48% (p = 0.75); BJP incumbency matters more (odds ×4)
+8,Attention vs votes,Does YouTube attention track vote share?,Supported,ok,r = 0.88 across 33 party-elections; new parties over-attended
+8c,Attention before the vote,Does pre-vote attention predict the result?,Bihar only,warn,Bihar: ρ = 0.79 over 8 parties; 2026 elections have under 10 pre-vote titles each
+9,Provenance layer,Can every dashboard number name its source?,Done,ok,"1,114 values sourced; 286 cross-checked, 0 failures"

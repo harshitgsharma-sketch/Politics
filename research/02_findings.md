@@ -23,9 +23,9 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 | | | H5c Yogi's 2022 claim | **Miss**: 22%, not ~70% |
 | 6 | Delimitation | the bill under-represents the Hindi belt vs population | **Supported**: 308 vs 365 seats |
 | 7 | Women's cash transfers | H7a schemes beat anti-incumbency | **Not supported** (p = 0.75) |
-| 8 | Attention vs votes | H8a correlates | **Supported** (r = 0.90) |
+| 8 | Attention vs votes | H8a correlates | **Supported** (r = 0.88) |
 | | | H8b new entrants over-attended | **Partial** |
-| | | H8c lead-lag | **Untestable** |
+| | | H8c lead-lag | **Testable for Bihar only** |
 | 9 | Provenance | 100% of values sourced | **Met**: 1,114 values; 286 cross-checked, 0 failures |
 | 10 | Weekly pulse | operational | see `tools/weekly_pulse.md` |
 
@@ -113,9 +113,9 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 ## 8. Attention vs votes
 
 `analysis/attention_votes.py` → `results/attention_votes_summary.txt`. Attention is titles × median views across the five channels within each election's window, compared with vote share across 33 party-elections in 2025–26.
-- **H8a: supported.** Pearson r = 0.90, Spearman ρ = 0.78 (narrow spec without national leaders: ρ = 0.77). The median absolute gap is 4.8 points of share.
-- **H8b: partial.** New entrants are over-attended: median hype ×1.25; Jan Suraaj ×2.5 (3.3% of votes); AIMIM ×5.7; TVK ×1.2. Established regional parties are under-attended in 10 of 14 cases (median ×0.24; sign p = 0.09; Mann–Whitney vs entrants p = 0.12). Hindi channels give the BJP outsized attention in Kerala (×2.3) and Assam (×1.4), and too little in Bihar (×0.3), where the JD(U)/RJD story dominated.
-- **H8c: untestable.** Only 1–5 pre-vote titles per election in the inventories.
+- **H8a: supported.** Pearson r = 0.88, Spearman ρ = 0.78 (narrow spec without national leaders: ρ = 0.76). The median absolute gap is 4.7 points of share.
+- **H8b: partial.** New entrants are over-attended: median hype ×1.25; Jan Suraaj ×2.5 (3.3% of votes); AIMIM ×5.7; TVK ×1.2. Established regional parties are under-attended in 10 of 14 cases (median ×0.24; sign p = 0.09; Mann–Whitney vs entrants p = 0.13). Hindi channels give the BJP outsized attention in Kerala (×2.3) and Assam (×1.4), and too little in Bihar (×0.3), where the JD(U)/RJD story dominated.
+- **H8c: testable for Bihar only.** The 2026 elections have 3–9 pre-vote titles each. Bihar has 34 exactly dated pre-vote titles (after the date enrichment finished): pre-vote attention ranks the parties well (ρ = 0.79 across 8 parties), with RJD first on both. But the JD(U) got 2% of pre-vote attention against 23% of the vote, and Congress 27% against 11%. One election can't settle whether attention predicts votes.
 - Caveat: the windows include post-result coverage.
 
 ## 9. Provenance

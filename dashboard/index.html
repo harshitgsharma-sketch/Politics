@@ -117,6 +117,11 @@
   .ip details summary { cursor: pointer; color: var(--color-fg); }
   .ip details ul { padding-left: 1.2em; margin: 8px 0; }
 
+  .ip-rows { display: grid; grid-template-columns: minmax(110px, 200px) minmax(0, 1fr) auto; gap: 8px var(--cds-gap-md); align-items: center; font-size: var(--cds-font-size-caption); }
+  .ip-rows .ip-track { height: 12px; }
+  .ip-rows .ip-meta { color: var(--color-fg-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ip-verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+  .ip-verdicts .ip-card { gap: 2px; }
   @media (max-width: 720px) {
     .ip-chapter, .ip-scen { grid-template-columns: minmax(0, 1fr); }
   }
@@ -125,6 +130,8 @@
     .ip-odd .ip-track { grid-column: 1 / -1; grid-row: 2; }
     .ip-cov { grid-template-columns: minmax(80px, 120px) minmax(0, 1fr); }
     .ip-cov .ip-meta { grid-column: 2; }
+    .ip-rows { grid-template-columns: minmax(0, 1fr) auto; }
+    .ip-rows .ip-track { grid-column: 1 / -1; grid-row: auto; }
   }
   @media print {
     .ip-tabs { display: none; }
@@ -137,7 +144,7 @@
   <header class="ip-head" id="top">
     <h1>India Politics 2016–2031</h1>
     <p class="ip-lede">The BJP-led NDA now runs states holding <b data-draw="val" data-source="bloc_seats" data-field="ls_seats" data-where="bloc=NDA">—</b> Lok Sabha seats, its widest footprint of the decade, though the BJP's own tally fell to <b data-draw="val" data-source="lok_sabha" data-field="bjp_seats" data-where="year=2024">—</b> in 2024. Voters keep switching sides: incumbents won only <b data-draw="val" data-source="incumbency_total" data-field="returned" data-where="scope=all">—</b> of <b data-draw="val" data-source="incumbency_total" data-field="decided" data-where="scope=all">—</b> state elections since 2016.</p>
-    <p class="ip-note">As of 6 December 2026. Facts are compiled from public records, with 2026 items checked against news reports. Scenarios and odds are Claude's judgment, not polls.</p>
+    <p class="ip-note">As of 14 December 2026. Facts are compiled from public records, with 2026 items checked against news reports. Scenarios and odds are Claude's judgment, not polls, and are now locked so they can be scored. The new Tested tab shows ten research questions and what held up.</p>
   </header>
 
   <nav class="ip-tabs" role="tablist" aria-label="Stories">
@@ -147,6 +154,7 @@
     <button type="button" class="ip-tab" role="tab" id="tab-ballot" data-tab="ballot" aria-controls="ballot" aria-selected="false" tabindex="-1"><small>Scorecard</small><span>Ballot box</span></button>
     <button type="button" class="ip-tab" role="tab" id="tab-future" data-tab="future" aria-controls="future" aria-selected="false" tabindex="-1"><small>What if</small><span>2027–2031</span></button>
     <button type="button" class="ip-tab" role="tab" id="tab-lens" data-tab="lens" aria-controls="lens" aria-selected="false" tabindex="-1"><small>Media lens</small><span>The Lallantop</span></button>
+    <button type="button" class="ip-tab" role="tab" id="tab-tested" data-tab="tested" aria-controls="tested" aria-selected="false" tabindex="-1"><small>Research</small><span>Tested</span></button>
   </nav>
 
   <!-- ============ TODAY ============ -->
@@ -385,6 +393,21 @@
         <p class="ip-note">In 2024 the BJP lost 63 seats on a vote share only about one point lower. India's first-past-the-post system turns small swings in a few big states, mostly UP, into large seat changes.</p>
       </div>
     </div>
+    <div class="ip-two">
+      <div class="ip-card" id="exit-card" data-embeddable>
+        <h3>Exit polls name the winner but shrink the win</h3>
+        <p class="ip-note">Median gap between the winner's actual seats and the polls' projected midpoint, as a share of the House. Right of zero means the polls under-stated the winner. The label is the share of polls that named the right winner.</p>
+        <div class="ip-chart" data-draw="exit-chart" data-source="exit_polls" style="min-height: 300px"></div>
+        <p class="ip-note">Polls under-stated the winner in 10 of these 11 elections. Haryana 2024 and Tamil Nadu 2026 were the big misses: most polls named the wrong winner.</p>
+      </div>
+      <div class="ip-card" id="cash-card" data-embeddable>
+        <h3>Cash for women doesn't save governments on its own</h3>
+        <p class="ip-note">Share of state governments returned, by whether a monthly cash scheme for women was paying out before the poll. 54 elections, 2016–2026.</p>
+        <div class="ip-rows" data-draw="cash-bars" data-source="cash_rates"></div>
+        <p class="ip-note">The gap between schemes and no schemes is small and could be chance. Who runs the state matters more: every BJP or NDA government with a scheme was returned, and only one other was.</p>
+      </div>
+    </div>
+
     <div class="ip-block" id="assembly-block">
       <div class="ip-chips" style="align-items: center">
         <label for="assembly-year" class="ip-k">Show</label>
@@ -429,6 +452,23 @@
         <p class="ip-note">How likely each step is. The line in each bar marks 50%. Under each question: why the estimate sits there, and what to watch.</p>
       </header>
       <div class="ip-odds" data-draw="outlook" data-source="outlook"></div>
+      <p class="ip-note">These odds were locked on 14 December 2026 with a rule for how each one resolves, so they can be scored as results come in. The first two resolve in April 2027.</p>
+    </div>
+
+    <div class="ip-two">
+      <div class="ip-card" id="up-card" data-embeddable>
+        <h3>Uttar Pradesh 2027: the NDA needs a swing back</h3>
+        <p class="ip-note">NDA seats out of 403 if every seat's 2024 Lok Sabha margin moves by the same amount. The dashed line is the 202-seat majority.</p>
+        <div class="ip-chart" data-draw="swing-chart" data-source="up_swing up_breakeven" style="min-height: 240px"></div>
+        <p class="ip-note">On 2024's numbers the NDA leads in <b data-draw="val" data-source="up_breakeven" data-field="seats_at_zero" data-where="scope=up">—</b> seats. It needs about <b data-draw="val" data-source="up_breakeven" data-field="breakeven_pp" data-where="scope=up">—</b> points of margin back to win. The 65% estimate above assumes it gets that, as assembly polls usually favour the BJP more than Lok Sabha polls.</p>
+      </div>
+      <div class="ip-card" id="delim-card" data-embeddable>
+        <h3>Delimitation: the new map keeps the old shares</h3>
+        <p class="ip-note">Lok Sabha seats by region: today, under the 824-seat bill, and if 824 seats were shared by 2026 population.</p>
+        <div class="ip-legend"><span><i class="ip-dot ip-muted-dot"></i>Today (543)</span><span><i class="ip-dot" data-swatch="0"></i>Bill (824)</span><span><i class="ip-dot" data-swatch="1"></i>By population (824)</span></div>
+        <div class="ip-chart" data-draw="delim-chart" data-source="delim_regions" style="min-height: 300px"></div>
+        <p class="ip-note">The bill scales every state by 1.5, keeping 1971 shares. The Hindi belt gets <b data-draw="val" data-source="delim_regions" data-field="bill" data-where="region=Hindi belt">—</b> seats, against <b data-draw="val" data-source="delim_regions" data-field="pop2026" data-where="region=Hindi belt">—</b> on population; the South keeps <b data-draw="val" data-source="delim_regions" data-field="bill" data-where="region=South">—</b> instead of <b data-draw="val" data-source="delim_regions" data-field="pop2026" data-where="region=South">—</b>.</p>
+      </div>
     </div>
   </section>
 
@@ -451,6 +491,39 @@
       <p class="ip-note">Titles naming each figure, with the median views of those videos, from 3,121 videos found through 150 searches in December 2026. It's a relevance-ranked sample, not every upload.</p>
       <div class="ip-cov" data-draw="coverage" data-source="coverage"></div>
     </div>
+    <div class="ip-card" id="prism-card" data-embeddable>
+      <h3>Five Hindi channels: who criticises the government</h3>
+      <p class="ip-note">Share of political video titles critical of the central government, in a blind-coded random sample of about 80 titles per channel and year. Lines show 95% intervals.</p>
+      <div class="ip-legend"><span><i class="ip-dot ip-muted-dot"></i>2025</span><span><i class="ip-dot" data-swatch="0"></i>2026, after Saurabh Dwivedi left</span></div>
+      <div class="ip-chart" data-draw="prism-chart" data-source="media_channels" style="min-height: 240px"></div>
+      <p class="ip-note">The Lallantop moved from <b data-draw="val" data-source="media_channels" data-field="gov_crit" data-where="key=Lallantop 2025" data-fmt="pct">—</b> to <b data-draw="val" data-source="media_channels" data-field="gov_crit" data-where="key=Lallantop 2026" data-fmt="pct">—</b>, within the noise. Aaj Tak, its sister channel, fell to <b data-draw="val" data-source="media_channels" data-field="gov_crit" data-where="key=Aaj Tak 2026" data-fmt="pct">—</b>. Of the five, the Lallantop's mix of stances is the closest to the group's middle.</p>
+    </div>
+
+    <div class="ip-two">
+      <div class="ip-card" id="opener-card" data-embeddable>
+        <h3>The first question is tough less than half the time</h3>
+        <p class="ip-note">Share of <span data-draw="val" data-source="opener_rates" data-field="n" data-where="group=All">—</span> politician interviews (2020–2026) whose first real question, after the teaser and welcome, was adversarial or went at the guest's biggest controversy.</p>
+        <div class="ip-rows" data-draw="opener-bars" data-source="opener_rates"></div>
+        <p class="ip-note">The teaser montage before each interview is almost always pointed; the opener often isn't. The two sides get similar treatment, but 27 interviews can't rule out a gap of up to about 30 points either way.</p>
+        <details id="opener-table">
+          <summary>Every interview and its opening question</summary>
+          <div class="ip-scroll" style="margin-top: 8px">
+            <table class="ip-table" data-source="interview_openers" data-row-key="video_id">
+              <thead><tr><th data-field="year">Year</th><th data-field="guest">Guest</th><th data-field="bloc">Side</th><th data-field="first_q_summary">First question</th><th data-field="adversarial">Tough?</th></tr></thead>
+              <tbody data-draw="opener-rows"></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+      <div class="ip-card" id="attention-card" data-embeddable>
+        <h3>Attention tracks votes, with a premium for the new</h3>
+        <p class="ip-note">Each dot is a party in a 2025–26 election: its share of the five channels' attention (titles × median views) against its vote share. Above the line means more attention than votes.</p>
+        <div class="ip-legend" data-draw="attention-legend" data-source="attention_votes"></div>
+        <div class="ip-chart" data-draw="attention-scatter" data-source="attention_votes attention_fit" style="min-height: 280px"></div>
+        <p class="ip-note">Correlation <b data-draw="val" data-source="attention_fit" data-field="r" data-where="scope=all">—</b> across <span data-draw="val" data-source="attention_fit" data-field="n" data-where="scope=all">—</span> parties. The windows include coverage after the results, so some attention follows the win rather than leading it.</p>
+      </div>
+    </div>
+
     <div class="ip-block" id="calls-block">
       <h2>Track record of calls</h2>
       <div class="ip-scroll">
@@ -458,6 +531,36 @@
           <thead><tr><th data-field="date">Date</th><th data-field="who">Who</th><th data-field="claim">Claim</th><th data-field="status">Result</th><th data-field="evidence">Evidence</th></tr></thead>
           <tbody data-draw="call-rows"></tbody>
         </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTED ============ -->
+  <section class="ip-panel" id="tested" role="tabpanel" aria-labelledby="tab-tested" hidden>
+    <header>
+      <span class="ip-eyebrow">Research · December 2026</span>
+      <h2>Ten questions, tested before we knew the answers</h2>
+      <p class="ip-prose">Each hypothesis was written down before its test was run, and results that went against it are reported as they came. Of <b data-draw="val" data-source="verdict_counts" data-field="n" data-where="verdict=All">—</b> checks, <b data-draw="val" data-source="verdict_counts" data-field="n" data-where="verdict=Held up">—</b> held up and <b data-draw="val" data-source="verdict_counts" data-field="n" data-where="verdict=Did not">—</b> did not. The rest were a build with no hypothesis, and one question the data could answer for Bihar only.</p>
+    </header>
+    <div class="ip-scroll" id="scorecard" style="max-height: none">
+      <table class="ip-table" data-source="findings" data-row-key="id">
+        <thead><tr><th data-field="idea">Idea</th><th data-field="question">Question</th><th data-field="verdict">Verdict</th><th data-field="key_result">Key result</th></tr></thead>
+        <tbody data-draw="finding-rows"></tbody>
+      </table>
+    </div>
+
+    <div class="ip-two">
+      <div class="ip-card" id="bench-card" data-embeddable>
+        <h3>Who calls elections best</h3>
+        <p class="ip-note">Brier score for "will the government be returned?" across 10 elections in 2024–2026. Lower is better; always saying 50% scores 0.25.</p>
+        <div class="ip-rows" data-draw="bench-bars" data-source="forecast_scores"></div>
+        <p class="ip-note">Exit polls beat the history of incumbents winning about half the time, but they were confidently wrong in Haryana 2024 and Tamil Nadu 2026. Our own 22 forecasts are locked and will be scored the same way.</p>
+      </div>
+      <div class="ip-card" id="prov-card" data-embeddable>
+        <h3>Where this page's numbers come from</h3>
+        <p class="ip-note">Every value in the dashboard's data is mapped to a source. Some are checked automatically against an independent record: Election Commission results, the delimitation order, and our forecast ledger.</p>
+        <div class="ip-rows" data-draw="prov-bars" data-source="prov_totals"></div>
+        <p class="ip-note"><b data-draw="val" data-source="prov_totals" data-field="cross_checked" data-where="scope=all">—</b> values cross-checked, with <b data-draw="val" data-source="prov_totals" data-field="check_failures" data-where="scope=all">—</b> failures. GDP figures, the calendar, the events timeline and chief ministers' names aren't independently checked yet.</p>
       </div>
     </div>
   </section>
@@ -470,6 +573,8 @@
       <li>GDP figures are MoSPI estimates. FY23 and FY24 are revised figures on the old base; FY25 and FY26 use the 2022-23 base.</li>
       <li>Scenarios and odds are a judgment call, meant to say how surprised to be. Revisit them after each signpost.</li>
       <li>The Lallantop figures come from the channel study in this repo (knowledge/channels/TheLallantop.md).</li>
+      <li>The Tested tab and the research charts come from pre-registered tests in the repo: hypotheses in research/01_hypotheses.md, results in research/02_findings.md, and the scripts in analysis/ and tools/. Title stances and interview openers were coded by Claude, with no second coder.</li>
+      <li>tools/audit_provenance.py checks this page's data before each update.</li>
     </ul>
   </details>
 </div>
@@ -1088,5 +1193,295 @@
       td.append(window.ipEl('span', label, `ip-pill ${cls}`)); tr.append(td, window.ipEl('td', r.evidence));
       return tr;
     }));
+  });
+</script>
+
+<script>
+  // ---------- RESEARCH calcs ----------
+  dash.calc('cash_rates', {
+    inputs: ['cash_transfers'], title: 'Governments returned, by cash scheme for women',
+    description: 'Share of incumbents returned, with and without a cash scheme for women in force, and by who governed.',
+    fn: (elections) => {
+      const g = (group, keep) => { const r = elections.filter(keep); const k = r.filter((e) => e.incumbent_returned === 'yes').length;
+        return { group, returned: k, n: r.length, pct: r.length ? Math.round((k / r.length) * 100) : null }; };
+      return [g('Scheme in force', (e) => e.scheme === '1'), g('No scheme', (e) => e.scheme === '0'),
+        g('BJP/NDA government with scheme', (e) => e.scheme === '1' && e.bjp_incumbent === '1'),
+        g('Other government with scheme', (e) => e.scheme === '1' && e.bjp_incumbent === '0')];
+    },
+  });
+  dash.calc('opener_rates', {
+    inputs: ['interview_openers'], title: 'Tough interview openers by side',
+    description: 'Share of interviews whose first question was adversarial, or aimed at the guest\'s headline controversy.',
+    fn: (openers) => ['All', 'NDA', 'INDIA and others'].map((group) => {
+      const r = openers.filter((o) => group === 'All' || o.group === group);
+      const adv = r.filter((o) => o.adversarial === '1').length, dmg = r.filter((o) => o.damaging_issue === '1').length;
+      return { group, n: r.length, adversarial: adv, damaging: dmg, adv_pct: Math.round((adv / r.length) * 100), dmg_pct: Math.round((dmg / r.length) * 100) };
+    }),
+  });
+  dash.calc('attention_fit', {
+    inputs: ['attention_votes'], title: 'Attention vs vote share: correlation',
+    description: 'Pearson correlation between attention share and vote share (rescaled to the parties tracked in each election) across party-elections.',
+    fn: (rows) => {
+      // vote shares are rescaled to the parties tracked in each election, as attention shares are
+      const tot = d3.rollup(rows, (g) => d3.sum(g, (r) => Number(r.vote_pct)), (r) => r.election);
+      const x = rows.map((r) => Number(r.vote_pct) / tot.get(r.election)), y = rows.map((r) => Number(r.attn_pct));
+      const mx = d3.mean(x), my = d3.mean(y);
+      const cov = d3.sum(x, (v, i) => (v - mx) * (y[i] - my));
+      const r = cov / Math.sqrt(d3.sum(x, (v) => (v - mx) ** 2) * d3.sum(y, (v) => (v - my) ** 2));
+      return [{ scope: 'all', r: Math.round(r * 100) / 100, n: rows.length }];
+    },
+  });
+  dash.calc('forecast_scores', {
+    inputs: ['forecast_benchmark'], title: 'Brier score by forecaster',
+    description: 'Mean squared gap between each forecaster\'s probability that the government is returned and what happened (1 or 0).',
+    fn: (rows) => [['Exit polls', 'p_exit'], ['Incumbent base rate', 'p_base'], ['Coin flip', 'p_coin']].map(([forecaster, col]) => ({
+      forecaster, brier: Math.round(d3.mean(rows, (r) => (Number(r[col]) - Number(r.returned)) ** 2) * 1000) / 1000, n: rows.length,
+    })),
+  });
+  dash.calc('delim_regions', {
+    inputs: ['delimitation'], title: 'Lok Sabha seats by region under each map',
+    description: 'Adds up each region\'s seats today, under the 824-seat bill, and on 2026 population.',
+    fn: (states) => d3.groups(states, (s) => s.region).map(([region, r]) => ({
+      region, now: d3.sum(r, (s) => Number(s.ls_seats_now)), bill: d3.sum(r, (s) => Number(s.bill)), pop2026: d3.sum(r, (s) => Number(s.pop2026)),
+    })).sort((a, b) => b.pop2026 - a.pop2026),
+  });
+  dash.calc('up_breakeven', {
+    inputs: ['up_swing'], title: 'UP 2027: NDA seats at no swing, and the swing it needs',
+    description: 'Seats at zero swing, and the uniform margin swing (interpolated) at which NDA seats reach the 202 majority.',
+    fn: (curve) => {
+      const pts = curve.map((r) => ({ s: Number(r.swing_pp), n: Number(r.nda_seats) })).sort((a, b) => a.s - b.s);
+      const at0 = pts.find((p) => p.s === 0);
+      const i = pts.findIndex((p) => p.n >= 202);
+      let be = null;
+      if (i > 0) { const a = pts[i - 1], b = pts[i]; be = Math.round((a.s + ((202 - a.n) / (b.n - a.n)) * (b.s - a.s)) * 10) / 10; }
+      return [{ scope: 'up', seats_at_zero: at0 ? at0.n : null, breakeven_pp: be }];
+    },
+  });
+  dash.calc('verdict_counts', {
+    inputs: ['findings'], title: 'Research checks by verdict', description: 'Counts the scorecard rows that held up (Supported) and did not (Not supported or Miss).',
+    fn: (rows) => [{ verdict: 'All', n: rows.length }, { verdict: 'Held up', n: rows.filter((r) => r.verdict === 'Supported').length },
+      { verdict: 'Did not', n: rows.filter((r) => r.verdict === 'Not supported' || r.verdict === 'Miss').length }],
+  });
+  dash.calc('prov_totals', {
+    inputs: ['provenance_status'], title: 'Dashboard values by provenance status',
+    description: 'Adds up the audit\'s per-file counts.',
+    fn: (files) => {
+      const sum = (k) => d3.sum(files, (f) => Number(f[k]));
+      return [{ scope: 'all', values: sum('values'), compiled: sum('compiled'), estimate: sum('estimate'), approximate: sum('approximate'),
+        unverified: sum('unverified'), cross_checked: sum('cross_checked'), check_failures: sum('check_failures') }];
+    },
+  });
+
+  // a row of label, bar and value, used by several research cards
+  window.ipBarRow = (label, pct, color, meta) => {
+    const track = window.ipEl('div', null, 'ip-track'); track.setAttribute('role', 'img'); track.setAttribute('aria-label', `${label}: ${Math.round(pct)}%`);
+    const fill = window.ipEl('div', null, 'ip-fill'); fill.style.width = `${Math.max(0, Math.min(100, pct))}%`; fill.style.background = color;
+    track.append(fill);
+    const m = window.ipEl('span', null, 'ip-meta'); m.append(...meta);
+    return [window.ipEl('span', label), track, m];
+  };
+  window.ipAxisStyle = (g) => g.call((x) => x.select('.domain').remove()).call((x) => x.selectAll('.tick line').style('stroke', 'var(--cds-chart-grid)'));
+</script>
+
+<script>
+  // ---------- RESEARCH drawings ----------
+  dash.draw('exit-chart', (el) => {
+    const got = window.ipGet(el, 'exit_polls');
+    if (!got) return;
+    const rows = got[0].map((r) => ({ ...r, v: Number(r.winner_understated_pct), c: Number(r.winner_called_pct) })).sort((a, b) => b.v - a.v);
+    const w = Math.max(260, el.clientWidth), band = 24;
+    const m = { top: 6, right: 44, bottom: 24, left: w < 420 ? 116 : 146 };
+    const h = m.top + m.bottom + rows.length * band;
+    const x = d3.scaleLinear().domain([-15, 45]).range([m.left, w - m.right]);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+      .attr('role', 'img').attr('aria-label', 'How much exit polls under-stated the winner in 11 elections, 2024 to 2026');
+    svg.append('g').attr('transform', `translate(0,${h - m.bottom})`).call(d3.axisBottom(x).ticks(w < 420 ? 4 : 6).tickFormat((d) => d + '%').tickSize(-(h - m.top - m.bottom))).call(window.ipAxisStyle);
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.top).attr('y2', h - m.bottom).style('stroke', 'var(--cds-chart-axis)');
+    const tip = window.ipTip(el);
+    rows.forEach((r, i) => {
+      const yy = m.top + i * band;
+      svg.append('text').attr('x', m.left - 8).attr('y', yy + band / 2 + 4).attr('text-anchor', 'end').text(r.election);
+      const x0 = x(Math.min(0, r.v)), x1 = x(Math.max(0, r.v));
+      svg.append('rect').attr('x', x0).attr('y', yy + 5).attr('width', Math.max(1, x1 - x0)).attr('height', band - 10).attr('rx', 2)
+        .style('fill', r.c < 50 ? 'var(--color-bad)' : dash.colors[0])
+        .on('pointerenter click', () => tip.show([['b', r.election], ['span', `Winner ${r.v >= 0 ? 'under' : 'over'}-stated by ${Math.abs(r.v)}% of the House`], ['small', `${r.c}% of ${r.polls} polls named the right winner`]], x1, yy))
+        .on('pointerleave', () => tip.hide());
+      svg.append('text').attr('class', 'ip-val').attr('x', x(Math.max(0, r.v)) + 4).attr('y', yy + band / 2 + 4).text(`${r.c}%`);
+    });
+  });
+
+  dash.draw('cash-bars', (el) => {
+    const got = window.ipGet(el, 'cash_rates');
+    if (!got) return;
+    el.replaceChildren(...got[0].flatMap((r, i) => window.ipBarRow(r.group, r.pct, i < 2 ? dash.colors[0] : dash.colors[1], [
+      window.ipMark(window.ipEl('b', r.returned), 'cash_rates', 'returned', `group=${r.group}`), ' of ',
+      window.ipMark(window.ipEl('span', r.n), 'cash_rates', 'n', `group=${r.group}`), ' · ',
+      window.ipMark(window.ipEl('span', r.pct), 'cash_rates', 'pct', `group=${r.group}`), '%'])));
+  });
+
+  dash.draw('swing-chart', (el) => {
+    const got = window.ipGet(el, 'up_swing', 'up_breakeven');
+    if (!got) return;
+    const pts = got[0].map((r) => ({ s: Number(r.swing_pp), n: Number(r.nda_seats) })).sort((a, b) => a.s - b.s);
+    const be = got[1][0];
+    const w = Math.max(260, el.clientWidth), h = 240;
+    const m = { top: 16, right: 12, bottom: 32, left: 36 };
+    const x = d3.scaleLinear().domain(d3.extent(pts, (p) => p.s)).range([m.left, w - m.right]);
+    const y = d3.scaleLinear().domain([0, 403]).range([h - m.bottom, m.top]);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+      .attr('role', 'img').attr('aria-label', 'NDA seats in Uttar Pradesh under uniform swings from its 2024 position, against the 202-seat majority');
+    svg.append('g').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).tickValues([0, 100, 202, 300, 403]).tickSize(-(w - m.left - m.right))).call(window.ipAxisStyle);
+    svg.append('g').attr('transform', `translate(0,${h - m.bottom})`).call(d3.axisBottom(x).ticks(w < 420 ? 5 : 9).tickFormat((d) => (d > 0 ? '+' : '') + d).tickSizeOuter(0));
+    svg.append('text').attr('x', w - m.right).attr('y', h - 2).attr('text-anchor', 'end').text('Swing to the NDA, points of margin');
+    svg.append('line').attr('x1', m.left).attr('x2', w - m.right).attr('y1', y(202)).attr('y2', y(202)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.top).attr('y2', h - m.bottom).style('stroke', 'var(--cds-chart-axis)');
+    svg.append('path').datum(pts).attr('d', d3.line().x((p) => x(p.s)).y((p) => y(p.n))).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+    const tip = window.ipTip(el);
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (p) => x(p.s)).attr('cy', (p) => y(p.n)).attr('r', 6).style('fill', 'transparent')
+      .on('pointerenter click', (ev, p) => tip.show([['b', `Swing ${p.s > 0 ? '+' : ''}${p.s} pts`], ['span', `NDA ${p.n} of 403 seats`]], x(p.s), y(p.n)))
+      .on('pointerleave', () => tip.hide());
+    if (be && be.breakeven_pp != null) {
+      const b = Number(be.breakeven_pp);
+      svg.append('circle').attr('cx', x(b)).attr('cy', y(202)).attr('r', 4).style('fill', dash.colors[0]);
+      svg.append('text').attr('class', 'ip-val').attr('x', x(b) + 6).attr('y', y(202) + 14).text(`Majority at +${b}`);
+    }
+  });
+
+  dash.draw('delim-chart', (el) => {
+    const got = window.ipGet(el, 'delim_regions');
+    if (!got) return;
+    const rows = got[0];
+    const keys = [['now', 'var(--cds-chart-muted)', 'Today'], ['bill', dash.colors[0], 'Bill'], ['pop2026', dash.colors[1], 'By population']];
+    const w = Math.max(260, el.clientWidth), group = 48;
+    const m = { top: 4, right: 36, bottom: 22, left: 78 };
+    const h = m.top + m.bottom + rows.length * group;
+    const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => Math.max(r.bill, r.pop2026))]).nice().range([m.left, w - m.right]);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+      .attr('role', 'img').attr('aria-label', 'Lok Sabha seats by region today, under the delimitation bill, and on 2026 population');
+    svg.append('g').attr('transform', `translate(0,${h - m.bottom})`).call(d3.axisBottom(x).ticks(w < 420 ? 4 : 6).tickSize(-(h - m.top - m.bottom))).call(window.ipAxisStyle);
+    const tip = window.ipTip(el);
+    rows.forEach((r, i) => {
+      const yy = m.top + i * group + 4;
+      svg.append('text').attr('x', 0).attr('y', yy + 22).text(r.region);
+      keys.forEach(([k, col, label], j) => {
+        svg.append('rect').attr('x', m.left).attr('y', yy + j * 13).attr('width', Math.max(1, x(r[k]) - m.left)).attr('height', 11).attr('rx', 2).style('fill', col)
+          .on('pointerenter click', () => tip.show([['b', r.region], ['span', `Today ${r.now} · bill ${r.bill} · by population ${r.pop2026}`]], x(r[k]), yy))
+          .on('pointerleave', () => tip.hide());
+        if (k !== 'now') svg.append('text').attr('class', 'ip-val').attr('x', x(r[k]) + 4).attr('y', yy + j * 13 + 10).text(r[k]);
+      });
+    });
+  });
+
+  dash.draw('prism-chart', (el) => {
+    const got = window.ipGet(el, 'media_channels');
+    if (!got) return;
+    const rows = got[0].map((r) => ({ ...r, v: Number(r.gov_crit), lo: Number(r.gov_crit_lo), hi: Number(r.gov_crit_hi) }));
+    const chans = [...new Set(rows.map((r) => r.channel))].sort((a, b) => d3.max(rows.filter((r) => r.channel === b), (r) => r.v) - d3.max(rows.filter((r) => r.channel === a), (r) => r.v));
+    const w = Math.max(260, el.clientWidth), band = 38;
+    const m = { top: 6, right: 16, bottom: 24, left: w < 420 ? 96 : 120 };
+    const h = m.top + m.bottom + chans.length * band;
+    const x = d3.scaleLinear().domain([0, 60]).range([m.left, w - m.right]);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+      .attr('role', 'img').attr('aria-label', 'Share of political titles critical of the government on five Hindi channels, 2025 and 2026');
+    svg.append('g').attr('transform', `translate(0,${h - m.bottom})`).call(d3.axisBottom(x).ticks(w < 420 ? 4 : 6).tickFormat((d) => d + '%').tickSize(-(h - m.top - m.bottom))).call(window.ipAxisStyle);
+    const tip = window.ipTip(el);
+    chans.forEach((c, i) => {
+      const yy = m.top + i * band;
+      svg.append('text').attr('x', m.left - 8).attr('y', yy + band / 2 + 4).attr('text-anchor', 'end').style('fill', c === 'Lallantop' ? 'var(--color-fg)' : null).style('font-weight', c === 'Lallantop' ? 600 : null).text(c);
+      [['2025', 'var(--cds-chart-muted)', -6], ['2026', dash.colors[0], 6]].forEach(([p, col, dy]) => {
+        const r = rows.find((d) => d.channel === c && d.period === p); if (!r) return;
+        const cy = yy + band / 2 + dy;
+        svg.append('line').attr('x1', x(r.lo)).attr('x2', x(r.hi)).attr('y1', cy).attr('y2', cy).style('stroke', col).style('stroke-width', 2).style('stroke-opacity', 0.5);
+        svg.append('circle').attr('cx', x(r.v)).attr('cy', cy).attr('r', 5).style('fill', col)
+          .on('pointerenter click', () => tip.show([['b', `${c}, ${p}`], ['span', `${r.v}% of ${r.n_political} political titles critical of the government`], ['small', `95% interval ${r.lo}–${r.hi}%`]], x(r.v), cy))
+          .on('pointerleave', () => tip.hide());
+      });
+    });
+  });
+
+  dash.draw('opener-bars', (el) => {
+    const got = window.ipGet(el, 'opener_rates');
+    if (!got) return;
+    el.replaceChildren(...got[0].flatMap((r) => [
+      ...window.ipBarRow(`${r.group}: tough opener`, r.adv_pct, dash.colors[0], [window.ipMark(window.ipEl('b', r.adv_pct), 'opener_rates', 'adv_pct', `group=${r.group}`), `% of ${r.n}`]),
+      ...window.ipBarRow(`${r.group}: biggest controversy`, r.dmg_pct, dash.colors[1], [window.ipMark(window.ipEl('b', r.dmg_pct), 'opener_rates', 'dmg_pct', `group=${r.group}`), `% of ${r.n}`]),
+    ]));
+  });
+
+  dash.draw('opener-rows', (el) => {
+    const got = window.ipGet(el, 'interview_openers');
+    if (!got) return;
+    const rows = got[0].slice().sort((a, b) => Number(b.year) - Number(a.year) || a.guest.localeCompare(b.guest));
+    el.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      tr.append(window.ipEl('td', r.year), window.ipEl('td', r.guest, 'ip-nowrap'), window.ipEl('td', r.bloc, 'ip-nowrap'), window.ipEl('td', r.first_q_summary));
+      const td = document.createElement('td');
+      td.append(window.ipEl('span', r.adversarial === '1' ? 'Yes' : 'No', `ip-pill ${r.adversarial === '1' ? 'warn' : 'muted'}`)); tr.append(td);
+      return tr;
+    }));
+  });
+
+  window.ipKinds = ['national', 'established regional', 'new entrant'];
+  dash.draw('attention-legend', (el) => {
+    const got = window.ipGet(el, 'attention_votes');
+    if (!got) return;
+    el.replaceChildren(...window.ipKinds.map((k, i) => { const s = document.createElement('span'); const d = window.ipEl('i', null, 'ip-dot'); d.style.background = dash.colors[i]; s.append(d, k[0].toUpperCase() + k.slice(1)); return s; }));
+  });
+
+  dash.draw('attention-scatter', (el) => {
+    const got = window.ipGet(el, 'attention_votes');
+    if (!got) return;
+    const rows = got[0].map((r) => ({ ...r, vx: Number(r.vote_pct), vy: Number(r.attn_pct) }));
+    const w = Math.max(260, el.clientWidth), h = Math.min(340, Math.max(240, w * 0.7));
+    const m = { top: 10, right: 12, bottom: 34, left: 40 };
+    const x = d3.scaleLinear().domain([0, 65]).range([m.left, w - m.right]);
+    const y = d3.scaleLinear().domain([0, 65]).range([h - m.bottom, m.top]);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+      .attr('role', 'img').attr('aria-label', 'Attention share against vote share for 33 parties in 2025 and 2026 elections');
+    svg.append('g').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((d) => d + '%').tickSize(-(w - m.left - m.right))).call(window.ipAxisStyle);
+    svg.append('g').attr('transform', `translate(0,${h - m.bottom})`).call(d3.axisBottom(x).ticks(w < 420 ? 4 : 6).tickFormat((d) => d + '%').tickSizeOuter(0));
+    svg.append('text').attr('x', w - m.right).attr('y', h - 2).attr('text-anchor', 'end').text('Vote share');
+    svg.append('text').attr('x', m.left + 4).attr('y', m.top + 10).text('Attention share');
+    svg.append('line').attr('x1', x(0)).attr('y1', y(0)).attr('x2', x(65)).attr('y2', y(65)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+    const tip = window.ipTip(el);
+    svg.append('g').selectAll('circle').data(rows).join('circle').attr('cx', (r) => x(r.vx)).attr('cy', (r) => y(r.vy)).attr('r', 5)
+      .style('fill', (r) => dash.colors[Math.max(0, window.ipKinds.indexOf(r.kind))]).style('fill-opacity', 0.8).style('stroke', 'var(--color-bg)')
+      .on('pointerenter click', (ev, r) => tip.show([['b', `${r.party}, ${r.election}`], ['span', `${r.vx}% of votes · ${r.vy}% of attention`], ['small', `${r.hype}× as much attention as votes · ${r.n_titles} titles`]], x(r.vx), y(r.vy)))
+      .on('pointerleave', () => tip.hide());
+    const big = rows.filter((r) => r.hype >= 2 && r.vy >= 5);
+    svg.append('g').selectAll('text').data(big).join('text').attr('x', (r) => x(r.vx) + 7).attr('y', (r) => y(r.vy) + 4).text((r) => `${r.party} (${r.election.split(' ')[0]})`);
+  });
+
+  dash.draw('finding-rows', (el) => {
+    const got = window.ipGet(el, 'findings');
+    if (!got) return;
+    el.replaceChildren(...got[0].map((r) => {
+      const tr = document.createElement('tr');
+      tr.append(window.ipEl('td', r.idea), window.ipEl('td', r.question));
+      const td = document.createElement('td'); td.className = 'ip-nowrap';
+      td.append(window.ipEl('span', r.verdict, `ip-pill ${r.tone}`)); tr.append(td, window.ipEl('td', r.key_result));
+      return tr;
+    }));
+  });
+
+  dash.draw('bench-bars', (el) => {
+    const got = window.ipGet(el, 'forecast_scores');
+    if (!got) return;
+    el.replaceChildren(...got[0].flatMap((r, i) => window.ipBarRow(r.forecaster, (r.brier / 0.4) * 100, i === 0 ? dash.colors[0] : 'var(--cds-chart-muted)',
+      [window.ipMark(window.ipEl('b', r.brier.toFixed(3)), 'forecast_scores', 'brier', `forecaster=${r.forecaster}`)])));
+  });
+
+  dash.draw('prov-bars', (el) => {
+    const got = window.ipGet(el, 'prov_totals');
+    if (!got) return;
+    const t = got[0][0];
+    const parts = [['compiled', 'Compiled from a named source', dash.colors[0]], ['estimate', 'Our estimates (labelled)', dash.colors[1]], ['approximate', 'Approximate counts', dash.colors[2]], ['unverified', 'Sourced, not yet re-checked', 'var(--cds-chart-muted)']];
+    el.replaceChildren(...parts.flatMap(([k, label, col]) => window.ipBarRow(label, (t[k] / t.values) * 100, col,
+      [window.ipMark(window.ipEl('b', d3.format(',')(t[k])), 'prov_totals', k, 'scope=all'), ` of ${d3.format(',')(t.values)}`])));
   });
 </script>

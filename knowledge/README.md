@@ -18,7 +18,7 @@ Built from YouTube channels with the `youtube-channel-insights` skill (`.claude/
 
 ## Dashboard
 
-[India Politics 2016–2031](https://claude.ai/artifact/RiMg3KMBtabSGo72NJWPTL) has six tabs, each telling the story a different way: Today (snapshot), The decade (six chapters), Shifting map (then vs now), Ballot box (election scorecard), 2027–2031 (2029 scenarios, calendar, odds) and The Lallantop (media lens). Its page source and data files are in `../dashboard/`. To update it, edit `dashboard/data/*` and re-upload the changed file to the dashboard.
+[India Politics 2016–2031](https://claude.ai/artifact/RiMg3KMBtabSGo72NJWPTL) has seven tabs, each telling the story a different way: Today (snapshot), The decade (six chapters), Shifting map (then vs now), Ballot box (election scorecard, exit-poll accuracy, cash schemes for women), 2027–2031 (2029 scenarios, calendar, locked odds, the UP 2027 swing curve, delimitation), The Lallantop (media lens, five-channel stance comparison, interview openers, attention vs votes) and Tested (the ten research ideas, a forecast benchmark and the provenance audit). Its page source and data files are in `../dashboard/`. The research files there are built by `tools/build_dashboard_data.py` from the results in `research/results/`; run it, then `tools/audit_provenance.py`, then the builder again. To update the live page, re-upload the changed file to the dashboard.
 
 ## Research
 

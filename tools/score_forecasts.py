@@ -119,3 +119,5 @@ for col in ["p_exit", "p_base", "p_coin"]:
         f"{logscore(R.loc[ok, col], R.loc[ok, 'returned']).mean():+.3f}   winner-side accuracy {acc}")
 say("  seat-range calibration of the same polls is in research/results/exit_polls_summary.txt (11% of ranges contained the result)")
 (ROOT / "research/results/forecast_scores.txt").write_text("\n".join(lines) + "\n")
+R.assign(election=R.election.str.replace(" Legislative Assembly election", "").str.replace(" Indian general election", " Lok Sabha"))\
+ .round(3).to_csv(ROOT / "research/results/forecast_benchmark.csv", index=False)

@@ -115,7 +115,7 @@ P(f"     several points relative to 2024 (the 'assembly rebound' prior or strong
 txt = "\n".join(L)
 print(txt)
 open(os.path.join(OUT, "up_model_summary.txt"), "w").write(txt + "\n")
-curve = pd.DataFrame({"swing_pp": [x / 2 for x in range(-20, 31)]})
+curve = pd.DataFrame({"swing_pp": [x / 10 for x in range(-100, 151)]})  # 0.1 pp steps, the same grid as the break-even search
 curve["nda_seats"] = curve.swing_pp.apply(seats_at)
 curve.to_csv(os.path.join(OUT, "up_swing_curve.csv"), index=False)
 s24[["ac_no", "ac_name", "winner_party", "runner_party", "winner_pct", "runner_pct", "m"]].rename(columns={"m": "nda_minus_pda_pp_2024"}).to_csv(os.path.join(OUT, "up_segments_2024_margin.csv"), index=False)

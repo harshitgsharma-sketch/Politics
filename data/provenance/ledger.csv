@@ -14,3 +14,14 @@ states.csv,ls_seats,*,S10,compiled,
 states.csv,*,*,S09,unverified,
 state_history.csv,ls_seats,*,S10,compiled,
 state_history.csv,*,*,S11,compiled,
+findings.csv,*,*,S12,compiled,Verdicts summarise research/02_findings.md
+media_channels.csv,*,*,S12,compiled,From research/results/media_channel_profile.csv
+interview_openers.csv,*,*,S13,compiled,
+attention_votes.csv,*,*,S12,compiled,From research/results/attention_votes.csv (wide spec)
+exit_polls.csv,*,*,S12,compiled,From research/results/exit_polls_by_election.csv
+forecast_benchmark.csv,*,*,S12,compiled,From tools/score_forecasts.py
+up_swing.csv,*,*,S12,compiled,From analysis/up_model.py
+delimitation.csv,*,*,S12,compiled,From analysis/delimitation.py
+cash_transfers.csv,incumbent_returned,*,S01,compiled,Joined from assembly.csv
+cash_transfers.csv,*,*,S12,compiled,From data/welfare/women_cash_transfers.csv
+provenance_status.csv,*,*,S14,compiled,
