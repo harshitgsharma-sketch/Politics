@@ -1,0 +1,22 @@
+Pollster-election pairs (excluding aggregates): 111 across 11 elections
+Winner called correctly: 72% (80/111)
+Alliance rows where the actual tally fell inside the stated range: 11% (26/238)
+Polls whose ranges covered every alliance: 7%
+Winner's seats vs projected midpoint: median +17.3% of House; under-stated in 81% of polls
+Elections where the median poll under-stated the winner: 10/11; sign test p = 0.012
+Axis My India: winner called 100% (9/9), mean |err| 10.8% of House
+Other pollsters: winner called 70% (71/102), mean |err| 17.1% of House
+Axis minus field-median |err| (pp of House), 9 elections: mean -5.7; Wilcoxon p = 0.164
+
+                                            election  polls  winner_called  median_winner_err_pct  any_range_covers_all
+          2024 Haryana Legislative Assembly election      7       0.142857              24.444444                 False
+                        2024 Indian general election     15       0.866667             -12.338858                 False
+2024 Jammu and Kashmir Legislative Assembly election      4       1.000000               7.777778                 False
+        2024 Jharkhand Legislative Assembly election      9       0.333333              24.074074                  True
+      2024 Maharashtra Legislative Assembly election     13       0.846154              26.041667                 False
+            2025 Bihar Legislative Assembly election     10       1.000000              23.353909                 False
+            2025 Delhi Legislative Assembly election     15       1.000000               2.857143                  True
+            2026 Assam Legislative Assembly election      8       1.000000               6.944444                  True
+           2026 Kerala Legislative Assembly election     10       1.000000              18.928571                 False
+       2026 Tamil Nadu Legislative Assembly election     15       0.066667              41.025641                 False
+      2026 West Bengal Legislative Assembly election      5       0.800000              18.027211                 False

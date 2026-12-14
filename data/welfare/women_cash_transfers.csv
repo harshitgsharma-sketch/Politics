@@ -1,0 +1,55 @@
+year,state,incumbent,scheme,in_force_before_poll,first_paid,months_before_poll,amount_note,kind,challenger_outbid,confidence,source_note
+2016,West Bengal,TMC,,0,,,Kanyashree is conditional (girls' schooling),,,high,Lakshmir Bhandar only began Sept 2021
+2016,Tamil Nadu,AIADMK,,0,,,,,,high,
+2016,Kerala,UDF,,0,,,,,,high,
+2016,Assam,INC,,0,,,,,,high,
+2017,Uttar Pradesh,SP,,0,,,Samajwadi pension was household poverty pension,,,medium,
+2017,Punjab,SAD-BJP,,0,,,,,,high,
+2017,Uttarakhand,INC,,0,,,,,,high,
+2017,Gujarat,BJP,,0,,,,,,high,
+2017,Himachal Pradesh,INC,,0,,,,,,high,
+2018,Karnataka,INC,,0,,,,,,high,
+2018,Madhya Pradesh,BJP,,0,,,,,,high,
+2018,Rajasthan,BJP,,0,,,Bhamashah was a delivery platform,,,medium,
+2018,Chhattisgarh,BJP,,0,,,,,,high,
+2018,Telangana,TRS,,0,,,Rythu Bandhu targets farmers; KCR Kit is conditional maternity,,,high,
+2019,Andhra Pradesh,TDP,Pasupu-Kumkuma,1,2019-02,2,"Rs 10,000 per SHG woman in instalments, Feb-Apr 2019",one-time,,medium,widely reported pre-poll SHG grant
+2019,Odisha,BJD,,0,,,Mission Shakti is loans; KALIA targets farmers,,,high,
+2019,Maharashtra,BJP-SS,,0,,,,,,high,
+2019,Haryana,BJP,,0,,,,,,high,
+2019,Jharkhand,BJP,,0,,,,,,high,
+2020,Delhi,AAP,,0,,,free bus travel for women is in-kind,,,high,
+2020,Bihar,NDA,,0,,,Kanya Utthan is conditional,,,medium,
+2021,West Bengal,TMC,,0,,,Lakshmir Bhandar was a manifesto promise (paid from Sept 2021),,,high,
+2021,Tamil Nadu,AIADMK,,0,,,Pongal cash gift went to ration-card households,,,medium,
+2021,Kerala,LDF,,0,,,food kits and pensions are not women-targeted,,,high,
+2021,Assam,BJP-led NDA,Orunodoi,1,2020-12,4,Rs 830 a month to women heads of poor households,monthly,,high,launched Oct-Dec 2020
+2022,Uttar Pradesh,BJP-led NDA,,0,,,,,,high,
+2022,Punjab,INC,,0,,,,,,high,
+2022,Uttarakhand,BJP,,0,,,,,,high,
+2022,Goa,BJP,Griha Aadhar,1,2012-10,112,Rs 1500 a month to homemakers,monthly,,medium,running since 2012
+2022,Manipur,BJP,,0,,,,,,medium,
+2022,Gujarat,BJP,,0,,,,,,high,
+2022,Himachal Pradesh,BJP,,0,,,,,,high,
+2023,Tripura,BJP,,0,,,,,,medium,
+2023,Meghalaya,NPP,,0,,,,,,medium,
+2023,Nagaland,NDPP-BJP,,0,,,,,,medium,
+2023,Karnataka,BJP,,0,,,Gruha Lakshmi came after (INC promise),,,high,
+2023,Madhya Pradesh,BJP,Ladli Behna,1,2023-06,5,"Rs 1000 a month, raised to 1250 in Oct 2023",monthly,,high,
+2023,Rajasthan,INC,,0,,,smartphone scheme is in-kind,,,high,
+2023,Chhattisgarh,INC,,0,,,Mahtari Vandan was the BJP's promise,,,high,
+2023,Telangana,BRS,,0,,,,,,high,
+2023,Mizoram,MNF,,0,,,,,,medium,
+2024,Andhra Pradesh,YSRCP,YSR Cheyutha,1,2020-08,46,"Rs 18,750 a year to women aged 45-60 (BC/SC/ST/minority); also Amma Vodi to mothers",annual,yes,high,TDP promised Rs 1500 a month (Aadabidda Nidhi)
+2024,Odisha,BJD,,0,,,Mission Shakti is loans; Subhadra was the BJP's promise,,yes,high,
+2024,Arunachal Pradesh,BJP,,0,,,,,,low,not checked
+2024,Sikkim,SKM,,0,,,,,,low,not checked
+2024,Haryana,BJP,,0,,,Lado Lakshmi came in 2025,,,high,
+2024,Maharashtra,BJP-led Mahayuti,Ladki Bahin,1,2024-08,3,Rs 1500 a month,monthly,yes,high,MVA promised Rs 3000 (Mahalakshmi)
+2024,Jharkhand,JMM-led INDIA,Maiyan Samman,1,2024-08,3,"Rs 1000 a month, Rs 2500 promised",monthly,yes,high,BJP promised Rs 2100 (Gogo Didi)
+2025,Delhi,AAP,,0,,,Mahila Samman Rs 1000 announced but not paid,,yes,high,BJP promised Rs 2500
+2025,Bihar,NDA,Mukhyamantri Mahila Rozgar Yojana,1,2025-09,2,"Rs 10,000 one-time per woman (seed grant)",one-time,yes,high,MGB promised Rs 30000 a year (Mai Behen Maan)
+2026,West Bengal,TMC,Lakshmir Bhandar,1,2021-09,55,"Rs 500-1000 a month, raised to Rs 1500 before the poll",monthly,yes,high,BJP promised Rs 3000 (Matrishakti Bharosa)
+2026,Tamil Nadu,DMK,Kalaignar Magalir Urimai Thogai,1,2023-09,31,"Rs 1000 a month plus Rs 5000 one-time credit in Feb 2026",monthly,,medium,TVK/AIADMK promises not coded
+2026,Kerala,LDF,Women Safety Pension,1,2026-02,2,"Rs 1000 a month, women 35-60 in AAY/PHH",monthly,,medium,launched Feb 2026; payment before polling not confirmed
+2026,Assam,BJP,Orunodoi,1,2020-12,64,"Rs 1250 a month by 2026",monthly,,high,

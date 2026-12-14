@@ -1,0 +1,404 @@
+ac_no,ac_name,winner_party,runner_party,winner_pct,runner_pct,nda_minus_pda_pp_2024
+1,Behat,Indian National Congress,Bharatiya Janata Party,49.55,35.35,-14.199999999999996
+2,Nakur,Samajwadi Party,Bharatiya Janata Party,49.79,36.48,-13.310000000000002
+3,Saharanpur Nagar,Indian National Congress,Bharatiya Janata Party,49.22,47.39,-1.8299999999999983
+4,Saharanpur,Indian National Congress,Bharatiya Janata Party,48.94,30.95,-17.99
+5,Deoband,Bharatiya Janata Party,Indian National Congress,42.99,33.39,9.600000000000001
+6,Rampur Maniharan,Bharatiya Janata Party,Indian National Congress,39.71,38.99,0.7199999999999989
+7,Gangoh,Samajwadi Party,Bharatiya Janata Party,48.09,41.19,-6.900000000000006
+8,Kairana,Samajwadi Party,Bharatiya Janata Party,55.73,41.04,-14.689999999999998
+9,Thana Bhawan,Samajwadi Party,Bharatiya Janata Party,45.82,45.46,-0.35999999999999943
+10,Shamli,Bharatiya Janata Party,Samajwadi Party,50.78,44.56,6.219999999999999
+11,Budhana,Samajwadi Party,Bharatiya Janata Party,48.0,41.36,-6.640000000000001
+12,Charthawal,Samajwadi Party,Bharatiya Janata Party,45.16,38.71,-6.449999999999996
+13,Purqazi,Rashtriya Lok Dal,Samajwadi Party,38.43,32.48,5.950000000000003
+14,Muzaffarnagar,Bharatiya Janata Party,Samajwadi Party,45.43,45.06,0.36999999999999744
+15,Khatauli,Bharatiya Janata Party,Samajwadi Party,40.84,39.36,1.480000000000004
+16,Meerapur,Rashtriya Lok Dal,Samajwadi Party,36.78,32.22,4.560000000000002
+17,Najibabad,Aazad Samaj Party (Kanshi Ram),Bharatiya Janata Party,47.13,31.69,-20.44
+18,Nagina,Aazad Samaj Party (Kanshi Ram),Bharatiya Janata Party,52.67,32.24,-25.43
+19,Barhapur,Samajwadi Party,Bharatiya Janata Party,45.62,43.87,-1.75
+20,Dhampur,Aazad Samaj Party (Kanshi Ram),Bharatiya Janata Party,49.34,40.16,-14.180000000000007
+21,Nehtaur,Aazad Samaj Party (Kanshi Ram),Bharatiya Janata Party,54.86,38.42,-21.439999999999998
+22,Bijnor,Samajwadi Party,Rashtriya Lok Dal,39.47,39.03,-0.4399999999999977
+23,Chandpur,Samajwadi Party,Rashtriya Lok Dal,44.01,38.74,-5.269999999999996
+24,Noorpur,Aazad Samaj Party (Kanshi Ram),Bharatiya Janata Party,52.53,38.74,-18.79
+25,Kanth,Samajwadi Party,Bharatiya Janata Party,48.96,38.15,-10.810000000000002
+26,Thakurdwara,Samajwadi Party,Bharatiya Janata Party,47.96,43.06,-4.899999999999999
+27,Moradabad Rural,Samajwadi Party,Bharatiya Janata Party,57.63,35.5,-22.130000000000003
+28,Moradabad Nagar,Samajwadi Party,Bharatiya Janata Party,48.84,45.46,-3.3800000000000026
+29,Kundarki,Samajwadi Party,Bharatiya Janata Party,54.02,32.53,-21.490000000000002
+30,Bilari,Samajwadi Party,Bharatiya Janata Party,42.16,40.72,-1.4399999999999977
+31,Chandausi,Bharatiya Janata Party,Samajwadi Party,52.81,31.39,21.42
+32,Asmoli,Samajwadi Party,Bharatiya Janata Party,47.6,35.78,-11.82
+33,Sambhal,Samajwadi Party,Bharatiya Janata Party,61.85,28.12,-33.730000000000004
+34,Swar,Samajwadi Party,Bharatiya Janata Party,59.18,32.25,-26.93
+35,Chamraua,Samajwadi Party,Bharatiya Janata Party,57.63,35.99,-21.64
+36,Bilaspur,Bharatiya Janata Party,Samajwadi Party,49.41,39.94,9.469999999999999
+37,Rampur,Samajwadi Party,Bharatiya Janata Party,58.06,36.76,-21.300000000000004
+38,Milak,Bharatiya Janata Party,Samajwadi Party,46.84,37.37,9.470000000000006
+39,Dhanaura,Bharatiya Janata Party,Indian National Congress,46.81,30.8,16.01
+40,Naugawan Sadat,Bharatiya Janata Party,Indian National Congress,43.11,41.21,1.8999999999999986
+41,Amroha,Indian National Congress,Bharatiya Janata Party,61.95,27.02,-34.93000000000001
+42,Hasanpur,Bharatiya Janata Party,Indian National Congress,47.79,31.71,16.08
+43,Siwalkhas,Rashtriya Lok Dal,Samajwadi Party,46.11,39.98,6.130000000000003
+44,Sardhana,Samajwadi Party,Bharatiya Janata Party,39.97,39.95,-0.01999999999999602
+45,Hastinapur,Rashtriya Lok Dal,Samajwadi Party,44.35,30.47,13.880000000000003
+46,Kithore,Samajwadi Party,Bharatiya Janata Party,48.33,41.0,-7.329999999999998
+47,Meerut Cantonment,Bharatiya Janata Party,Samajwadi Party,66.04,26.83,39.21000000000001
+48,Meerut,Samajwadi Party,Bharatiya Janata Party,58.69,39.05,-19.64
+49,Meerut South,Samajwadi Party,Bharatiya Janata Party,49.13,41.96,-7.170000000000002
+50,Chhaprauli,Rashtriya Lok Dal,Samajwadi Party,58.95,31.73,27.220000000000002
+51,Baraut,Rashtriya Lok Dal,Samajwadi Party,56.91,33.57,23.339999999999996
+52,Baghpat,Rashtriya Lok Dal,Samajwadi Party,46.95,41.78,5.170000000000002
+53,Loni,Bharatiya Janata Party,Indian National Congress,50.48,42.79,7.689999999999998
+54,Muradnagar,Bharatiya Janata Party,Indian National Congress,62.26,31.87,30.389999999999997
+55,Sahibabad,Bharatiya Janata Party,Indian National Congress,68.91,26.55,42.36
+56,Ghaziabad,Bharatiya Janata Party,Indian National Congress,60.28,32.48,27.800000000000004
+57,Modinagar,Rashtriya Lok Dal,Samajwadi Party,54.22,29.09,25.13
+58,Dholana,Indian National Congress,Bharatiya Janata Party,47.78,41.16,-6.6200000000000045
+59,Hapur,Samajwadi Party,Bharatiya Janata Party,46.37,41.25,-5.119999999999997
+60,Garhmukteshwar,Bharatiya Janata Party,Indian National Congress,48.92,37.37,11.550000000000004
+61,Noida,Bharatiya Janata Party,Samajwadi Party,75.52,17.26,58.25999999999999
+62,Dadri,Bharatiya Janata Party,Samajwadi Party,65.32,22.89,42.42999999999999
+63,Jewar,Bharatiya Janata Party,Bahujan Samaj Party,51.47,30.79,20.68
+64,Sikandrabad,Bharatiya Janata Party,Samajwadi Party,43.56,31.98,11.580000000000002
+65,Bulandshahr,Bharatiya Janata Party,Indian National Congress,48.97,40.85,8.119999999999997
+66,Syana,Bharatiya Janata Party,Indian National Congress,60.43,27.76,32.67
+67,Anupshahr,Bharatiya Janata Party,Indian National Congress,54.35,32.73,21.620000000000005
+68,Debai,Bharatiya Janata Party,Indian National Congress,67.29,20.83,46.46000000000001
+69,Shikarpur,Bharatiya Janata Party,Indian National Congress,53.15,28.81,24.34
+70,Khurja,Bharatiya Janata Party,Bahujan Samaj Party,49.3,32.72,16.58
+71,Khair,Samajwadi Party,Bharatiya Janata Party,42.41,41.79,-0.6199999999999974
+72,Barauli,Bharatiya Janata Party,Samajwadi Party,51.31,35.33,15.980000000000004
+73,Atrauli,Bharatiya Janata Party,Samajwadi Party,47.1,39.3,7.800000000000004
+74,Chharra,Bharatiya Janata Party,Samajwadi Party,50.55,31.88,18.669999999999998
+75,Koil,Samajwadi Party,Bharatiya Janata Party,50.45,38.05,-12.400000000000006
+76,Aligarh,Samajwadi Party,Bharatiya Janata Party,46.72,43.28,-3.4399999999999977
+77,Iglas,Bharatiya Janata Party,Samajwadi Party,50.78,29.18,21.6
+78,Hathras,Bharatiya Janata Party,Samajwadi Party,56.6,21.87,34.730000000000004
+79,Sadabad,Bharatiya Janata Party,Samajwadi Party,52.98,26.37,26.609999999999996
+80,Sikandra Rao,Bharatiya Janata Party,Samajwadi Party,44.57,33.2,11.369999999999997
+81,Chhata,Bharatiya Janata Party,Indian National Congress,58.53,18.11,40.42
+82,Mant,Bharatiya Janata Party,Indian National Congress,48.58,23.99,24.59
+83,Goverdhan,Bharatiya Janata Party,Bahujan Samaj Party,48.1,30.4,17.700000000000003
+84,Mathura,Bharatiya Janata Party,Indian National Congress,63.03,25.57,37.46
+85,Baldev,Bharatiya Janata Party,Indian National Congress,46.39,27.56,18.830000000000002
+86,Etmadpur,Bharatiya Janata Party,Samajwadi Party,52.18,23.7,28.48
+87,Agra Cantonment,Bharatiya Janata Party,Samajwadi Party,49.05,32.73,16.32
+88,Agra South,Bharatiya Janata Party,Samajwadi Party,54.26,32.76,21.5
+89,Agra North,Bharatiya Janata Party,Samajwadi Party,65.03,20.13,44.900000000000006
+90,Agra Rural,Bharatiya Janata Party,Indian National Congress,44.07,36.36,7.710000000000001
+91,Fatehpur Sikri,Bharatiya Janata Party,Indian National Congress,38.21,29.35,8.86
+92,Kheragarh,Indian National Congress,Bharatiya Janata Party,48.5,37.83,-10.670000000000002
+93,Fatehabad,Bharatiya Janata Party,Indian National Congress,52.04,37.74,14.299999999999997
+94,Bah,Indian National Congress,Bharatiya Janata Party,45.85,43.8,-2.0500000000000043
+95,Tundla,Bharatiya Janata Party,Samajwadi Party,46.19,38.8,7.390000000000001
+96,Jasrana,Samajwadi Party,Bharatiya Janata Party,50.84,39.46,-11.380000000000003
+97,Firozabad,Samajwadi Party,Bharatiya Janata Party,50.36,43.66,-6.700000000000003
+98,Shikohabad,Samajwadi Party,Bharatiya Janata Party,51.87,37.77,-14.099999999999994
+99,Sirsaganj,Samajwadi Party,Bharatiya Janata Party,54.46,36.75,-17.71
+100,Kasganj,Bharatiya Janata Party,Samajwadi Party,50.37,39.98,10.39
+101,Amanpur,Bharatiya Janata Party,Samajwadi Party,46.41,43.85,2.559999999999995
+102,Patiyali,Samajwadi Party,Bharatiya Janata Party,56.46,34.92,-21.54
+103,Aliganj,Samajwadi Party,Bharatiya Janata Party,52.21,42.35,-9.86
+104,Etah,Samajwadi Party,Bharatiya Janata Party,50.48,42.51,-7.969999999999999
+105,Marhara,Bharatiya Janata Party,Samajwadi Party,46.79,45.37,1.4200000000000017
+106,Jalesar,Bharatiya Janata Party,Samajwadi Party,45.21,40.1,5.109999999999999
+107,Mainpuri,Samajwadi Party,Bharatiya Janata Party,52.9,39.52,-13.379999999999995
+108,Bhongaon,Samajwadi Party,Bharatiya Janata Party,50.24,43.2,-7.039999999999999
+109,Kishni,Samajwadi Party,Bharatiya Janata Party,54.82,36.6,-18.22
+110,Karhal,Samajwadi Party,Bharatiya Janata Party,59.14,33.75,-25.39
+111,Gunnaur,Samajwadi Party,Bharatiya Janata Party,54.64,36.72,-17.92
+112,Bisauli,Bharatiya Janata Party,Samajwadi Party,45.38,40.41,4.970000000000006
+113,Sahaswan,Samajwadi Party,Bharatiya Janata Party,52.48,36.56,-15.919999999999995
+114,Bilsit,Bharatiya Janata Party,Samajwadi Party,47.24,36.46,10.780000000000001
+115,Badaun,Bharatiya Janata Party,Samajwadi Party,48.76,41.38,7.3799999999999955
+116,Shekhupur,Samajwadi Party,Bharatiya Janata Party,46.57,39.86,-6.710000000000001
+117,Dataganj,Bharatiya Janata Party,Samajwadi Party,45.26,43.86,1.3999999999999986
+118,Baheri,Samajwadi Party,Bharatiya Janata Party,45.94,44.95,-0.9899999999999949
+119,Meerganj,Bharatiya Janata Party,Samajwadi Party,54.97,42.69,12.280000000000001
+120,Bhojipura,Samajwadi Party,Bharatiya Janata Party,51.6,46.54,-5.060000000000002
+121,Nawabganj,Samajwadi Party,Bharatiya Janata Party,49.16,48.74,-0.4199999999999946
+122,Faridpur,Samajwadi Party,Bharatiya Janata Party,47.56,42.44,-5.1200000000000045
+123,Bithari Chainpur,Samajwadi Party,Bharatiya Janata Party,46.27,45.53,-0.740000000000002
+124,Bareilly,Bharatiya Janata Party,Samajwadi Party,53.24,45.43,7.810000000000002
+125,Bareilly Cantonment,Bharatiya Janata Party,Samajwadi Party,50.21,48.49,1.7199999999999989
+126,Aonla,Bharatiya Janata Party,Samajwadi Party,45.26,43.86,1.3999999999999986
+127,Pilibhit,Bharatiya Janata Party,Samajwadi Party,50.84,43.11,7.730000000000004
+128,Barkhera,Bharatiya Janata Party,Samajwadi Party,63.32,31.38,31.94
+129,Puranpur,Bharatiya Janata Party,Samajwadi Party,53.52,36.46,17.060000000000002
+130,Bisalpur,Bharatiya Janata Party,Samajwadi Party,49.7,35.26,14.440000000000005
+131,Katra,Bharatiya Janata Party,Samajwadi Party,46.57,43.12,3.450000000000003
+132,Jalalabad,Samajwadi Party,Bharatiya Janata Party,51.07,41.48,-9.590000000000003
+133,Tilhar,Samajwadi Party,Bharatiya Janata Party,47.15,43.26,-3.8900000000000006
+134,Powayan,Bharatiya Janata Party,Samajwadi Party,56.26,31.72,24.54
+135,Shahjahanpur,Bharatiya Janata Party,Samajwadi Party,48.03,46.45,1.5799999999999983
+136,Dadraul,Bharatiya Janata Party,Samajwadi Party,48.54,40.15,8.39
+137,Palia,Bharatiya Janata Party,Samajwadi Party,45.12,42.17,2.9499999999999957
+138,Nighasan,Bharatiya Janata Party,Samajwadi Party,48.12,40.95,7.169999999999995
+139,Gola Gokrannath,Samajwadi Party,Bharatiya Janata Party,49.08,38.53,-10.549999999999997
+140,Sri Nagar,Samajwadi Party,Bharatiya Janata Party,49.41,38.91,-10.5
+141,Dhaurahra,Bharatiya Janata Party,Samajwadi Party,41.19,38.41,2.780000000000001
+142,Lakhimpur,Samajwadi Party,Bharatiya Janata Party,47.69,44.9,-2.789999999999999
+143,Kasta,Samajwadi Party,Bharatiya Janata Party,40.73,37.97,-2.759999999999998
+144,Mohammadi,Samajwadi Party,Bharatiya Janata Party,37.45,36.04,-1.4100000000000037
+145,Maholi,Bharatiya Janata Party,Samajwadi Party,40.97,40.68,0.28999999999999915
+146,Sitapur,Indian National Congress,Bharatiya Janata Party,49.53,42.13,-7.399999999999999
+147,Hargaon,Samajwadi Party,Bharatiya Janata Party,42.36,41.46,-0.8999999999999986
+148,Laharpur,Indian National Congress,Bharatiya Janata Party,48.99,38.22,-10.770000000000003
+149,Biswan,Indian National Congress,Bharatiya Janata Party,53.35,34.46,-18.89
+150,Sevata,Bharatiya Janata Party,Indian National Congress,46.03,39.64,6.390000000000001
+151,Mahmoodabad,Indian National Congress,Bharatiya Janata Party,49.17,39.76,-9.410000000000004
+152,Sidhauli,Samajwadi Party,Bharatiya Janata Party,56.49,33.43,-23.060000000000002
+153,Misrikh,Samajwadi Party,Bharatiya Janata Party,47.79,37.65,-10.14
+154,Sawaijpur,Bharatiya Janata Party,Samajwadi Party,48.15,39.96,8.189999999999998
+155,Shahabad,Samajwadi Party,Bharatiya Janata Party,44.29,41.51,-2.780000000000001
+156,Hardoi,Bharatiya Janata Party,Samajwadi Party,48.93,38.41,10.520000000000003
+157,Gopamau,Samajwadi Party,Bharatiya Janata Party,42.72,41.48,-1.240000000000002
+158,Sandi,Samajwadi Party,Bharatiya Janata Party,43.53,40.42,-3.1099999999999994
+159,Bilgram-Mallanwan,Bharatiya Janata Party,Samajwadi Party,44.19,41.67,2.519999999999996
+160,Balamau,Bharatiya Janata Party,Samajwadi Party,45.37,41.7,3.6699999999999946
+161,Sandila,Bharatiya Janata Party,Samajwadi Party,51.51,38.29,13.219999999999999
+162,Bangarmau,Samajwadi Party,Bharatiya Janata Party,44.27,44.26,-0.010000000000005116
+163,Safipur,Bharatiya Janata Party,Samajwadi Party,46.45,45.38,1.0700000000000003
+164,Mohan,Bharatiya Janata Party,Samajwadi Party,48.89,43.31,5.579999999999998
+165,Unnao,Bharatiya Janata Party,Samajwadi Party,49.49,44.92,4.57
+166,Bhagwantnagar,Bharatiya Janata Party,Samajwadi Party,46.37,44.75,1.6199999999999974
+167,Purwa,Bharatiya Janata Party,Samajwadi Party,48.26,44.35,3.9099999999999966
+168,Malihabad,Samajwadi Party,Bharatiya Janata Party,48.56,42.59,-5.969999999999999
+169,Bakshi Ka Talab,Bharatiya Janata Party,Samajwadi Party,46.51,45.21,1.2999999999999972
+170,Sarojini Nagar,Bharatiya Janata Party,Samajwadi Party,50.93,42.72,8.21
+171,Lucknow West,Samajwadi Party,Bharatiya Janata Party,49.21,46.99,-2.219999999999999
+172,Lucknow North,Bharatiya Janata Party,Samajwadi Party,55.74,40.32,15.420000000000002
+173,Lucknow East,Bharatiya Janata Party,Samajwadi Party,62.36,32.87,29.490000000000002
+174,Lucknow Central,Samajwadi Party,Bharatiya Janata Party,50.34,46.5,-3.8400000000000034
+175,Lucknow Cantonment,Bharatiya Janata Party,Samajwadi Party,57.73,37.45,20.279999999999994
+176,Mohanlalganj,Samajwadi Party,Bharatiya Janata Party,52.68,39.62,-13.060000000000002
+177,Bachhrawan,Indian National Congress,Bharatiya Janata Party,64.78,29.99,-34.790000000000006
+178,Tiloi,Indian National Congress,Bharatiya Janata Party,51.57,42.36,-9.21
+179,Harchandpur,Indian National Congress,Bharatiya Janata Party,61.83,33.02,-28.809999999999995
+180,Raebareli,Indian National Congress,Bharatiya Janata Party,71.17,24.33,-46.84
+181,Salon,Indian National Congress,Bharatiya Janata Party,60.17,33.8,-26.370000000000005
+182,Sareni,Indian National Congress,Bharatiya Janata Party,65.27,29.67,-35.599999999999994
+183,Unchahar,Indian National Congress,Bharatiya Janata Party,67.38,26.46,-40.919999999999995
+184,Jagdishpur,Indian National Congress,Bharatiya Janata Party,49.75,42.19,-7.560000000000002
+185,Gauriganj,Indian National Congress,Bharatiya Janata Party,55.19,38.2,-16.989999999999995
+186,Amethi,Indian National Congress,Bharatiya Janata Party,58.48,32.72,-25.759999999999998
+187,Isauli,Samajwadi Party,Bharatiya Janata Party,49.35,39.6,-9.75
+188,Sultanpur,Samajwadi Party,Bharatiya Janata Party,46.77,39.34,-7.43
+189,Sadar,Samajwadi Party,Bharatiya Janata Party,38.95,38.36,-0.5900000000000034
+190,Lambhua,Samajwadi Party,Bharatiya Janata Party,42.91,37.46,-5.449999999999996
+191,Kadipur,Bharatiya Janata Party,Samajwadi Party,39.28,37.24,2.039999999999999
+192,Kaimganj,Samajwadi Party,Bharatiya Janata Party,48.93,44.24,-4.689999999999998
+193,Amritpur,Bharatiya Janata Party,Samajwadi Party,51.21,43.08,8.130000000000003
+194,Farrukhabad,Bharatiya Janata Party,Samajwadi Party,50.2,44.44,5.760000000000005
+195,Bhojpur,Bharatiya Janata Party,Samajwadi Party,49.43,44.83,4.600000000000001
+196,Chhibramau,Samajwadi Party,Bharatiya Janata Party,56.29,38.3,-17.990000000000002
+197,Tirwa,Samajwadi Party,Bharatiya Janata Party,53.85,39.3,-14.550000000000004
+198,Kannauj,Samajwadi Party,Bharatiya Janata Party,51.75,38.96,-12.79
+199,Jaswantnagar,Samajwadi Party,Bharatiya Janata Party,64.59,27.55,-37.040000000000006
+200,Etawah,Samajwadi Party,Bharatiya Janata Party,47.57,46.23,-1.3400000000000034
+201,Bharthana,Samajwadi Party,Bharatiya Janata Party,49.32,38.42,-10.899999999999999
+202,Bidhuna,Samajwadi Party,Bharatiya Janata Party,53.36,35.59,-17.769999999999996
+203,Dibiyapur,Samajwadi Party,Bharatiya Janata Party,48.47,39.56,-8.909999999999997
+204,Auraiya,Samajwadi Party,Bharatiya Janata Party,47.91,40.36,-7.549999999999997
+205,Rasulabad,Samajwadi Party,Bharatiya Janata Party,46.82,41.84,-4.979999999999997
+206,Akbarpur-Raniya,Samajwadi Party,Bharatiya Janata Party,51.99,37.87,-14.120000000000005
+207,Sikandra,Bharatiya Janata Party,Samajwadi Party,44.28,43.68,0.6000000000000014
+208,Bhognipur,Samajwadi Party,Bharatiya Janata Party,51.91,36.84,-15.069999999999993
+209,Bilhaur,Bharatiya Janata Party,Samajwadi Party,47.38,40.26,7.1200000000000045
+210,Bithoor,Samajwadi Party,Bharatiya Janata Party,47.59,43.24,-4.350000000000001
+211,Kalyanpur,Bharatiya Janata Party,Samajwadi Party,62.2,32.58,29.620000000000005
+212,Govind Nagar,Bharatiya Janata Party,Indian National Congress,58.81,37.44,21.370000000000005
+213,Sishamau,Indian National Congress,Bharatiya Janata Party,57.77,40.25,-17.520000000000003
+214,Arya Nagar,Indian National Congress,Bharatiya Janata Party,53.05,45.42,-7.6299999999999955
+215,Kidwai Nagar,Bharatiya Janata Party,Indian National Congress,63.89,34.2,29.689999999999998
+216,Kanpur Cantonment,Indian National Congress,Bharatiya Janata Party,60.45,37.59,-22.86
+217,Maharajpur,Bharatiya Janata Party,Samajwadi Party,56.33,37.07,19.259999999999998
+218,Ghatampur,Samajwadi Party,Bharatiya Janata Party,48.07,38.37,-9.700000000000003
+219,Madhogarh,Samajwadi Party,Bharatiya Janata Party,46.29,42.68,-3.6099999999999994
+220,Kalpi,Samajwadi Party,Bharatiya Janata Party,48.37,40.16,-8.21
+221,Orai,Samajwadi Party,Bharatiya Janata Party,48.31,43.67,-4.640000000000001
+222,Babina,Bharatiya Janata Party,Indian National Congress,50.34,42.18,8.160000000000004
+223,Jhansi Nagar,Bharatiya Janata Party,Indian National Congress,54.82,42.16,12.660000000000004
+224,Mauranipur,Indian National Congress,Bharatiya Janata Party,48.85,43.07,-5.780000000000001
+225,Garautha,Bharatiya Janata Party,Samajwadi Party,47.17,39.74,7.43
+226,Lalitpur,Bharatiya Janata Party,Indian National Congress,53.54,38.0,15.54
+227,Mehroni,Bharatiya Janata Party,Indian National Congress,48.14,42.69,5.450000000000003
+228,Hamirpur,Samajwadi Party,Bharatiya Janata Party,48.73,40.63,-8.099999999999994
+229,Rath,Bharatiya Janata Party,Samajwadi Party,45.18,44.69,0.490000000000002
+230,Mahoba,Bharatiya Janata Party,Samajwadi Party,47.36,40.24,7.119999999999997
+231,Charkhari,Samajwadi Party,Bharatiya Janata Party,43.48,42.61,-0.8699999999999974
+232,Tindwari,Bharatiya Janata Party,Samajwadi Party,43.66,40.96,2.6999999999999957
+233,Baberu,Samajwadi Party,Bharatiya Janata Party,44.54,30.02,-14.52
+234,Naraini,Samajwadi Party,Bharatiya Janata Party,40.86,32.54,-8.32
+235,Banda,Bharatiya Janata Party,Samajwadi Party,40.92,38.92,2.0
+236,Chitrakoot,Samajwadi Party,Bahujan Samaj Party,39.04,27.62,-11.419999999999998
+237,Manikpur,Samajwadi Party,Bahujan Samaj Party,31.06,31.02,-0.03999999999999915
+238,Jahanabad,Samajwadi Party,Bharatiya Janata Party,48.3,43.89,-4.409999999999997
+239,Bindki,Samajwadi Party,Bharatiya Janata Party,46.68,41.71,-4.969999999999999
+240,Fatehpur,Samajwadi Party,Bharatiya Janata Party,44.87,43.26,-1.6099999999999994
+241,Ayah Shah,Bharatiya Janata Party,Samajwadi Party,43.95,41.01,2.940000000000005
+242,Husainganj,Samajwadi Party,Bharatiya Janata Party,48.59,37.33,-11.260000000000005
+243,Khaga,Bharatiya Janata Party,Samajwadi Party,42.92,41.51,1.4100000000000037
+244,Rampur Khas,Samajwadi Party,Bharatiya Janata Party,47.51,41.3,-6.210000000000001
+245,Babaganj,Samajwadi Party,Bharatiya Janata Party,51.82,38.83,-12.990000000000002
+246,Kunda,Samajwadi Party,Bharatiya Janata Party,56.22,36.22,-20.0
+247,Vishwanathganj,Bharatiya Janata Party,Samajwadi Party,44.31,42.58,1.730000000000004
+248,Pratapgarh,Samajwadi Party,Bharatiya Janata Party,46.45,41.74,-4.710000000000001
+249,Patti,Samajwadi Party,Bharatiya Janata Party,49.92,32.95,-16.97
+250,Raniganj,Samajwadi Party,Bharatiya Janata Party,46.7,38.55,-8.150000000000006
+251,Sirathu,Samajwadi Party,Bharatiya Janata Party,49.27,41.22,-8.050000000000004
+252,Manjhanpur,Samajwadi Party,Bharatiya Janata Party,49.53,40.23,-9.300000000000004
+253,Chail,Samajwadi Party,Bharatiya Janata Party,47.0,43.49,-3.509999999999998
+254,Phaphamau,Samajwadi Party,Bharatiya Janata Party,45.46,40.94,-4.520000000000003
+255,Soraon,Samajwadi Party,Bharatiya Janata Party,45.13,39.07,-6.060000000000002
+256,Phulpur,Samajwadi Party,Bharatiya Janata Party,46.31,38.61,-7.700000000000003
+257,Pratappur,Trinamool Congress,Bharatiya Janata Party,43.17,39.53,-3.6400000000000006
+258,Handia,Bharatiya Janata Party,Trinamool Congress,43.32,37.95,5.369999999999997
+259,Meja,Indian National Congress,Bharatiya Janata Party,49.76,39.97,-9.79
+260,Karachhana,Indian National Congress,Bharatiya Janata Party,50.21,40.52,-9.689999999999998
+261,Allahabad West,Bharatiya Janata Party,Samajwadi Party,51.0,43.91,7.090000000000003
+262,Allahabad North,Bharatiya Janata Party,Samajwadi Party,56.88,38.4,18.480000000000004
+263,Allahabad South,Bharatiya Janata Party,Indian National Congress,51.18,47.07,4.109999999999999
+264,Bara,Indian National Congress,Bharatiya Janata Party,48.87,40.24,-8.629999999999995
+265,Koraon,Indian National Congress,Bharatiya Janata Party,47.9,42.07,-5.829999999999998
+266,Kursi,Indian National Congress,Bharatiya Janata Party,55.24,38.67,-16.57
+267,Ram Nagar,Indian National Congress,Bharatiya Janata Party,54.17,41.26,-12.910000000000004
+268,Barabanki,Indian National Congress,Bharatiya Janata Party,59.12,35.38,-23.739999999999995
+269,Zaidpur,Indian National Congress,Bharatiya Janata Party,58.44,37.18,-21.259999999999998
+270,Dariyabad,Samajwadi Party,Bharatiya Janata Party,49.32,45.53,-3.789999999999999
+271,Rudauli,Samajwadi Party,Bharatiya Janata Party,49.32,43.77,-5.549999999999997
+272,Haidergarh,Indian National Congress,Bharatiya Janata Party,50.79,44.09,-6.699999999999996
+273,Milkipur,Samajwadi Party,Bharatiya Janata Party,45.89,42.18,-3.710000000000001
+274,Bikapur,Samajwadi Party,Bharatiya Janata Party,52.45,39.75,-12.700000000000003
+275,Ayodhya,Bharatiya Janata Party,Samajwadi Party,47.6,45.48,2.1200000000000045
+276,Goshainganj,Samajwadi Party,Bharatiya Janata Party,46.32,38.77,-7.549999999999997
+277,Katehari,Samajwadi Party,Bharatiya Janata Party,43.44,36.57,-6.869999999999997
+278,Tanda,Samajwadi Party,Bharatiya Janata Party,53.39,29.08,-24.310000000000002
+279,Alapur,Samajwadi Party,Bharatiya Janata Party,44.36,33.75,-10.61
+280,Jalalpur,Samajwadi Party,Bharatiya Janata Party,43.67,33.01,-10.660000000000004
+281,Akbarpur,Samajwadi Party,Bharatiya Janata Party,45.36,35.58,-9.780000000000001
+282,Balha,Bharatiya Janata Party,Samajwadi Party,49.72,41.75,7.969999999999999
+283,Nanpara,Bharatiya Janata Party,Samajwadi Party,47.92,44.25,3.6700000000000017
+284,Matera,Samajwadi Party,Bharatiya Janata Party,49.36,42.07,-7.289999999999999
+285,Mahasi,Bharatiya Janata Party,Samajwadi Party,59.68,31.93,27.75
+286,Bahraich,Samajwadi Party,Bharatiya Janata Party,48.01,45.82,-2.1899999999999977
+287,Payagpur,Bharatiya Janata Party,Samajwadi Party,51.55,40.92,10.629999999999995
+288,Kaiserganj,Samajwadi Party,Bharatiya Janata Party,48.17,45.13,-3.039999999999999
+289,Bhinga,Samajwadi Party,Bharatiya Janata Party,47.51,39.94,-7.57
+290,Shravasti,Samajwadi Party,Bharatiya Janata Party,49.51,40.27,-9.239999999999995
+291,Tulsipur,Samajwadi Party,Bharatiya Janata Party,50.07,41.79,-8.280000000000001
+292,Gainsari,Samajwadi Party,Bharatiya Janata Party,50.69,39.12,-11.57
+293,Utraula,Samajwadi Party,Bharatiya Janata Party,49.42,45.73,-3.690000000000005
+294,Balrampur,Bharatiya Janata Party,Samajwadi Party,46.82,46.54,0.28000000000000114
+295,Mehnaun,Bharatiya Janata Party,Samajwadi Party,50.03,44.96,5.07
+296,Gonda,Bharatiya Janata Party,Samajwadi Party,50.17,45.64,4.530000000000001
+297,Katra Bazar,Bharatiya Janata Party,Samajwadi Party,53.77,39.89,13.880000000000003
+298,Colonelganj,Bharatiya Janata Party,Samajwadi Party,52.31,41.69,10.620000000000005
+299,Tarabganj,Bharatiya Janata Party,Samajwadi Party,66.71,27.78,38.92999999999999
+300,Mankapur,Bharatiya Janata Party,Samajwadi Party,57.43,37.31,20.119999999999997
+301,Gaura,Samajwadi Party,Bharatiya Janata Party,46.92,45.62,-1.3000000000000043
+302,Shohratgarh,Bharatiya Janata Party,Samajwadi Party,46.08,39.67,6.409999999999997
+303,Kapilvastu,Bharatiya Janata Party,Samajwadi Party,47.62,40.22,7.399999999999999
+304,Bansi,Bharatiya Janata Party,Samajwadi Party,47.25,39.1,8.149999999999999
+305,Itwa,Samajwadi Party,Bharatiya Janata Party,44.37,42.93,-1.4399999999999977
+306,Domariyaganj,Samajwadi Party,Bharatiya Janata Party,43.31,42.91,-0.4000000000000057
+307,Harraiya,Bharatiya Janata Party,Samajwadi Party,45.86,44.56,1.2999999999999972
+308,Kaptanganj,Samajwadi Party,Bharatiya Janata Party,51.47,36.19,-15.280000000000001
+309,Rudhauli,Samajwadi Party,Bharatiya Janata Party,49.44,39.09,-10.349999999999994
+310,Basti Sadar,Samajwadi Party,Bharatiya Janata Party,48.13,38.62,-9.510000000000005
+311,Mahadewa,Samajwadi Party,Bharatiya Janata Party,49.32,37.12,-12.200000000000003
+312,Menhdawal,Samajwadi Party,Bharatiya Janata Party,46.58,40.87,-5.710000000000001
+313,Khalilabad,Samajwadi Party,Bharatiya Janata Party,53.89,32.05,-21.840000000000003
+314,Dhanghata,Samajwadi Party,Bharatiya Janata Party,44.35,37.63,-6.719999999999999
+315,Pharenda,Indian National Congress,Bharatiya Janata Party,50.18,43.88,-6.299999999999997
+316,Nautanwa,Bharatiya Janata Party,Indian National Congress,47.98,46.49,1.4899999999999949
+317,Siswa,Bharatiya Janata Party,Indian National Congress,53.42,41.89,11.530000000000001
+318,Maharajganj,Bharatiya Janata Party,Indian National Congress,47.79,47.73,0.060000000000002274
+319,Paniyara,Bharatiya Janata Party,Indian National Congress,50.14,44.13,6.009999999999998
+320,Caimpiyarganj,Bharatiya Janata Party,Samajwadi Party,49.62,40.9,8.719999999999999
+321,Pipraich,Bharatiya Janata Party,Samajwadi Party,51.89,40.43,11.46
+322,Gorakhpur Urban,Bharatiya Janata Party,Samajwadi Party,58.58,37.74,20.839999999999996
+323,Gorakhpur Rural,Bharatiya Janata Party,Samajwadi Party,47.74,46.44,1.3000000000000043
+324,Sahajanwa,Bharatiya Janata Party,Samajwadi Party,45.7,43.26,2.440000000000005
+325,Khajani,Bharatiya Janata Party,Samajwadi Party,43.13,37.48,5.650000000000006
+326,Chauri-Chaura,Bharatiya Janata Party,Indian National Congress,50.07,41.88,8.189999999999998
+327,Bansgaon,Indian National Congress,Bharatiya Janata Party,46.52,41.34,-5.18
+328,Chillupar,Indian National Congress,Bharatiya Janata Party,46.35,41.46,-4.890000000000001
+329,Khadda,Samajwadi Party,Bharatiya Janata Party,42.88,41.36,-1.5200000000000031
+330,Padrauna,Bharatiya Janata Party,Samajwadi Party,45.04,40.29,4.75
+331,Tamkuhi Raj,Bharatiya Janata Party,Indian National Congress,52.27,39.41,12.860000000000007
+332,Fazilnagar,Bharatiya Janata Party,Indian National Congress,50.02,43.55,6.470000000000006
+333,Kushinagar,Bharatiya Janata Party,Samajwadi Party,48.33,41.92,6.409999999999997
+334,Hata,Bharatiya Janata Party,Samajwadi Party,53.1,37.81,15.29
+335,Ramkola,Bharatiya Janata Party,Samajwadi Party,51.22,38.17,13.049999999999997
+336,Rudrapur,Bharatiya Janata Party,Indian National Congress,50.65,42.44,8.21
+337,Deoria,Bharatiya Janata Party,Indian National Congress,49.78,45.34,4.439999999999998
+338,Pathardeva,Indian National Congress,Bharatiya Janata Party,48.74,45.85,-2.8900000000000006
+339,Rampur Karkhana,Indian National Congress,Bharatiya Janata Party,48.7,43.43,-5.270000000000003
+340,Bhatpar Rani,Bharatiya Janata Party,Samajwadi Party,49.06,41.53,7.530000000000001
+341,Salempur,Samajwadi Party,Bharatiya Janata Party,47.1,41.96,-5.140000000000001
+342,Barhaj,Indian National Congress,Bharatiya Janata Party,48.02,43.64,-4.380000000000003
+343,Atraulia,Samajwadi Party,Bharatiya Janata Party,40.42,37.02,-3.3999999999999986
+344,Gopalpur,Samajwadi Party,Bharatiya Janata Party,48.87,31.68,-17.189999999999998
+345,Sagri,Samajwadi Party,Bharatiya Janata Party,46.18,33.86,-12.32
+346,Mubarakpur,Samajwadi Party,Bharatiya Janata Party,53.0,27.39,-25.61
+347,Azamgarh,Samajwadi Party,Bharatiya Janata Party,48.06,37.11,-10.950000000000003
+348,Nizamabad,Samajwadi Party,Bharatiya Janata Party,49.59,26.89,-22.700000000000003
+349,Phoolpur Pawai,Samajwadi Party,Bharatiya Janata Party,46.36,29.58,-16.78
+350,Didarganj,Samajwadi Party,Bharatiya Janata Party,42.74,34.07,-8.670000000000002
+351,Lalganj,Samajwadi Party,Bharatiya Janata Party,40.95,33.43,-7.520000000000003
+352,Mehnagar,Samajwadi Party,Bharatiya Janata Party,44.48,34.44,-10.04
+353,Madhuban,Samajwadi Party,Suheldev Bharatiya Samaj Party,39.9,31.88,-8.02
+354,Ghosi,Samajwadi Party,Suheldev Bharatiya Samaj Party,43.31,30.2,-13.110000000000003
+355,Muhammadabad-Gohna,Samajwadi Party,Suheldev Bharatiya Samaj Party,42.9,24.8,-18.099999999999998
+356,Mau,Samajwadi Party,Suheldev Bharatiya Samaj Party,51.18,20.82,-30.36
+357,Belthara Road,Samajwadi Party,Bharatiya Janata Party,43.13,38.12,-5.010000000000005
+358,Rasara,Samajwadi Party,Suheldev Bharatiya Samaj Party,37.79,35.08,-2.710000000000001
+359,Sikanderpur,Samajwadi Party,Bharatiya Janata Party,45.32,40.91,-4.410000000000004
+360,Phephana,Samajwadi Party,Bharatiya Janata Party,45.72,43.78,-1.9399999999999977
+361,Ballia Nagar,Bharatiya Janata Party,Samajwadi Party,48.77,45.77,3.0
+362,Bansdih,Bharatiya Janata Party,Samajwadi Party,48.56,44.2,4.359999999999999
+363,Bairia,Samajwadi Party,Bharatiya Janata Party,48.06,44.3,-3.760000000000005
+364,Badlapur,Samajwadi Party,Bharatiya Janata Party,43.46,38.04,-5.420000000000002
+365,Shahganj,Samajwadi Party,Bharatiya Janata Party,44.25,36.61,-7.640000000000001
+366,Jaunpur,Samajwadi Party,Bharatiya Janata Party,48.06,38.88,-9.18
+367,Malhani,Samajwadi Party,Bharatiya Janata Party,48.51,33.91,-14.600000000000001
+368,Mungra Badshahpur,Samajwadi Party,Bharatiya Janata Party,46.04,38.73,-7.310000000000002
+369,Machhlishahr,Samajwadi Party,Bharatiya Janata Party,46.37,35.16,-11.21
+370,Mariyahu,Bharatiya Janata Party,Samajwadi Party,41.59,41.01,0.5800000000000054
+371,Zafrabad,Samajwadi Party,Bharatiya Janata Party,43.16,39.46,-3.6999999999999957
+372,Kerakat,Samajwadi Party,Bharatiya Janata Party,42.04,36.29,-5.75
+373,Jakhanian,Samajwadi Party,Bharatiya Janata Party,44.85,34.64,-10.21
+374,Saidpur,Samajwadi Party,Bharatiya Janata Party,48.15,32.26,-15.89
+375,Ghazipur Sadar,Samajwadi Party,Bharatiya Janata Party,46.37,41.21,-5.159999999999997
+376,Jangipur,Samajwadi Party,Bharatiya Janata Party,47.06,34.75,-12.310000000000002
+377,Zahoorabad,Samajwadi Party,Bharatiya Janata Party,44.21,38.27,-5.939999999999998
+378,Mohammadabad,Samajwadi Party,Bharatiya Janata Party,48.29,37.51,-10.780000000000001
+379,Zamania,Samajwadi Party,Bharatiya Janata Party,47.85,37.56,-10.29
+380,Mughalsarai,Samajwadi Party,Bharatiya Janata Party,46.61,40.87,-5.740000000000002
+381,Sakaldiha,Samajwadi Party,Bharatiya Janata Party,44.73,34.23,-10.5
+382,Saiyadraja,Samajwadi Party,Bharatiya Janata Party,39.59,38.92,-0.6700000000000017
+383,Chakia,Samajwadi Party,Apna Dal (Sonelal),46.09,32.73,-13.360000000000007
+384,Pindra,Bharatiya Janata Party,Samajwadi Party,44.15,39.93,4.219999999999999
+385,Ajagara,Samajwadi Party,Bharatiya Janata Party,41.04,40.94,-0.10000000000000142
+386,Shivpur,Bharatiya Janata Party,Samajwadi Party,46.49,40.41,6.080000000000005
+387,Rohaniya,Bharatiya Janata Party,Indian National Congress,51.83,41.15,10.68
+388,Varanasi North,Bharatiya Janata Party,Indian National Congress,54.59,42.29,12.300000000000004
+389,Varanasi South,Bharatiya Janata Party,Indian National Congress,53.62,44.78,8.839999999999996
+390,Varanasi Cantonment,Bharatiya Janata Party,Indian National Congress,60.68,36.44,24.240000000000002
+391,Sevapuri,Bharatiya Janata Party,Indian National Congress,50.05,39.88,10.169999999999995
+392,Bhadohi,Bharatiya Janata Party,Trinamool Congress,40.24,38.75,1.490000000000002
+393,Gyanpur,Bharatiya Janata Party,Trinamool Congress,46.52,33.79,12.730000000000004
+394,Aurai,Bharatiya Janata Party,Trinamool Congress,42.88,37.55,5.330000000000005
+395,Chhanbey,Apna Dal (Sonelal),Samajwadi Party,40.23,36.28,3.9499999999999957
+396,Mirzapur,Apna Dal (Sonelal),Samajwadi Party,47.4,39.76,7.640000000000001
+397,Majhawan,Apna Dal (Sonelal),Samajwadi Party,39.48,38.74,0.7399999999999949
+398,Chunar,Apna Dal (Sonelal),Samajwadi Party,47.08,38.32,8.759999999999998
+399,Marihan,Samajwadi Party,Apna Dal (Sonelal),42.86,39.82,-3.039999999999999
+400,Ghorawal,Samajwadi Party,Apna Dal (Sonelal),45.67,33.66,-12.010000000000005
+401,Robertsganj,Samajwadi Party,Apna Dal (Sonelal),46.09,35.49,-10.600000000000001
+402,Obra,Samajwadi Party,Apna Dal (Sonelal),41.5,38.31,-3.1899999999999977
+403,Duddhi,Samajwadi Party,Apna Dal (Sonelal),50.26,27.9,-22.36

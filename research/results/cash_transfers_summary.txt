@@ -1,0 +1,30 @@
+Elections: 54 (2016-2026; J&K 2024 excluded, no incumbent government)
+H7a  scheme in force                       returned  7/12 = 58%  (95% CI 32%-81%)
+     no scheme                             returned 20/42 = 48%  (95% CI 33%-62%)
+     Fisher exact: odds ratio 1.54, p = 0.745  -> not supported at alpha .05
+
+Exploratory (post hoc, after the 2026 results; treat as hypotheses for the next cycle, not findings):
+H7d  fresh scheme (first paid <=12 months) returned  5/ 7 = 71%  (95% CI 36%-92%)
+     old scheme (>12 months)               returned  2/ 5 = 40%  (95% CI 12%-77%)
+     fresh vs no-scheme Fisher p = 0.417; fresh vs old p = 0.558
+H7e  scheme, challenger outbid             returned  3/ 5 = 60%  (95% CI 23%-88%)
+     scheme, no outbid coded               returned  4/ 7 = 57%  (95% CI 25%-84%)
+
+Logit: returned ~ scheme + BJP/NDA incumbent
+     scheme         OR 1.51 (95% CI 0.38-5.98), p = 0.555
+     bjp_incumbent  OR 4.02 (95% CI 1.29-12.59), p = 0.017
+
+Scheme cases:
+ year          state        incumbent  scheme  months_before_poll challenger_outbid incumbent_returned
+ 2019 Andhra Pradesh              TDP       1                 2.0               NaN                 no
+ 2021          Assam      BJP-led NDA       1                 4.0               NaN                yes
+ 2022            Goa              BJP       1               112.0               NaN                yes
+ 2023 Madhya Pradesh              BJP       1                 5.0               NaN                yes
+ 2024 Andhra Pradesh            YSRCP       1                46.0               yes                 no
+ 2024    Maharashtra BJP-led Mahayuti       1                 3.0               yes                yes
+ 2024      Jharkhand    JMM-led INDIA       1                 3.0               yes                yes
+ 2025          Bihar              NDA       1                 2.0               yes                yes
+ 2026    West Bengal              TMC       1                55.0               yes                 no
+ 2026     Tamil Nadu              DMK       1                31.0               NaN                 no
+ 2026         Kerala              LDF       1                 2.0               NaN                 no
+ 2026          Assam              BJP       1                64.0               NaN                yes

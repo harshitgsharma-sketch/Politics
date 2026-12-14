@@ -1,0 +1,5 @@
+file,row_key,field,explanation,checked_on
+assembly.csv,2019 Odisha,winner_seats,"Dashboard counts the 146 seats declared on 23 May 2019 (BJD 112); Patkura was deferred by Cyclone Fani and won by BJD in July, giving the infobox's 113",2026-12-14
+assembly.csv,2021 West Bengal,winner_seats,"Dashboard counts the 292 seats declared on 2 May 2021 (TMC 213); Samserganj and Jangipur were deferred (COVID-19) and TMC won both later, giving 215",2026-12-14
+assembly.csv,2023 Nagaland,total_seats,"House has 60 seats; the infobox's 59 is seats polled (Akuluto won unopposed by BJP)",2026-12-14
+assembly.csv,2024 Arunachal Pradesh,total_seats,"House has 60 seats; the infobox's 50 is seats polled (10 BJP candidates won unopposed)",2026-12-14

@@ -1,0 +1,107 @@
+ATTENTION VS VOTES: 6 state elections, 5 Hindi channels, long-form titles
+titles: 8275; month-precise: 61%
+
+=== specification: wide ===
+  Delhi 2025 (31 election titles)
+    BJP         vote  47.7%  attention  29.9%  (titles  21, median views   226,041)  hype x 0.63
+    AAP         vote  45.6%  attention  60.1%  (titles  22, median views   433,528)  hype x 1.32
+    INC         vote   6.6%  attention  10.1%  (titles   5, median views   319,467)  hype x 1.51
+  Bihar 2025 (73 election titles)
+    RJD         vote  27.8%  attention  32.6%  (titles  28, median views   124,035)  hype x 1.17
+    BJP         vote  24.2%  attention   7.4%  (titles  21, median views    37,583)  hype x 0.31
+    JD(U)       vote  23.2%  attention  22.3%  (titles  28, median views    84,718)  hype x 0.96
+    INC         vote  10.5%  attention  11.2%  (titles  21, median views    56,835)  hype x 1.06
+    LJP(RV)     vote   6.0%  attention   2.5%  (titles   4, median views    67,850)  hype x 0.42
+    Jan Suraaj  vote   4.0%  attention  10.2%  (titles   4, median views   272,589)  hype x 2.54
+    AIMIM       vote   2.2%  attention  12.8%  (titles   6, median views   227,733)  hype x 5.74
+    BSP         vote   2.0%  attention   1.0%  (titles   1, median views   102,275)  hype x 0.49
+  West Bengal 2026 (83 election titles)
+    BJP         vote  48.4%  attention  50.1%  (titles  72, median views   114,897)  hype x 1.03
+    TMC         vote  42.9%  attention  47.6%  (titles  77, median views   102,228)  hype x 1.11
+    CPI(M)      vote   4.7%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+    INC         vote   3.1%  attention   2.3%  (titles   3, median views   127,925)  hype x 0.74
+    AJUP        vote   0.8%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+  Tamil Nadu 2026 (40 election titles)
+    TVK         vote  37.6%  attention  46.2%  (titles  33, median views    41,343)  hype x 1.23
+    DMK         vote  26.1%  attention  26.2%  (titles  13, median views    59,472)  hype x 1.01
+    AIADMK      vote  22.8%  attention   5.9%  (titles   5, median views    34,854)  hype x 0.26
+    NTK         vote   4.3%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+    INC         vote   3.6%  attention  18.9%  (titles   6, median views    92,868)  hype x 5.20
+    BJP         vote   3.2%  attention   2.8%  (titles   4, median views    20,500)  hype x 0.87
+    PMK         vote   2.3%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+  Kerala 2026 (27 election titles)
+    INC         vote  39.4%  attention  41.4%  (titles  18, median views    14,004)  hype x 1.05
+    CPI(M)      vote  29.8%  attention  22.6%  (titles  11, median views    12,516)  hype x 0.76
+    BJP         vote  15.6%  attention  36.1%  (titles  17, median views    12,932)  hype x 2.31
+    IUML        vote  15.1%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+  Assam 2026 (55 election titles)
+    BJP         vote  44.0%  attention  60.7%  (titles  49, median views    29,375)  hype x 1.38
+    INC         vote  34.7%  attention  38.8%  (titles  28, median views    32,832)  hype x 1.12
+    AGP         vote   7.5%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+    AIUDF       vote   6.3%  attention   0.5%  (titles   1, median views    11,377)  hype x 0.08
+    BPF         vote   4.3%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+    Raijor Dal  vote   3.1%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+  H8a: Pearson r=0.88 (p=0.000), Spearman rho=0.78 (p=0.000), n=33; RMSE 9.2%; median |attention - vote| 4.7%
+       robustness count_share: Spearman rho=0.83
+       robustness views_share: Spearman rho=0.77
+  H8b: median log hype ratio by kind: established regional -1.41 (n=14); national +0.05 (n=16); new entrant +0.22 (n=3)
+       new entrants vs rest: Mann-Whitney U p=0.130 (one-sided)
+       established regional under-attended: 10/14 below parity, sign test p=0.090
+       BJP hype ratio by election: Delhi x0.6, Bihar x0.3, West x1.0, Tamil x1.0, Kerala x2.3, Assam x1.4
+
+=== specification: narrow ===
+  Delhi 2025 (29 election titles)
+    BJP         vote  47.7%  attention  23.8%  (titles  17, median views   204,095)  hype x 0.50
+    AAP         vote  45.6%  attention  65.3%  (titles  22, median views   433,528)  hype x 1.43
+    INC         vote   6.6%  attention  10.9%  (titles   5, median views   319,467)  hype x 1.65
+  Bihar 2025 (63 election titles)
+    RJD         vote  27.8%  attention  35.7%  (titles  28, median views   124,035)  hype x 1.28
+    BJP         vote  24.2%  attention   5.0%  (titles  13, median views    37,583)  hype x 0.21
+    JD(U)       vote  23.2%  attention  24.4%  (titles  28, median views    84,718)  hype x 1.05
+    INC         vote  10.5%  attention   5.9%  (titles   6, median views    95,942)  hype x 0.56
+    LJP(RV)     vote   6.0%  attention   2.8%  (titles   4, median views    67,850)  hype x 0.46
+    Jan Suraaj  vote   4.0%  attention  11.2%  (titles   4, median views   272,589)  hype x 2.78
+    AIMIM       vote   2.2%  attention  14.0%  (titles   6, median views   227,733)  hype x 6.28
+    BSP         vote   2.0%  attention   1.1%  (titles   1, median views   102,275)  hype x 0.54
+  West Bengal 2026 (82 election titles)
+    BJP         vote  48.4%  attention  50.5%  (titles  67, median views   122,604)  hype x 1.04
+    TMC         vote  42.9%  attention  48.4%  (titles  77, median views   102,228)  hype x 1.13
+    CPI(M)      vote   4.7%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+    INC         vote   3.1%  attention   1.0%  (titles   2, median views    83,330)  hype x 0.33
+    AJUP        vote   0.8%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+  Tamil Nadu 2026 (40 election titles)
+    TVK         vote  37.6%  attention  49.3%  (titles  33, median views    41,343)  hype x 1.31
+    DMK         vote  26.1%  attention  28.0%  (titles  13, median views    59,472)  hype x 1.07
+    AIADMK      vote  22.8%  attention   6.3%  (titles   5, median views    34,854)  hype x 0.28
+    NTK         vote   4.3%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+    INC         vote   3.6%  attention  13.4%  (titles   4, median views    92,868)  hype x 3.70
+    BJP         vote   3.2%  attention   3.0%  (titles   4, median views    20,500)  hype x 0.93
+    PMK         vote   2.3%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+  Kerala 2026 (26 election titles)
+    INC         vote  39.4%  attention  39.3%  (titles  18, median views    14,004)  hype x 1.00
+    CPI(M)      vote  29.8%  attention  21.4%  (titles  11, median views    12,516)  hype x 0.72
+    BJP         vote  15.6%  attention  39.3%  (titles  16, median views    15,757)  hype x 2.51
+    IUML        vote  15.1%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+  Assam 2026 (53 election titles)
+    BJP         vote  44.0%  attention  67.9%  (titles  47, median views    33,500)  hype x 1.54
+    INC         vote  34.7%  attention  31.7%  (titles  25, median views    29,375)  hype x 0.91
+    AGP         vote   7.5%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+    AIUDF       vote   6.3%  attention   0.5%  (titles   1, median views    11,377)  hype x 0.08
+    BPF         vote   4.3%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+    Raijor Dal  vote   3.1%  attention   0.0%  (titles   0, median views         0)  hype x 0.00
+  H8a: Pearson r=0.85 (p=0.000), Spearman rho=0.76 (p=0.000), n=33; RMSE 10.7%; median |attention - vote| 4.7%
+       robustness count_share: Spearman rho=0.83
+       robustness views_share: Spearman rho=0.77
+  H8b: median log hype ratio by kind: established regional -1.38 (n=14); national -0.03 (n=16); new entrant +0.28 (n=3)
+       new entrants vs rest: Mann-Whitney U p=0.105 (one-sided)
+       established regional under-attended: 9/14 below parity, sign test p=0.212
+       BJP hype ratio by election: Delhi x0.5, Bihar x0.2, West x1.1, Tamil x1.1, Kerala x2.5, Assam x1.6
+
+=== H8c: attention measured only from titles dated before polling (month-precise or exact dates) ===
+2026 elections: titles dated 2025-07..2026-03 (polling began 2026-04-09). Bihar: exact publish_date <= 2025-11-05.
+  Bihar 2025 (34 pre-vote titles): most-attended RJD, top vote-getter RJD  RJD 34%/28%, BJP 17%/24%, JD(U) 2%/23%, INC 27%/11%, LJP(RV) 8%/6%, Jan Suraaj 12%/4%, AIMIM 0%/2%, BSP 0%/2%
+  West Bengal 2026 (3 pre-vote titles): most-attended BJP, top vote-getter BJP  BJP 53%/48%, TMC 47%/43%, CPI(M) 0%/5%, INC 0%/3%, AJUP 0%/1%
+  Tamil Nadu 2026 (3 pre-vote titles): most-attended INC, top vote-getter TVK  TVK 0%/38%, DMK 11%/26%, AIADMK 0%/23%, NTK 0%/4%, INC 89%/4%, BJP 0%/3%, PMK 0%/2%
+  Kerala 2026 (9 pre-vote titles): most-attended BJP, top vote-getter INC  INC 33%/39%, CPI(M) 2%/30%, BJP 65%/16%, IUML 0%/15%
+  Assam 2026 (5 pre-vote titles): most-attended BJP, top vote-getter BJP  BJP 62%/44%, INC 38%/35%, AGP 0%/8%, AIUDF 0%/6%, BPF 0%/4%, Raijor Dal 0%/3%
+  pre-vote Spearman rho (elections with >=10 titles, n=8): 0.79

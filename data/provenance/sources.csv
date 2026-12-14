@@ -1,0 +1,12 @@
+source_id,kind,title,locator,accessed_on,notes
+S01,official-via-encyclopedia,ECI assembly results as summarised in Wikipedia election articles,https://en.wikipedia.org/wiki/<YEAR>_<STATE>_Legislative_Assembly_election (raw cached in data/cache/wiki/),2026-12-14,Infobox seat counts; used by tools/audit_provenance.py for cross-checks
+S02,official-via-encyclopedia,ECI Lok Sabha results 2014/2019/2024 as summarised in Wikipedia,https://en.wikipedia.org/wiki/<YEAR>_Indian_general_election,2026-12-14,Infobox seats / vote share / turnout
+S03,official,MoSPI national accounts press releases (real GDP growth),https://www.mospi.gov.in/,not re-checked,FY25-26 on the 2022-23 base; FY26 provisional estimate of 2026-06-05; not independently re-checked by the audit
+S04,news,"Election and institutional calendar compiled from ECI schedules, PRS and news",https://prsindia.org/,not re-checked,Forward-looking windows; resolve as events happen
+S05,repo-analysis,Lallantop inventory title counts and median views,data/youtube/TheLallantop/videos_inventory.csv,2026-12-06,Method of the original count was not saved; numbers are approximately reproducible only
+S06,repo-ledger,Channel calls ledger,knowledge/predictions.csv,2026-12-14,calls.csv must mirror this file
+S07,estimate,Repo authors' own probabilities (dashboard outlook and scenarios),knowledge/forecasts.csv,2026-12-14,Judgement; locked and scored by tools/score_forecasts.py
+S08,public-record,Event timeline (each event carries its own 'source' field),dashboard/data/events.json,not re-checked,Most rows say 'public record'; dates not individually re-verified
+S09,news,Chief ministers and terms as of December 2026,news reports,not re-checked,Cross-checked against assembly.csv and state_history.csv for consistency only
+S10,constitution,Lok Sabha seats per state (Delimitation Order 2008),data/delimitation/state_population.csv,2026-12-14,Fixed until the 824-seat delimitation takes effect
+S11,repo-compilation,State ruling-party snapshots compiled from assembly results,dashboard/data/state_history.csv,not re-checked,Consistency-checked against states.csv for the 2026 snapshot

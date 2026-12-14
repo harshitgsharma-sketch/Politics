@@ -1,0 +1,28 @@
+H5c  Yogi's 2022 claim: 'BJP will win ~70% of the ~80 seats it failed to win in 2017'
+     Seats the 2017 NDA (BJP+AD(S)+SBSP) did not win: 78
+     BJP won 17 of them in 2022 (22%); BJP+allies won 20 (26%)
+     Verdict: MISS (pre-set bar: >= 60% counts as 'about 70%')
+     Context: of the 325 seats the NDA held after 2017, it kept 253 in 2022
+
+H5a  Uniform swing, 2022 assembly -> 2024 LS segments
+     Clean NDA-vs-PDA seats in both: 365; median swing -6.9 pp (towards NDA if +); seat-level sd 9.9 pp
+     Uniform swing reproduces the 2024 segment winner in 79% of 403 seats (no-swing baseline: 70%)
+     Pre-registered bar was 75%: met
+     Caveat: RLD and SBSP changed sides between 2022 and 2024, so in their seats the swing mixes alliance change and voter movement.
+
+H5b  2027 seats if the 2024 segment margins move uniformly (majority = 202)
+     NDA swing  -6 pp -> NDA 113 seats
+     NDA swing  -4 pp -> NDA 133 seats
+     NDA swing  -2 pp -> NDA 148 seats
+     NDA swing  +0 pp -> NDA 174 seats
+     NDA swing  +2 pp -> NDA 200 seats
+     NDA swing  +4 pp -> NDA 225 seats
+     NDA swing  +6 pp -> NDA 256 seats
+     NDA swing  +8 pp -> NDA 284 seats
+     NDA swing +10 pp -> NDA 307 seats
+     Break-even: the NDA needs a uniform swing of +2.2 pp in margin terms from its 2024 position
+     Prior status quo (mu 0, sd 6)         : P(NDA >= 202) = 38%; median 181 seats (80% interval 104-272)
+     Prior assembly rebound (mu +4, sd 6)  : P(NDA >= 202) = 64%; median 227 seats (80% interval 140-311)
+     Prior 2022-like (mu +8, sd 6)         : P(NDA >= 202) = 85%; median 274 seats (80% interval 185-343)
+     The dashboard's 65% for 'BJP keeps UP' is consistent only with a belief that UP will swing back towards the NDA by
+     several points relative to 2024 (the 'assembly rebound' prior or stronger).

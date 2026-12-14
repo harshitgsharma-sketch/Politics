@@ -1,0 +1,12 @@
+election,polls,winner_called,median_winner_err_pct,any_range_covers_all
+2024 Haryana Legislative Assembly election,7,0.14285714285714285,24.444444444444443,False
+2024 Indian general election,15,0.8666666666666667,-12.338858195211786,False
+2024 Jammu and Kashmir Legislative Assembly election,4,1.0,7.777777777777778,False
+2024 Jharkhand Legislative Assembly election,9,0.3333333333333333,24.074074074074073,True
+2024 Maharashtra Legislative Assembly election,13,0.8461538461538461,26.041666666666668,False
+2025 Bihar Legislative Assembly election,10,1.0,23.35390946502058,False
+2025 Delhi Legislative Assembly election,15,1.0,2.857142857142857,True
+2026 Assam Legislative Assembly election,8,1.0,6.944444444444445,True
+2026 Kerala Legislative Assembly election,10,1.0,18.92857142857143,False
+2026 Tamil Nadu Legislative Assembly election,15,0.06666666666666667,41.02564102564103,False
+2026 West Bengal Legislative Assembly election,5,0.8,18.027210884353742,False

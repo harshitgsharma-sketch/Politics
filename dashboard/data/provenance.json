@@ -1,0 +1,230 @@
+{
+ "audited_on": "2026-12-14",
+ "files": [
+  {
+   "file": "assembly.csv",
+   "values": 274,
+   "sources": [
+    "S01"
+   ],
+   "status": {
+    "compiled": 274
+   },
+   "cross_checked": 110,
+   "check_failures": 0
+  },
+  {
+   "file": "calendar.csv",
+   "values": 45,
+   "sources": [
+    "S04"
+   ],
+   "status": {
+    "unverified": 45
+   },
+   "cross_checked": 0,
+   "check_failures": 0
+  },
+  {
+   "file": "calls.csv",
+   "values": 10,
+   "sources": [
+    "S06"
+   ],
+   "status": {
+    "compiled": 10
+   },
+   "cross_checked": 5,
+   "check_failures": 0
+  },
+  {
+   "file": "events.json",
+   "values": 184,
+   "sources": [
+    "S08"
+   ],
+   "status": {
+    "unverified": 184
+   },
+   "cross_checked": 0,
+   "check_failures": 0
+  },
+  {
+   "file": "gdp.csv",
+   "values": 20,
+   "sources": [
+    "S03"
+   ],
+   "status": {
+    "unverified": 20
+   },
+   "cross_checked": 0,
+   "check_failures": 0
+  },
+  {
+   "file": "lallantop_coverage.csv",
+   "values": 28,
+   "sources": [
+    "S05"
+   ],
+   "status": {
+    "approximate": 28
+   },
+   "cross_checked": 0,
+   "check_failures": 0
+  },
+  {
+   "file": "lok_sabha.csv",
+   "values": 22,
+   "sources": [
+    "S02"
+   ],
+   "status": {
+    "compiled": 22
+   },
+   "cross_checked": 17,
+   "check_failures": 0
+  },
+  {
+   "file": "outlook.json",
+   "values": 36,
+   "sources": [
+    "S07"
+   ],
+   "status": {
+    "estimate": 36
+   },
+   "cross_checked": 18,
+   "check_failures": 0
+  },
+  {
+   "file": "scenarios.json",
+   "values": 12,
+   "sources": [
+    "S07"
+   ],
+   "status": {
+    "estimate": 12
+   },
+   "cross_checked": 4,
+   "check_failures": 0
+  },
+  {
+   "file": "state_history.csv",
+   "values": 351,
+   "sources": [
+    "S10",
+    "S11"
+   ],
+   "status": {
+    "compiled": 351
+   },
+   "cross_checked": 88,
+   "check_failures": 0
+  },
+  {
+   "file": "states.csv",
+   "values": 132,
+   "sources": [
+    "S09",
+    "S10"
+   ],
+   "status": {
+    "unverified": 110,
+    "compiled": 22
+   },
+   "cross_checked": 44,
+   "check_failures": 0
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "S01",
+   "kind": "official-via-encyclopedia",
+   "title": "ECI assembly results as summarised in Wikipedia election articles",
+   "locator": "https://en.wikipedia.org/wiki/<YEAR>_<STATE>_Legislative_Assembly_election (raw cached in data/cache/wiki/)",
+   "accessed_on": "2026-12-14",
+   "notes": "Infobox seat counts; used by tools/audit_provenance.py for cross-checks"
+  },
+  {
+   "source_id": "S02",
+   "kind": "official-via-encyclopedia",
+   "title": "ECI Lok Sabha results 2014/2019/2024 as summarised in Wikipedia",
+   "locator": "https://en.wikipedia.org/wiki/<YEAR>_Indian_general_election",
+   "accessed_on": "2026-12-14",
+   "notes": "Infobox seats / vote share / turnout"
+  },
+  {
+   "source_id": "S03",
+   "kind": "official",
+   "title": "MoSPI national accounts press releases (real GDP growth)",
+   "locator": "https://www.mospi.gov.in/",
+   "accessed_on": "not re-checked",
+   "notes": "FY25-26 on the 2022-23 base; FY26 provisional estimate of 2026-06-05; not independently re-checked by the audit"
+  },
+  {
+   "source_id": "S04",
+   "kind": "news",
+   "title": "Election and institutional calendar compiled from ECI schedules, PRS and news",
+   "locator": "https://prsindia.org/",
+   "accessed_on": "not re-checked",
+   "notes": "Forward-looking windows; resolve as events happen"
+  },
+  {
+   "source_id": "S05",
+   "kind": "repo-analysis",
+   "title": "Lallantop inventory title counts and median views",
+   "locator": "data/youtube/TheLallantop/videos_inventory.csv",
+   "accessed_on": "2026-12-06",
+   "notes": "Method of the original count was not saved; numbers are approximately reproducible only"
+  },
+  {
+   "source_id": "S06",
+   "kind": "repo-ledger",
+   "title": "Channel calls ledger",
+   "locator": "knowledge/predictions.csv",
+   "accessed_on": "2026-12-14",
+   "notes": "calls.csv must mirror this file"
+  },
+  {
+   "source_id": "S07",
+   "kind": "estimate",
+   "title": "Repo authors' own probabilities (dashboard outlook and scenarios)",
+   "locator": "knowledge/forecasts.csv",
+   "accessed_on": "2026-12-14",
+   "notes": "Judgement; locked and scored by tools/score_forecasts.py"
+  },
+  {
+   "source_id": "S08",
+   "kind": "public-record",
+   "title": "Event timeline (each event carries its own 'source' field)",
+   "locator": "dashboard/data/events.json",
+   "accessed_on": "not re-checked",
+   "notes": "Most rows say 'public record'; dates not individually re-verified"
+  },
+  {
+   "source_id": "S09",
+   "kind": "news",
+   "title": "Chief ministers and terms as of December 2026",
+   "locator": "news reports",
+   "accessed_on": "not re-checked",
+   "notes": "Cross-checked against assembly.csv and state_history.csv for consistency only"
+  },
+  {
+   "source_id": "S10",
+   "kind": "constitution",
+   "title": "Lok Sabha seats per state (Delimitation Order 2008)",
+   "locator": "data/delimitation/state_population.csv",
+   "accessed_on": "2026-12-14",
+   "notes": "Fixed until the 824-seat delimitation takes effect"
+  },
+  {
+   "source_id": "S11",
+   "kind": "repo-compilation",
+   "title": "State ruling-party snapshots compiled from assembly results",
+   "locator": "dashboard/data/state_history.csv",
+   "accessed_on": "not re-checked",
+   "notes": "Consistency-checked against states.csv for the 2026 snapshot"
+  }
+ ]
+}

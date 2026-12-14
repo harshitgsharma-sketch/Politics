@@ -1,0 +1,45 @@
+Seats by region (824-seat House)
+            ls_seats_now  bill  pop2011  pop2026  pop2031  pop_share_2026
+region                                                                   
+East                  64    97       91       85       83            10.2
+Hindi belt           204   308      347      365      369            44.4
+North                 41    64       62       63       64             7.6
+Northeast             25    39       32       31       32             3.8
+South                131   199      173      161      157            19.5
+West                  78   117      119      119      119            14.5
+
+Biggest gaps: bill seats minus 2026-population seats
+         state  ls_seats_now  bill  pop2011  pop2026  pop2031  bill_minus_pop2026
+ Uttar Pradesh            80   120      135      140      140                 -20
+         Bihar            40    60       71       76       79                 -16
+     Rajasthan            25    38       46       48       49                 -10
+Madhya Pradesh            29    44       49       52       52                  -8
+       Gujarat            26    39       41       43       43                  -4
+       Haryana            10    15       17       18       18                  -3
+...
+         state  ls_seats_now  bill  pop2011  pop2026  pop2031  bill_minus_pop2026
+     Telangana            17    26       24       22       22                   4
+   West Bengal            42    63       62       58       57                   5
+        Odisha            21    32       28       26       25                   6
+Andhra Pradesh            25    38       34       31       30                   7
+        Kerala            20    30       23       21       20                   9
+    Tamil Nadu            39    59       49       45       44                  14
+
+Loosemore-Hanby malapportionment vs 2026 population, ls_seats_now: 8.32% of seats misallocated
+Loosemore-Hanby malapportionment vs 2026 population, bill: 8.67% of seats misallocated
+Loosemore-Hanby malapportionment vs 2026 population, pop2011: 3.03% of seats misallocated
+Loosemore-Hanby malapportionment vs 2026 population, pop2026: 0.60% of seats misallocated
+Loosemore-Hanby malapportionment vs 2026 population, pop2031: 1.10% of seats misallocated
+
+2024 result replayed on each map (same within-state seat shares)
+bill    : NDA  444.1 (53.9%)  INDIA  354.6 (43.0%)  other  25.3   majority 413   NDA margin +31.1
+pop2011 : NDA  456.1 (55.4%)  INDIA  346.5 (42.1%)  other  21.4   majority 413   NDA margin +43.1
+pop2026 : NDA  462.8 (56.2%)  INDIA  340.5 (41.3%)  other  20.7   majority 413   NDA margin +49.8
+pop2031 : NDA  464.8 (56.4%)  INDIA  338.5 (41.1%)  other  20.6   majority 413   NDA margin +51.8
+actual  : NDA 293 of 543 (54.0%); scaled to 824 = 444.6
+
+2029 scenario bands on an 824-seat House (bill map; scale factor from the 2024 replay)
+Continuity       543-seat 300-345 -> bill map 455-523 | 2026-pop map 474-545  (majority 413)
+Allies decide    543-seat 272-299 -> bill map 412-453 | 2026-pop map 430-472  (majority 413)
+Hung house       543-seat 230-271 -> bill map 349-411 | 2026-pop map 363-428  (majority 413)
+Opposition wave  543-seat 170-229 -> bill map 258-347 | 2026-pop map 269-362  (majority 413)

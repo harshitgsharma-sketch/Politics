@@ -1,0 +1,43 @@
+INTERVIEW HOT SEAT: first substantive question of Lallantop politician interviews
+coded 27 interviews (4 excluded: Raghubar Das excluded; Prashant Kishor excluded; Shashi Tharoor excluded; Avadh Ojha excluded)
+target in pre-registration was N >= 40; the inventory has only 31 full-length politician interviews
+H4a adversarial openers: 11/27 = 41% [25%, 59%]  (H4a predicts a majority)
+    binomial test vs 50%: p=0.442
+H4b NDA guests: 4/9 = 44%;  INDIA/other guests: 7/18 = 39%;  difference +6%
+    Fisher exact p=1.000
+    90% CI for difference [-28%, +39%]; TOST p = 0.237 -> equivalence NOT shown (too few interviews)
+H4c opener targets the guest's headline controversy: 5/27 = 19% [8%, 37%]
+EXPLORATORY (post hoc, not pre-registered):
+    BJP guests: adversarial 1/6, headline controversy 0/6
+    all other guests: adversarial 10/21, headline controversy 5/21
+    BJP vs rest adversarial: Fisher p=0.350
+    NDA vs rest headline-controversy opener: Fisher p=0.136
+
+Opener topic by guest:
+  INDIA       2020 Kanhaiya Kumar       adv=1 dmg=0  critics ask how long he will keep studying (on taxpayers' money); then critics say he and Modi both milk a humble background
+  INDIA       2023 Ashok Gehlot         adv=0 dmg=0  early life - college magic shows and entry into politics
+  INDIA       2024 Kanhaiya Kumar       adv=1 dmg=0  why did you leave the CPI (party switch)
+  INDIA       2024 Tejashwi Yadav       adv=1 dmg=1  PM's 'jail countdown' remark on land-for-jobs
+  INDIA       2024 Kumari Selja         adv=1 dmg=1  party colleagues' 'wedding horse vs race horse' jab; when did she last speak to Hooda (rift)
+  INDIA       2024 Omar Abdullah        adv=0 dmg=0  warm-up on giving interviews and how the campaign is going
+  INDIA       2024 Bima Bharti          adv=0 dmg=0  how the campaign is going
+  INDIA       2024 Shashi Tharoor       adv=0 dmg=0  how big a challenge Rajeev Chandrasekhar and the CPI candidate are
+  INDIA       2025 Kanhaiya Kumar       adv=0 dmg=0  whether he prefers the upper house or direct election
+  INDIA/Other 2023 Mehbooba Mufti       adv=0 dmg=0  college years in Jammu
+  INDIA/Other 2024 Pappu Yadav          adv=1 dmg=1  explain the tweet about meeting Lalu and Tejashwi to defeat BJP - and what happened next (Purnia ticket fallout)
+  INDIA/Other 2025 Pappu Yadav          adv=0 dmg=0  how many hours he sleeps and his health
+  INDIA/Other 2026 Akhil Gogoi          adv=0 dmg=0  how the election is going; how the three-Gogoi alliance with Congress formed
+  NDA         2022 Yogi Adityanath      adv=0 dmg=0  which seat he will contest (Mathura/Ayodhya/Deoband speculation)
+  NDA         2024 Nitin Gadkari        adv=0 dmg=0  first stint as MLC / early career
+  NDA         2024 S. Jaishankar        adv=0 dmg=0  student years (IIT to JNU)
+  NDA         2024 Chirag Paswan        adv=1 dmg=0  why Veena Devi kept her ticket after siding with Paras in the split
+  NDA         2024 Sudesh Mahto         adv=1 dmg=0  why he broke with BJP govt in 2019 instead of walking out earlier ('ate the cream of power')
+  NDA         2024 Ashish Shelar        adv=1 dmg=0  closeness to Amit Shah; jab that not every worker gets a BCCI seat alongside Jay Shah
+  NDA         2024 Himanta Biswa Sarma  adv=0 dmg=0  is the Jorhat fight personal - can he finish Gaurav Gogoi politically
+  NDA         2025 Chirag Paswan        adv=1 dmg=0  29 tickets but only one Muslim candidate - why
+  NDA         2026 Ashok Mittal         adv=0 dmg=0  why the university is named 'Lovely'
+  Other       2021 Chirag Paswan        adv=1 dmg=1  uncle Paras's claim that he split the LJP to save Ram Vilas's party
+  Other       2022 Asaduddin Owaisi     adv=1 dmg=1  opponents say he is close to Amit Shah (BJP B-team charge); did he meet Shah
+  Other       2024 Prashant Kishor      adv=0 dmg=0  his padyatra style of scolding voters ('daant yatra')
+  Other       2024 Asaduddin Owaisi     adv=0 dmg=0  his development record and campaign promises
+  Other       2024 Chandrashekhar Azad  adv=0 dmg=0  is this the car he was attacked in; then why he chose Nagina (a safe seat?)

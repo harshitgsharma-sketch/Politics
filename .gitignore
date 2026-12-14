@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+# raw third-party transcripts and page caches stay local (public repo)
+data/transcripts/
+data/cache/

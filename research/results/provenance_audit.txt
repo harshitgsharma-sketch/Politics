@@ -1,0 +1,56 @@
+PROVENANCE AUDIT of dashboard/data: 1114 data values in 11 files
+  covered by a ledger rule: 100%
+  status mix: compiled 679, unverified 359, estimate 48, approximate 28
+
+C1 assembly.csv vs Wikipedia infoboxes (winner_seats, total_seats)
+  FAIL = a single party's seats or the house size disagree; WARN = an alliance total the infobox does not list
+  WARN C1: 2016 Kerala: winner_seats 91 (LDF) not among infobox party/alliance totals [1.0, 22.0, 58.0]
+  WARN C1: 2016 Assam: winner_seats 86 (BJP-led NDA) not among infobox party/alliance totals [13.0, 26.0, 60.0]
+  WARN C1: 2017 Uttar Pradesh: winner_seats 325 (BJP-led NDA) not among infobox party/alliance totals [19.0, 47.0, 312.0]
+  WARN C1: 2018 Karnataka: winner_seats 117 (INC-JD(S) coalition (BJP largest with 104)) not among infobox party/alliance totals [37.0, 80.0, 104.0]
+  EXPLAINED C1: 2019 Odisha winner_seats 112 - Dashboard counts the 146 seats declared on 23 May 2019 (BJD 112); Patkura was deferred by Cyclone Fani and won by BJD in July, giving the infobox's 113
+  WARN C1: 2019 Maharashtra: winner_seats 154 (MVA government (BJP largest with 105)) not among infobox party/alliance totals [56.0, 98.0, 105.0, 161.0]
+  WARN C1: 2019 Haryana: winner_seats 50 (BJP with JJP) not among infobox party/alliance totals [1.0, 10.0, 31.0, 40.0]
+  WARN C1: 2019 Jharkhand: winner_seats 47 (JMM-INC-RJD) not among infobox party/alliance totals [16.0, 25.0, 30.0, 46.0]
+  WARN C1: 2020 Bihar: winner_seats 125 (NDA) not among infobox party/alliance totals [74.0, 75.0, 94.0, 117.0]
+  EXPLAINED C1: 2021 West Bengal winner_seats 213 - Dashboard counts the 292 seats declared on 2 May 2021 (TMC 213); Samserganj and Jangipur were deferred (COVID-19) and TMC won both later, giving 215
+  WARN C1: 2021 Tamil Nadu: winner_seats 159 (DMK-led) not among infobox party/alliance totals [66.0, 133.0]
+  WARN C1: 2021 Kerala: winner_seats 99 (LDF) not among infobox party/alliance totals [0.0, 22.0, 62.0]
+  WARN C1: 2021 Assam: winner_seats 75 (BJP-led NDA) not among infobox party/alliance totals [29.0, 60.0]
+  WARN C1: 2022 Uttar Pradesh: winner_seats 273 (BJP-led NDA) not among infobox party/alliance totals [1.0, 111.0, 255.0]
+  EXPLAINED C1: 2023 Nagaland total_seats 60 vs infobox 59 - House has 60 seats; the infobox's 59 is seats polled (Akuluto won unopposed by BJP)
+  EXPLAINED C1: 2024 Arunachal Pradesh total_seats 60 vs infobox 50 - House has 60 seats; the infobox's 50 is seats polled (10 BJP candidates won unopposed)
+  WARN C1: 2024 Jammu and Kashmir: winner_seats 48 (NC-INC) not among infobox party/alliance totals [6.0, 29.0, 42.0, 49.0]
+  WARN C1: 2024 Maharashtra: winner_seats 235 (BJP-led Mahayuti) not among infobox party/alliance totals [41.0, 57.0, 132.0, 230.0]
+  WARN C1: 2024 Jharkhand: winner_seats 56 (JMM-led INDIA) not among infobox party/alliance totals [16.0, 21.0, 34.0, 50.0]
+  WARN C1: 2025 Bihar: winner_seats 202 (NDA) not among infobox party/alliance totals [25.0, 85.0, 89.0, 174.0]
+  WARN C1: 2026 West Bengal: winner_seats 207 (BJP) not among infobox party/alliance totals [80.0, 208.0]
+  WARN C1: 2026 Kerala: winner_seats 102 (UDF (INC-led)) not among infobox party/alliance totals [3.0, 26.0, 63.0]
+  33/55 rows match the infobox exactly on both fields
+
+C2 lok_sabha.csv vs general-election infoboxes and ls2024_by_state.csv
+  WARN C2: 2024 turnout 65.8 vs infobox 66.1 (tolerance 0.5)
+  2024 nda_seats: dashboard 293.0 vs state sum 293 -> ok
+  2024 opposition_bloc_seats: dashboard 234.0 vs state sum 234 -> ok
+
+C3 Lok Sabha seats per state vs the Delimitation Order
+  states.csv: 22/22 rows match
+  state_history.csv: 88/88 rows match
+
+C4 dashboard probabilities vs the locked forecast ledger
+  outlook + scenarios checked against knowledge/forecasts.csv
+
+C5 calls.csv vs knowledge/predictions.csv
+
+C6 states.csv bloc vs state_history.csv 2026 snapshot
+
+C7 incumbent_returned vs the previous winner in the same state (party label match; review WARNs by hand)
+  WARN C7: 2023 Karnataka: incumbent_returned=no but winners 'INC-JD(S) coalition (BJP largest with 104)' -> 'INC'
+  WARN C7: 2023 Madhya Pradesh: incumbent_returned=yes but winners 'INC' -> 'BJP'
+  WARN C7: 2024 Maharashtra: incumbent_returned=yes but winners 'MVA government (BJP largest with 105)' -> 'BJP-led Mahayuti'
+
+SUMMARY
+  values cross-checked against an independent source: 286 (264 pass, 4 explained, 18 alliance totals unconfirmed, 0 fail)
+  C7 WARNs are mid-term changes of government (Karnataka 2019, MP 2020, Maharashtra 2022): the 'incumbent' at the next
+  poll was the party that took over mid-term, so incumbent_returned is correct; the check flags them for a human
+  FAIL 0  WARN 22

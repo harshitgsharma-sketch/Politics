@@ -1,0 +1,16 @@
+file,field,row_key,source_id,status,note
+assembly.csv,*,*,S01,compiled,Compiled at dashboard build from ECI/Wikipedia; the audit cross-checks winner_seats and total_seats
+lok_sabha.csv,*,*,S02,compiled,The audit cross-checks seats / vote share / turnout against S02
+gdp.csv,real_gdp_growth,*,S03,unverified,
+gdp.csv,base_note,*,S03,unverified,
+calendar.csv,*,*,S04,unverified,Forward-looking
+lallantop_coverage.csv,*,*,S05,approximate,
+calls.csv,*,*,S06,compiled,Must match knowledge/predictions.csv
+outlook.json,probability,*,S07,estimate,Locked in knowledge/forecasts.csv on 2026-12-14
+outlook.json,year,*,S07,estimate,
+scenarios.json,*,*,S07,estimate,Locked in knowledge/forecasts.csv on 2026-12-14
+events.json,*,*,S08,unverified,
+states.csv,ls_seats,*,S10,compiled,
+states.csv,*,*,S09,unverified,
+state_history.csv,ls_seats,*,S10,compiled,
+state_history.csv,*,*,S11,compiled,
