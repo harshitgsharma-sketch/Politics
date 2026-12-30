@@ -222,6 +222,32 @@ Coding uses official scheme orders and budget speeches where available, otherwis
 
 **Threats.** Search inventories are relevance-ranked, not a census of uploads; every channel gets the same queries, so the bias is shared but not removed. One coder (Claude) codes the tracker; section 14 measures how much that matters. Regional-language titles are coded by a non-native coder.
 
+## 16. Economic voting: growth, inflation and rain vs incumbent return (pre-registered 2026-12-30, before any economic series was fetched)
+
+**Question.** Are state governments returned more often after good economic times? This is the state-assembly analogue of CURIOSITY-LAB's monsoon chain. Its C1 test found no link between the pre-election monsoon and sitting MPs' re-election (Lok Sabha 1967–2019: r = −0.02, p = 0.60). Cole, Healy & Werker (2012) found that rain shocks hurt incumbent parties in state elections (1977–1999), so 2004–2026 is an out-of-sample check of their result.
+
+**Outcome.** `incumbent_govt_returned` (yes/no) in `data/elections/state_assembly_2004_2026.csv`. Rows coded NA (President's rule, splits) are dropped.
+
+**Exposures**, each fixed before fetching:
+- **Rain (R):** ERA5 June–September precipitation from Open-Meteo, at the same two points per state that CURIOSITY-LAB uses. States it doesn't cover get one or two points at the capital and a second large city, listed in `analysis/economic_voting.py` before the fetch. The measure is the departure from the state's 1971–2020 normal, in %. "Pre-election monsoon": the same year if polling ends in October or later, otherwise the previous year (CURIOSITY-LAB's rule).
+- **Growth (G):** nominal GSDP growth in the last full financial year before polling (e.g. a February 2022 poll uses FY2020-21), minus the median growth across states in that FY. Subtracting the median removes national inflation and the national cycle. Source: PRS state budgets via Wikipedia's "List of Indian states and union territories by GDP" (historical tables, FY2011-12 to 2022-23). This limits G to polls in 2013–2024.
+- **Inflation (I):** India's CPI inflation (World Bank, FP.CPI.TOTL.ZG) in the calendar year before polling. No open state-level CPI series in text form was found, so I is national and varies only by year.
+
+**Tests** (one-sided as stated; Holm across the three primaries):
+- **H16a (primary):** a drier pre-election monsoon lowers incumbent return. Statistic: correlation between rain departure and return, both demeaned within polling year. Null: rain shuffled across states within each polling year (10,000 permutations, seed 2016).
+- **H16b (primary):** higher relative GSDP growth raises return. Same statistic and permutation.
+- **H16c (primary):** higher national inflation lowers return. Statistic: correlation of inflation with return across elections. Null: inflation values permuted across polling years (year blocks kept). Low power: about 20 distinct years.
+- **H16d (secondary, two-sided):** extreme rain either way hurts (|departure| in place of departure).
+- **Robustness:** a logit with all three exposures and a BJP/NDA-incumbent indicator (the strongest predictor in H7). Effect sizes are reported with 95% intervals.
+- **"Holds up"** requires the Holm-adjusted p < 0.05 and an effect of at least 5 points of return probability per standard deviation of the exposure.
+
+**Prior.** Honest prior: 30% that H16a passes, 25% for H16b, 15% for H16c. CURIOSITY-LAB found nothing for MPs, and two decades of welfare schemes may have muted rain effects.
+
+**Threats.**
+- Two reanalysis points per state is a crude rain measure for big states.
+- Nominal GSDP mixes in state price differences, and revised GSDP figures are not the figures voters saw at the time.
+- With about 130 elections, only large effects are detectable.
+
 ## Change log (post-registration)
 
 Every change below was made after the hypotheses were written; the reason is given so a reader can judge whether it helped the result.
