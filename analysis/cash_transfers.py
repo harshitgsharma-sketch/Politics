@@ -13,8 +13,10 @@ from scipy import stats
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 w = pd.read_csv(os.path.join(ROOT, "data/welfare/women_cash_transfers.csv"))
 a = pd.read_csv(os.path.join(ROOT, "dashboard/data/assembly.csv"))
-d = w.merge(a[["year", "state", "incumbent_returned"]], on=["year", "state"], how="left", validate="1:1")
-assert d.incumbent_returned.notna().all()
+# the original 2026-12-14 sample: the elections in dashboard/data/assembly.csv (the expanded 2016-2026 sample is
+# analysed in analysis/cash_transfers_2027.py, pre-registered in research/01_hypotheses.md section 13)
+d = w.merge(a[["year", "state", "incumbent_returned"]], on=["year", "state"], how="inner", validate="1:1")
+assert len(d) == len(a)
 d = d[d.incumbent_returned.isin(["yes", "no"])].copy()
 d["ret"] = (d.incumbent_returned == "yes").astype(int)
 d["scheme"] = d.in_force_before_poll.astype(int)

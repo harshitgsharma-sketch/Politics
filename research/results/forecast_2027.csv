@@ -1,0 +1,10 @@
+id,state,p,median,lo80,hi80
+up-2027-nda-majority-model,Uttar Pradesh,0.39,185.0,107.0,318.0
+up-2027-nda-seats-lt150,Uttar Pradesh,0.29,,,
+up-2027-nda-seats-150-201,Uttar Pradesh,0.32,,,
+up-2027-nda-seats-202-250,Uttar Pradesh,0.19,,,
+up-2027-nda-seats-gt250,Uttar Pradesh,0.2,,,
+punjab-2027-aap-majority-model,Punjab,0.77,71.0,49.0,98.0
+uttarakhand-2027-bjp-majority-model,Uttarakhand,0.48,35.0,16.0,58.0
+goa-2027-bjp-majority-model,Goa,0.33,17.0,10.0,27.0
+manipur-2027-bjp-majority-model,Manipur,0.33,26.0,15.0,40.0

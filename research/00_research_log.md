@@ -39,3 +39,9 @@ Started 2026-12-12. Phase 1 (research, hypotheses, feasibility) is in progress. 
 - `data/elections/`: 138 state assembly elections 2004-2026 at state level plus seat-level winner/runner-up tables for the five early-2027 states (2007-2022). Built from Wikipedia raw wikitext (the API returns HTTP 429 here; LokDhaba refuses connections), every row traced to its article and a SHA-256 of the text parsed. 36 hand corrections, each with a reason, in `assembly_overrides.csv`. Incumbency coding agrees with the curated `dashboard/data/assembly.csv` on all 55 overlapping elections.
 - Seat-level quality varies by article layout; each election carries `eci_cited` and `totals_match_infobox` flags (13 of 20 elections match the infobox party totals exactly). See `data/elections/README.md`.
 - Weekly pulse gained `--print-only` (writes nothing) for an unattended, read-only scheduled task; the task text is in `tools/weekly_pulse.md`.
+
+## 2026-12-30: 2027 forecasts, exit-poll night and H7 for 2027 (PR group B)
+
+- Pre-registered sections 11-13 (commit 67eed28), then locked nine model forecasts (96b1b12). The ECI had not announced the 2027 schedule on 2026-12-30; terms end Manipur 13 Mar, Goa 14 Mar, Punjab 16 Mar, Uttarakhand 28 Mar and UP 22 May 2027.
+- Exit-poll rule R1 backtested: not validated (H12b missed, 6/11). `tools/exit_poll_night.py` shows raw and corrected side by side; `tools/score_results.py` scores every forecast row, exit poll and open channel call for a state once results are in.
+- Cash transfers coded for all 2016-2026 state elections and the 2027 states.

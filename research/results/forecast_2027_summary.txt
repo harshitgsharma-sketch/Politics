@@ -1,0 +1,33 @@
+2027 SEAT MODELS (pre-registered in research/01_hypotheses.md section 11)
+Incumbent statewide margin change between consecutive assembly polls, 2004-2026: n = 86, median -7.0 pp, mean -5.5, sd 13.4, 10-90% [-17.5, +8.0]
+
+UTTAR PRADESH (403 seats, majority 202): NDA = BJP, AD(S), RLD, SBSP, NISHAD; PDA = SP + INC
+  baseline 2022: NDA leads in 289 seats at zero swing
+  baseline 2024: NDA leads in 174 seats at zero swing
+  seat-level swing sd (2022->24, centred, x0.6): 6.0 pp over 365 seats
+  P(NDA >= 202) = 0.39   P(PDA >= 202) = 0.58
+  NDA seats: median 185, 80% interval 107-318, 95% interval 41-388
+  bands: lt150 0.29, 150-201 0.32, 202-250 0.19, gt250 0.20
+
+PUNJAB (117 seats, majority 59): incumbent party AAP, held 92 in 2022 on this table
+  seat table: 117 rows (totals match infobox: yes); 0 rows without vote shares; 0 seats absent (counted as lost)
+  seat-level deviation: own 2017->22 (117 values, sd 17.5 pp)
+  P(AAP >= 59) = 0.77; AAP seats median 71, 80% interval 49-98
+
+UTTARAKHAND (70 seats, majority 36): incumbent party BJP, held 46 in 2022 on this table
+  seat table: 69 rows (totals match infobox: no); 0 rows without vote shares; 1 seats absent (counted as lost)
+  seat-level deviation: own 2017->22 (69 values, sd 11.1 pp)
+  P(BJP >= 36) = 0.48; BJP seats median 35, 80% interval 16-58
+
+GOA (40 seats, majority 21): incumbent party BJP, held 20 in 2022 on this table
+  seat table: 40 rows (totals match infobox: yes); 7 rows without vote shares; 0 seats absent (counted as lost)
+  seat-level deviation: own 2017->22 (27 values, sd 27.1 pp)
+  P(BJP >= 21) = 0.33; BJP seats median 17, 80% interval 10-27
+
+MANIPUR (60 seats, majority 31): incumbent party BJP, held 32 in 2022 on this table
+  seat table: 58 rows (totals match infobox: no); 2 rows without vote shares; 2 seats absent (counted as lost)
+  seat-level deviation: pooled (213 values, sd 22.5 pp)
+  P(BJP >= 31) = 0.33; BJP seats median 26, 80% interval 15-40
+
+Caveats: top-two seat shares only; third parties are held fixed; the statewide swing distribution pools every state
+since 2004 (anti-incumbency, not this year's campaign); no polls are used. Read the numbers as structural base rates.

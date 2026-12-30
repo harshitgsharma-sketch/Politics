@@ -1,0 +1,19 @@
+{
+ "pooled_b": 2.857142857142857,
+ "pollster_b": {
+  "Axis My India": 8.174603174603174,
+  "Chanakya Strategies": 13.656462585034014,
+  "Dainik Bhaskar": -13.333333333333334,
+  "JVC": 7.261904761904762,
+  "Matrize": 11.468253968253968,
+  "P-Marq": 15.198412698412698,
+  "People's Insight": -5.555555555555555,
+  "People's Pulse": -26.495726495726494,
+  "Today's Chanakya": 0.0
+ },
+ "half_width_pct": 25.07936507936508,
+ "n_leader_rows": 111,
+ "n_elections": 11,
+ "fitted_on": "data/exit_polls/exit_polls_2024_2026.csv",
+ "validated": false
+}

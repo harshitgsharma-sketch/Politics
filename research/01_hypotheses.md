@@ -109,6 +109,72 @@ Not a hypothesis. It is the operational loop that keeps 1–3 and 8 current: new
 
 ---
 
+## 11. 2027 seat models (pre-registered 2026-12-30, before any model was run)
+
+Written before the code in `analysis/forecast_2027.py` existed. The ECI had not announced the 2027 schedule on 2026-12-30; the earliest assembly term ends on 2027-03-13 (Manipur), so every forecast below is locked before any polling day.
+
+**Data.** `data/elections/seat_results_2007_2022.csv` (seat level) and `state_assembly_2004_2026.csv` / `state_assembly_parties.csv` (state level), from PR group A. UP also uses `data/up/ls2024_segments.csv`.
+
+**UP (probabilistic).** Blocs as of polling: NDA = BJP, AD(S), RLD, SBSP, NISHAD; PDA = SP + INC. Seat margin = NDA share − PDA share (top-two approximation of `analysis/up_model.py`, unchanged).
+- Two baselines, drawn with probability ½ each in every simulation:
+  - (a) *assembly history*: 2022 assembly margins with 2027 alliances (RLD and SBSP reclassified to the NDA). Statewide swing drawn from the empirical distribution of the incumbent's statewide margin change between consecutive assembly elections, all states 2004–2026 (defined below).
+  - (b) *latest vote*: 2024 Lok Sabha segment margins. Statewide swing ~ Normal(0, 4 pp): no expected change since the latest vote.
+- Seat-level noise: resampled from the centred seat-level swing distribution of 2022 → 2024 in clean NDA-vs-PDA seats, × 0.6 (as in `up_model.py`; part of that dispersion was the alliance switch).
+- Two swing rules, ½ weight each: uniform (margin + swing) and proportional (each bloc's seat share scaled by its statewide ratio; seats where a bloc is not top-two keep the uniform rule).
+- Seats where neither bloc is in the top two keep their 2022/2024 holder.
+- 20,000 simulations, seed 2027. Reported: P(NDA ≥ 202 of 403), the median and the 80% and 95% intervals of NDA seats, P(PDA ≥ 202).
+
+**Incumbent margin change (the "past-margin distribution").** For each pair of consecutive assembly elections in the same state, d = (incumbent party's vote % − strongest other party's vote %) at election t, minus the same difference for the same two parties at t−1. Both parties must be listed in both infoboxes. The incumbent party is `incumbent_party`; elections under President's rule are skipped.
+
+**Punjab, Uttarakhand, Goa, Manipur (simple).** One question per state: does the incumbent CM's party win a majority on its own? (AAP ≥ 59/117, BJP ≥ 36/70, BJP ≥ 21/40, BJP ≥ 31/60.) Manipur has been under President's rule since February 2025; the BJP is treated as the incumbent party because it formed the last government.
+- Seat margin = incumbent party % − best other party % in 2022. If the incumbent is not in the top two, the margin is −(winner % − runner-up %) − 5.
+- Statewide swing drawn from the incumbent-margin-change distribution above. Seat noise resampled from that state's own 2017 → 2022 seat-level change in the incumbent's margin, centred (pooled over the four states if fewer than 20 seats match). Uniform swing only.
+- Seat tables with `totals_match_infobox == "no"` are used as they are, and that is flagged in the output (Uttarakhand 2022 is missing one seat; Manipur 2022 is missing two, which count as lost).
+
+**Locked outputs.** New rows in `knowledge/forecasts.csv`, dated 2026-12-30, forecaster "repo model (forecast_2027.py)": the five majority probabilities plus a 4-band UP NDA seat forecast (< 150, 150–201, 202–250, > 250), scored as one multi-category forecast. The existing judgement rows (e.g. `uttar-pradesh-2027` at 0.65) are not touched.
+
+**Resolution.** ECI final results for all seats (countermanded seats are excluded from the denominator only if the ECI does not poll them before the result). Party labels are as of polling day. The bloc membership above is fixed now: if an ally leaves before polling, its seats are not counted for the NDA.
+
+**What would show the model wrong.** If the result falls outside the 95% interval, the seat model is mis-specified (most likely the baseline mixture). Over the five majority calls, the Brier score is reported against two references: a coin flip and the existing judgement rows.
+
+## 12. Exit-poll correction (pre-registered 2026-12-30, before the backtest was run)
+
+From the finding that exit polls under-stated the winner in 10 of 11 elections, 2024–26 (sign test p = 0.012).
+
+**Rule R1** (applied on exit-poll night, to each pollster's projection; the result is not known then):
+1. Work in % of the House. For the alliance a pollster puts first (highest midpoint), the corrected midpoint = raw midpoint + b. Here b = the median historical error of that pollster's *poll leader* (actual − midpoint, % of House), if the pollster has ≥ 4 past elections in `data/exit_polls/`; otherwise the pooled median across all pollsters.
+2. Every other alliance in that poll is reduced pro rata, so the poll's total stays the same.
+3. The corrected 80% range = corrected midpoint ± the pooled 80th percentile of |actual − corrected midpoint| over past leader projections (computed leave-one-election-out in the backtest).
+4. Poll of polls = median of the corrected midpoints across pollsters, with the same half-width.
+
+**H12a (coverage):** in a leave-one-election-out backtest over the 11 elections, the corrected 80% ranges contain the leader's actual seats at least 60% of the time, and more often than the raw ranges do.
+**H12b (error):** the corrected midpoint has a lower absolute error than the raw midpoint for the leader in at least 7 of 11 elections (poll-of-polls level).
+**Falsification:** either condition fails. Then R1 is reported as not validated, and exit-poll night shows raw and corrected side by side with a warning.
+**Threats:** 11 elections, and pollsters overlap across them. If the polls' bias depends on the 2024–26 environment (for example a wave against incumbents), it may not persist in 2027.
+
+**Results-time scoring (no hypothesis):** `tools/score_results.py` scores whatever is on file for a resolved election:
+- the repo's forecasts (Brier, log score);
+- raw and corrected exit polls (leader's seats: absolute error, interval hit);
+- channel calls in `knowledge/predictions.csv` whose claim names the state.
+
+## 13. Women's cash transfers in the 2027 round (H7, pre-registered 2026-12-30, before any 2027 result exists)
+
+**Coding of each scheme (`data/welfare/women_cash_transfers.csv`, extended columns):**
+- *size* = monthly ₹ per beneficiary ÷ the state's per-capita NSDP per month (current prices, latest year before the poll, RBI Handbook of Statistics on Indian States); blank where the NSDP is not in the repo;
+- *timing* = months from the first payment to the first polling day (a scheme announced but unpaid counts as `announced_unpaid`, not in force);
+- *coverage* = beneficiaries ÷ women aged 18+ (Census-projection denominators), coded in bands: < 10%, 10–30%, 30–60%, > 60%;
+- *kind*: unconditional monthly / annual lump sum / conditional;
+- *challenger_outbid* = the main challenger's manifesto promised a larger monthly amount for the same group.
+
+Coding uses official scheme orders and budget speeches where available, otherwise news reports, and is recorded with a confidence level. It is done for UP, Punjab, Uttarakhand, Goa, Manipur, Gujarat and Himachal Pradesh **before their polling days** and committed before results.
+
+**H7-27a (confirmatory, replacing the exploratory H7d):** across 2016–2027, incumbents with a *fresh* scheme (first paid ≤ 12 months before polling) are returned more often than incumbents with no scheme. Fisher exact, one-sided, α = 0.05. The 2027 elections count as out-of-sample cases: the result is reported separately for 2027 alone and for the pooled sample.
+**H7-27b (dose):** among incumbents with a scheme in force, return rises with size (logit on size; reported with a CI and no significance claim at this N).
+**H7-27c (falsification):** (i) `announced_unpaid` schemes show no effect compared with no scheme; (ii) a scheme first paid after polling day 1 is coded as no scheme, and any "effect" of such schemes on earlier outcomes is a red flag for coding leakage; (iii) old schemes (> 24 months) show no larger effect than no scheme.
+**Also pre-registered (data expansion, before running):** `cash_transfers.csv` is extended to every 2016–2026 state election in `data/elections/state_assembly_2004_2026.csv` (the 12 missing elections are mainly the North-East and Puducherry). H7a is re-run on that sample as a robustness check, and reported next to the original 54-election result, which stands.
+
+---
+
 ## Change log (post-registration)
 
 Every change below was made after the hypotheses were written; the reason is given so a reader can judge whether it helped the result.
@@ -124,3 +190,6 @@ Every change below was made after the hypotheses were written; the reason is giv
 8. **H5c threshold (before scoring).** "About 70%" was operationalised as ≥ 60% before the seat-level data were joined.
 9. **Exploratory additions (labelled as such where reported):** H7d (fresh vs old scheme), H7e (challenger outbid), the BJP-only split in H4, and the placebo-channel DiDs in H1.
 10. **Yogi 2022 call resolved.** knowledge/predictions.csv moved it from `open` to `miss` using the H5c seat-level result.
+12. **Section 13 coding decisions (data, before any 2027 result).** One-off grants (UP CM Kamal Yojana ₹20,000, Uttarakhand Beni-Bhuli ₹20,000) are recorded as `amount_total_inr` with `amount_monthly_inr` blank, not converted to a monthly figure. `size_vs_nsdp` is left blank because per-capita NSDP is not in the repo, so the dose test H7-27b uses the coverage band only. Manipur is under President's rule and has no incumbent government, so it is excluded from H7-27a/b (its seat model still forecasts the BJP, the last elected government).
+13. **Section 13 expanded sample (data).** `women_cash_transfers.csv` grew from 54 to 66 elections (every 2016-2026 state election). `analysis/cash_transfers.py` keeps the original 54 by joining on `dashboard/data/assembly.csv`, so the published H7a result is unchanged; the 65 elections with an incumbent government are a robustness re-run in `analysis/cash_transfers_2027.py`. The dashboard's `cash_transfers.csv` now carries the 65.
+14. **Section 12 result (reporting).** R1 met H12a but not H12b, so by the pre-registered rule it is not validated. `tools/exit_poll_night.py` therefore prints raw and corrected figures side by side with a warning; the rule was not re-tuned after the backtest.

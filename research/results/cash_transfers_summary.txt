@@ -21,10 +21,10 @@ Scheme cases:
  2022            Goa              BJP       1               112.0               NaN                yes
  2023 Madhya Pradesh              BJP       1                 5.0               NaN                yes
  2024 Andhra Pradesh            YSRCP       1                46.0               yes                 no
- 2024    Maharashtra BJP-led Mahayuti       1                 3.0               yes                yes
  2024      Jharkhand    JMM-led INDIA       1                 3.0               yes                yes
+ 2024    Maharashtra BJP-led Mahayuti       1                 3.0               yes                yes
  2025          Bihar              NDA       1                 2.0               yes                yes
- 2026    West Bengal              TMC       1                55.0               yes                 no
- 2026     Tamil Nadu              DMK       1                31.0               NaN                 no
- 2026         Kerala              LDF       1                 2.0               NaN                 no
  2026          Assam              BJP       1                64.0               NaN                yes
+ 2026         Kerala              LDF       1                 2.0               NaN                 no
+ 2026     Tamil Nadu              DMK       1                31.0               NaN                 no
+ 2026    West Bengal              TMC       1                55.0               yes                 no

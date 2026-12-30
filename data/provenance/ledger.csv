@@ -22,6 +22,6 @@ exit_polls.csv,*,*,S12,compiled,From research/results/exit_polls_by_election.csv
 forecast_benchmark.csv,*,*,S12,compiled,From tools/score_forecasts.py
 up_swing.csv,*,*,S12,compiled,From analysis/up_model.py
 delimitation.csv,*,*,S12,compiled,From analysis/delimitation.py
-cash_transfers.csv,incumbent_returned,*,S01,compiled,Joined from assembly.csv
+cash_transfers.csv,incumbent_returned,*,S15,compiled,Joined from data/elections/state_assembly_2004_2026.csv (incumbent_govt_returned)
 cash_transfers.csv,*,*,S12,compiled,From data/welfare/women_cash_transfers.csv
 provenance_status.csv,*,*,S14,compiled,
