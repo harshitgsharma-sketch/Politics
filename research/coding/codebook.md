@@ -43,3 +43,12 @@ Decision rules:
 **Edge rules.** A jab inside a friendly question (e.g. "not every worker gets a BCCI seat") counts as adversarial. A question that relays a rival's claim neutrally ("your uncle says you split the party") counts as adversarial.
 
 **Reliability.** Coded by one coder (Claude). No second coder was available; read H4 as indicative.
+
+---
+
+# Tracker addendum (section 15, written 2026-12-30 before the tracker sample was drawn)
+
+The title codebook above applies unchanged to the ten-channel tracker (`research/coding/tracker/`), with three additions:
+- **English titles** follow the same rules; evaluative frames include "exposed", "slams" adopted as fact, "big blow", "masterstroke", "U-turn".
+- **Regional channels.** In Punjab, AAP runs the state government. Code it on **opp** when the title casts it against the Centre or the BJP. Otherwise code praise or blame of the state government on **gov** only if it is NDA-run. Praise or blame of a non-NDA state government that is not about the Centre goes on **opp**: it is a non-NDA party. The same rule applies to the DMK, the AIADMK and the TVK in Tamil Nadu, whichever of them governs.
+- **Language.** Punjabi and Tamil titles are coded by a non-native coder; when the meaning is unclear, code `0`.

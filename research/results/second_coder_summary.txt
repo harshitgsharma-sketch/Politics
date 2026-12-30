@@ -1,0 +1,4 @@
+SECOND CODER: agreement and re-runs (pre-registered in research/01_hypotheses.md section 14)
+
+awaiting the second coder's files (research/coding/second_coder_titles.csv, second_coder_openers.csv).
+Open research/coding/second_coder/index.html, code, download both CSVs into research/coding/, re-run.
