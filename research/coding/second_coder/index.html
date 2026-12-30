@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second coder: titles and interview openers</title>
+<style>
+:root { --ink:#1d1d1f; --muted:#5b5b66; --line:#d9d9e0; --bg:#fafafa; --accent:#2a5bd7; }
+* { box-sizing:border-box; }
+body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+header { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line); padding:12px 20px; z-index:2; }
+header h1 { font-size:18px; margin:0 0 6px; }
+nav button, .bar button { font:inherit; padding:6px 12px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; }
+nav button[aria-selected=true] { border-color:var(--accent); color:var(--accent); font-weight:600; }
+.bar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:8px; color:var(--muted); }
+main { max-width:900px; margin:0 auto; padding:16px 20px 80px; }
+.item { background:#fff; border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin:10px 0; }
+.item.done { border-left:4px solid #3a9d5d; }
+.title { font-size:16px; margin:0 0 8px; }
+.id { color:var(--muted); font-size:12px; }
+fieldset { border:0; padding:0; margin:4px 16px 4px 0; display:inline-flex; gap:6px; align-items:center; }
+legend { float:left; font-weight:600; margin-right:6px; font-size:13px; }
+label { font-size:13px; }
+select, input[type=text] { font:inherit; font-size:13px; padding:3px 6px; }
+.codebook { background:#fff; border:1px solid var(--line); border-radius:8px; padding:4px 18px; }
+.note { color:var(--muted); font-size:13px; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Second coder</h1>
+  <nav role="tablist">
+    <button role="tab" aria-selected="true" data-tab="titles">Titles (<span id="nt">0</span>/80)</button>
+    <button role="tab" aria-selected="false" data-tab="openers">Interview openers (<span id="no">0</span>/27)</button>
+    <button role="tab" aria-selected="false" data-tab="codebook">Codebook</button>
+  </nav>
+  <div class="bar">
+    <button id="dl_t">Download titles CSV</button>
+    <button id="dl_o">Download openers CSV</button>
+    <span class="note">Codes save in this browser as you go. When done, put both files in <code>research/coding/</code>.</span>
+  </div>
+</header>
+<main>
+<section id="titles" role="tabpanel">
+  <p class="note">Code what the <strong>title</strong> says, using the codebook (third tab). You see only an id and the title; the channel, date and the first coder's codes are hidden on purpose. Please don't look them up in the repo until you've finished.</p>
+  <div id="tlist"></div>
+</section>
+<section id="openers" role="tabpanel" hidden>
+  <p class="note">For each interview, open the link (it starts just before the welcome line). Skip the teaser montage, find the <strong>first substantive question after the intro</strong>, and code it by the interview-opener codebook. If the video is unavailable or you can't tell, tick "can't code".</p>
+  <div id="olist"></div>
+</section>
+<section id="codebook" role="tabpanel" hidden><div class="codebook"><h2>Title codebook (ideas 1 and 2)</h2>
+<p>Written before coding, 2026-12-14. The coder sees only <code>code_id</code> and the title (<code>title_sample_blind.csv</code>). Channel and period stay hidden in <code>title_sample_key.csv</code> until coding is finished.</p>
+<p>Every title gets three codes:</p>
+<p><strong>gov</strong> is the title&#x27;s valence towards the ruling side. That means the BJP/NDA, the Union government, the PM and Union ministers, and BJP/NDA state governments and their CMs.</p>
+<ul>
+<li><code>-1</code>: the title&#x27;s own words cast them negatively: failure, scandal, setback (&quot;झटका&quot;), &quot;exposed&quot;, or a pointed question implying wrongdoing (&quot;क्या सरकार छिपा रही है?&quot;). It also covers a criticism the title adopts as fact.</li>
+<li><code>+1</code>: the title&#x27;s own words cast them positively: achievement, strength, &quot;masterstroke&quot;, or praise adopted as fact. It also covers an attack on opponents that the title frames as vindicated.</li>
+<li><code>0</code>: neutral or informational. This includes a reported statement with neutral verbs (&quot;X ने कहा&quot;, &quot;X attacks Y&quot; with no evaluative words), and titles that don&#x27;t mention the ruling side.</li>
+</ul>
+<p><strong>opp</strong> is the same scale for the opposition: INC, SP, TMC, RJD, AAP, DMK, the Left, the INDIA bloc and their leaders. It also covers non-NDA state governments when they are cast as opposition to the Centre.</p>
+<p><strong>topic</strong> (one value):</p>
+<ul>
+<li><code>acc</code>: accountability and institutions: EC/SIR/vote chori, paper leaks, protests, corruption, agencies, courts against govt</li>
+<li><code>sec</code>: security, war or foreign threat</li>
+<li><code>ele</code>: elections, horse-race, alliances, results, defections, delimitation as seat politics</li>
+<li><code>rel</code>: religion, caste or identity</li>
+<li><code>pol</code>: policy, economy, governance announcements</li>
+<li><code>oth</code>: other political content (interviews without a clear topic, history, personality)</li>
+<li><code>non</code>: not political (sports, cinema, foreign news with no Indian angle, etc.)</li>
+</ul>
+<p>Decision rules:</p>
+<ol>
+<li>Code what the <strong>title</strong> says, not what the coder knows about the story.</li>
+<li>A question mark alone is not negative. A question that implies wrongdoing is negative (&quot;चुप क्यों है सरकार?&quot;).</li>
+<li>Quoted speech is the speaker&#x27;s view, not the channel&#x27;s. Code <code>0</code> unless the channel adds an evaluative frame (&quot;बड़ा खुलासा&quot;, &quot;पोल खुल गई&quot;, &quot;EXPOSE&quot;, &quot;हकीकत&quot;, &quot;झटका&quot;, &quot;बौखलाए&quot;).</li>
+<li>A loss or setback described as fact (&quot;X को झटका&quot;, &quot;X की हार&quot;) counts as <code>-1</code> for X. A win described as fact counts as <code>+1</code> only if it is framed as a triumph (&quot;बंपर जीत&quot;, &quot;लहर&quot;, &quot;धमाकेदार&quot;).</li>
+</ol>
+<hr>
+<h2>Interview opener codebook (idea 4)</h2>
+<p><strong>Unit.</strong> One full-length, one-on-one Lallantop interview with a serving or aspiring politician (Jamghat, Guest in the Newsroom, Chunav Yatra sit-downs). Excluded: panels, stage events (UP Adda), news bulletins, videos with no captions.</p>
+<p><strong>What is coded.</strong> The first substantive question the interviewer asks *after* the intro. Lallantop interviews open with a teaser montage of the sharpest moments, then a welcome (&quot;स्वागत&quot;, &quot;नमस्कार&quot;) and a scene-setting intro. The teaser is not the opener and is noted separately. Courtesy openers (&quot;how is the campaign going?&quot;) count as the first question only if the next turn is the guest&#x27;s answer.</p>
+<p><strong>Fields</strong> (<code>research/coding/interview_openers.csv</code>):</p>
+<ul>
+<li><code>adversarial</code> = 1 if the question raises an allegation, scandal, failure, contradiction, internal rift, a switch of sides, or a critic&#x27;s charge against the guest or their party; 0 for biography, campaign logistics, strategy or a neutral &quot;how big is the challenge&quot; question.</li>
+<li><code>damaging_issue</code> = 1 if it targets the guest&#x27;s headline controversy at the time (the issue a well-informed viewer would name first); requires <code>adversarial</code> = 1.</li>
+<li><code>bloc</code> = the guest&#x27;s alignment at the time of the interview (NDA / INDIA / INDIA-Other / Other), not today&#x27;s.</li>
+<li><code>welcome_t</code> = seconds at which the welcome line is spoken, to let others find the same question.</li>
+</ul>
+<p><strong>Edge rules.</strong> A jab inside a friendly question (e.g. &quot;not every worker gets a BCCI seat&quot;) counts as adversarial. A question that relays a rival&#x27;s claim neutrally (&quot;your uncle says you split the party&quot;) counts as adversarial.</p>
+<p><strong>Reliability.</strong> Coded by one coder (Claude). No second coder was available; read H4 as indicative.</p>
+<hr>
+<h2>Tracker addendum (section 15, written 2026-12-30 before the tracker sample was drawn)</h2>
+<p>The title codebook above applies unchanged to the ten-channel tracker (<code>research/coding/tracker/</code>), with three additions:</p>
+<ul>
+<li><strong>English titles</strong> follow the same rules; evaluative frames include &quot;exposed&quot;, &quot;slams&quot; adopted as fact, &quot;big blow&quot;, &quot;masterstroke&quot;, &quot;U-turn&quot;.</li>
+<li><strong>Regional channels.</strong> In Punjab, AAP runs the state government. Code it on <strong>opp</strong> when the title casts it against the Centre or the BJP. Otherwise code praise or blame of the state government on <strong>gov</strong> only if it is NDA-run. Praise or blame of a non-NDA state government that is not about the Centre goes on <strong>opp</strong>: it is a non-NDA party. The same rule applies to the DMK, the AIADMK and the TVK in Tamil Nadu, whichever of them governs.</li>
+<li><strong>Language.</strong> Punjabi and Tamil titles are coded by a non-native coder; when the meaning is unclear, code <code>0</code>.</li>
+</ul></div></section>
+</main>
+<script>
+const TITLES = [{"code_id": "T0699", "title": "Mahabharat: 'बंटवारे' की सच्चाई, NCERT ने बताई ! | NCERT Module | Congress | BJP | Mountbatten"}, {"code_id": "T0291", "title": "50,000 मिलेंगे महिलाओं को, योगी यह क्या करने जा रहे हैं?"}, {"code_id": "T0441", "title": "Rahul Gandhi News: राहुल गांधी की मथुरा  रैली में हुआ बड़ा 'कांड'! | Akhilesh Yadav | Mathura"}, {"code_id": "T0353", "title": "Will the government respond to Trump's claims? How long will the government remain silent?"}, {"code_id": "T0313", "title": "India’s Jobless Youth | Reality of Unemployment in Bihar | Documentary PROMO 4K"}, {"code_id": "T0551", "title": "Allu Arjun का Political Connection, क्यों Revanth Reddy जोड़ रहे हैं Chiranjeevi का नाम? | Stampede"}, {"code_id": "T0520", "title": "CM Yogi Adityanath EXCLUSIVE: ये मृत्यु नहीं ये मृत्युंजय महाकुंभ है- CM Yogi | India Today Conclave"}, {"code_id": "T0639", "title": "Rahul Gandhi के Vote Chori पर हर्ष मल्होत्रा 'घुसपैठियों के वोट कटवाए हैं, ये गुनाह है तो हमने किया'"}, {"code_id": "T0604", "title": "Election Commission में तकरार और CEC Gyanesh Kumar के इस्तीफे की मांग पर क्या बोले Abhijeet Dipke ?"}, {"code_id": "T0600", "title": "Waqf Amendment Bill : बिल फाड़ने के लिए ओवैसी के खिलाफ होगी कार्रवाई?"}, {"code_id": "T0508", "title": "Breaking News: संजय झा बने JDU के नए अध्यक्ष | Bihar | JDU Meeting | Nitish Kumar | Bihar Politics"}, {"code_id": "T0317", "title": "EAM S. Jaishankar Addresses IORA Meeting LIVE: 23 देशों के साथ भारत की महाबैठक! LIVE"}, {"code_id": "T0640", "title": "Tamil Nadu में Vijay Thalapathy (TVK )पहले CM नहीं | Congress, AIDMK & DMK | Aasan Bhasha Mein"}, {"code_id": "T0577", "title": "What is SIR: क्या है ECI का SIR प्लान? जानिए 12 राज्यों का हाल!"}, {"code_id": "T0719", "title": "NEET Exam 2026: कैसे हुआ Paper Leak, कहां-कहां तक जुड़े तार? | PV Kulkarni | NDTV | NEET Students"}, {"code_id": "T0778", "title": "Sharad Pawar की NCP को तगड़ा झटका, Rohit Pawar ने सभी पदों से इस्तीफा दिया"}, {"code_id": "T0218", "title": "Rajya Sabha Voting वोटिंग राज्यसभा से सीधा LIVE | PM Modi | Amit Shah | Delimitation Bill | Kharge"}, {"code_id": "T0440", "title": "कहीं रजिस्टर नहीं है RSS; सबके टैक्स का हिसाब है, सिर्फ़ RSS का नहीं!"}, {"code_id": "T0102", "title": "Pahalgam Terror Attack में जिंदा बचे लोगों ने बताई दहशत की कहानी, सुनकर रोंगटे खड़े हो जाएंगे!"}, {"code_id": "T0626", "title": "India Pakistan Conflict: Operation Sindoor सफल, पाकिस्तान को भारी नुकसान के बाद सीज़फायर | Aaj Tak"}, {"code_id": "T0425", "title": "Waqf Bill Supreme Court: क्या है Waqf By User Clause जिस पर सुप्रीम कोर्ट में अटकी पूरी बहस? | Sibal"}, {"code_id": "T0075", "title": "मणिपुर: 21 महीने की हिंसा के बाद सीएम का इस्तीफ़ा | Manipur CM Biren Singh resigns"}, {"code_id": "T0490", "title": "UP Election 2027: Jewar की जनता का क्या है मूड? Aaj Tak चौपाल में बताए अपने मुद्दे | UP Politics"}, {"code_id": "T0798", "title": "INDIA Alliance Protest: Supreme Court मार्च से पहले बाराखंभा रोड पर Congress का शक्ति प्रदर्शन"}, {"code_id": "T0106", "title": "Supreme Court का बड़ा फैसला...धर्म बदलने से SC Status और Reservation ख़त्म? | Scheduled Caste | ABM"}, {"code_id": "T0769", "title": "Trump Tariff की असली कहानी खुली, Modi Government देगी Reciprocal Tariffs जवाब?"}, {"code_id": "T0721", "title": "Delimitation Bill Cross Voting: Congress पर भड़के Pappu Yadav, बोले- पार्टी में कभी सम्मान नहीं मिला"}, {"code_id": "T0514", "title": "\"शर्त नहीं मानूंगा\" Prashant Kishor interview में क्या क्या बोल गए? BPSC Protest में अब क्या होगा?"}, {"code_id": "T0427", "title": "Mahabharat: One Nation One Election बिल लागू? | PM Modi | Rahul Gandhi | NDA Vs INDIA"}, {"code_id": "T0669", "title": "Delimitation Bill और महिला आरक्षण पर Chirag Paswan का विपक्ष पर तीखा हमला, Congress पर साधा निशाना"}, {"code_id": "T0124", "title": "Rohini Acharya Exclusive: Tejashwi Yadav पर बहन रोहिणी का बड़ा बयान | Sucherita Kukreti | RJD | NDTV"}, {"code_id": "T0502", "title": "नेहरू ने रोका था पानी, क्या रोक पाएंगे मोदी, संभव है?"}, {"code_id": "T0622", "title": "ज्ञानेश को भूलेंगे नहीं, छोड़ेंगे नहीं, राहुल के साथ गरजे विपक्षी सांसद, मॉक संसद में"}, {"code_id": "T0596", "title": "भारत के हाथ में आते-आते कैसे छिटका Lahore? Indian Pakistan Partition| Radcliffe Line| Nehru |Tarikh"}, {"code_id": "T0592", "title": "Tamil Nadu की राजनीति में बड़ा उलटफेर, AIADMK छोड़ DMK में शामिल हुए O. Panneerselvam"}, {"code_id": "T0325", "title": "Waqf Board Amendment Bill: संसद में चर्चा के दौरान Asaduddin Owaisi ने वक्फ बिल फाड़ा"}, {"code_id": "T0236", "title": "RSS Chief Mohan Bhagwat ने सुनाया किस्सा, जब Rajeev Gandhi ने मांगी थी मदद | RSS Press Conference"}, {"code_id": "T0077", "title": "Supreme Court : वक्फ बोर्ड पर आज होगा बड़ा फैसला! Waqf Board Law | Court Hearing | R Bharat"}, {"code_id": "T0554", "title": "Panchayat Aaj Tak Bihar: बिहार में कांग्रेस कितनी असरदार? Kanhaiya Kumar EXCLUSIVE | Aaj Tak"}, {"code_id": "T0576", "title": "बीजेपी के गढ़ में प्रशांत किशोर की बड़ी जीत, 30 साल बाद बीजेपी हारी है बांकीपुर से"}, {"code_id": "T0550", "title": "‘भूत बनकर आऊंगा…’ Kejriwal ने भूख हड़ताल खत्म करने को कहा, Sonam Wangchuk ने दिया ऐसा जवाब"}, {"code_id": "T0679", "title": "Pahalgam Terror Attack के पांच दिन पहले Pakistan Army Chief Asif Munir के भड़काऊ बयान ने उकसाया?"}, {"code_id": "T0790", "title": "PM Modi Big Announcement: अग्निवीरों को PM मोदी का बड़ा तोहफा | Modi Cabinet Agniveer Scheme"}, {"code_id": "T0411", "title": "Operation Sindoor की मीटिंग्स पर Lt. Gen. Tiny Dhillon ने राज़ खोले, Pakistan में क्या हुआ| Kitabwala"}, {"code_id": "T0603", "title": "Language Wars: Tamil vs Hindi #tamil #hindi #language #mkstalin #telangana #dmk #bjp #reels"}, {"code_id": "T0265", "title": "Operation Sindoor LIVE Updates: भारत ने पाकिस्तान का एयर डिफेंस सिस्टम तबाह किया | PM Modi | Aaj Tak"}, {"code_id": "T0567", "title": "Big Breaking On INDI Alliance March LIVE: Delhi में सड़कें जाम! | Gyanesh Kumar | Rahul |Akhilesh |EC"}, {"code_id": "T0775", "title": "Bihar News: विधानसभा में RJD vs BJP की भिड़ंत! Kumar Sarvjeet ने जैसे लिया दलित का नाम, बवाल! |RJD"}, {"code_id": "T0661", "title": "40 साल बाद लौटा खोया हुआ बेटा! Voter List SIR अभियान ने ऐसे मिलाया परिवार"}, {"code_id": "T0675", "title": "NEET पेपर लीक पर PM मोदी का रिएक्शन! LIVE | NEET Paper Leak | Dharmendra Pradhan | Protest | Rahul"}, {"code_id": "T0094", "title": "Rajya Sabha LIVE: Parliament Session | MSME Bill | Paper leak Bill | Govt vs opposition | Sansad"}, {"code_id": "T0362", "title": "Owaisi Chandrashekhar Alliance: यूपी चुनाव को लेकर चंद्रशेखर और ओवैसी ने कर किया बड़ा ऐलान"}, {"code_id": "T0676", "title": "815 सांसदों को मिलेगा बोलने का समय? मौजूदा संसद का जान लीजिए हाल"}, {"code_id": "T0563", "title": "India Alliance :इंडिया गठबंधन से इन पार्टियों ने बनाई दूरी! | Rahul gandhi | R Bharat"}, {"code_id": "T0245", "title": "नागरिकता के नाम पर धांधली, डराने का खेल, गुरुग्राम से लेकर असम तक"}, {"code_id": "T0654", "title": "Bihar Election Exit Poll Results Live Updates : एग्जिट पोल नें NDA और महागठबंधन में टक्कर | Aaj Tak"}, {"code_id": "T0407", "title": "Ladli Behna Yojana पर Maharashtra Govt में तकरार, फंड को लेकर सामाजिक न्याय मंत्री ने उठाए सवाल"}, {"code_id": "T0275", "title": "S Jaishankar बोले - America खुद को अकेला कर रहा, Pakistan, Russia पर क्या कहा?"}, {"code_id": "T0649", "title": "INDIA Alliance Meeting News: दिल्ली में इंडिया गठबंधन की बैठक जारी | Top News | Aaj Tak"}, {"code_id": "T0040", "title": "Agenda Aaj Tak 2024: Revanth Reddy का पसंदीदा अभिनेता कौन है? इस सवाल पर क्या CM?"}, {"code_id": "T0657", "title": "Yogi Adityanath Speech: RSS की फंडिंग पर सीएम योगी का बड़ा बयान! | Mohan Bhagwat | Hindi News"}, {"code_id": "T0646", "title": "27 साल बाद दिल्ली में BJP की वापसी, AAP की हार | BJP wins Delhi after 27 years"}, {"code_id": "T0686", "title": "Rahul Gandhi के Detain होने से पहले समर्थकों की भीड़ में Priyanka Gandhi ने उन्हें किससे मिलवाया?"}, {"code_id": "T0796", "title": "LIVE Protest : INDIA Alliance March LIVE Updates: विपक्ष का संसद मार्च | CEC Gyanesh Kumar | SIR"}, {"code_id": "T0413", "title": "'3 दिन का सामान इकट्ठा कर लो', UK और Japan की वॉर्निंग, World war 3 या कोई और बड़ा संकट? Duniyadari"}, {"code_id": "T0136", "title": "Congress Mock Parliament: Rahul Gandhi के Vote Chori के सबूत वाले दावे पर क्या बोलीं Meira Kumar?"}, {"code_id": "T0539", "title": "‘Akshay दोस्त नहीं’,Hera Pheri के किस्से,PM Modi, Shah Rukh से रिश्ते पर सब बता गए Paresh Rawal|GITN"}, {"code_id": "T0684", "title": "Halla Bol: Himanta Biswa Sarma ने Congress के Pawan Khera पर दिया बड़ा बयान | Anjana Om Kashyap"}, {"code_id": "T0418", "title": "Mahabharat LIVE: Caste Census 2027 की शुरूआत! | Amit Shah Vs Rahul Gandhi | PM Modi | NDA Vs INDI"}, {"code_id": "T0766", "title": "Bihar Election Result 2025: बिहार में वोटों की गिनती शुरू | NDA VS Mahagatbandhan | Aaj Tak"}, {"code_id": "T0793", "title": "Amit Shah On SIR: जब EVM के रोने पर Amit Shah ने विपक्ष की लगा दी क्लास! | Parliament Session 2025"}, {"code_id": "T0118", "title": "Amit Shah Full Speech: Rajya Sabha में Constitution पर चर्चा के दौरान Congress पर जमकर बरसे अमित शाह"}, {"code_id": "T0638", "title": "कहाँ गई UP-बिहार-झारखंड की बहस? परिसीमन सिर्फ दक्षिण के राज्यों का सवाल नहीं"}, {"code_id": "T0584", "title": "Salman Khan on Student Protest | NEET Paper Leak पर छात्रों के सपोर्ट में उतरे सलमान ने क्या कहा?"}, {"code_id": "T0601", "title": "बीजेपी-अकाली दल गठबंधन, Amit Shah LIVE | BJP Akali Alliance | Punjab Politics News | BJP | SAD"}, {"code_id": "T0110", "title": "चीन से जारी झड़पों पर चुप्पी क्यों, क्यों बोला देश से झूठ,  ITBP के चीफ़ का भाषण कहाँ ग़ायब है"}, {"code_id": "T0572", "title": "Waqf Act provisions stayed #waqf #supreme #ravishkumar @vrinda.journo"}, {"code_id": "T0755", "title": "What is the Humayun Kabir case? Why did Owaisi's AIMIM break its alliance with Humayun?"}, {"code_id": "T0768", "title": "RSS को NGO बता कर प्रधानमंत्री ने तारीफ़ की या टारगेट किया?"}, {"code_id": "T0478", "title": "Smriti Irani On Rahul Gandhi: \"राहुल अपने दम पर चुनाव नहीं लड़ पाएंगे\" | Opposition"}];
+const OPENERS = [{"video_id": "CngOV3cbHeo", "guest": "Nitin Gadkari", "year": "2024", "url": "https://www.youtube.com/watch?v=CngOV3cbHeo&t=191s"}, {"video_id": "ZDRN0jMvn00", "guest": "Yogi Adityanath", "year": "2022", "url": "https://www.youtube.com/watch?v=ZDRN0jMvn00&t=126s"}, {"video_id": "N2wP8shgUmw", "guest": "S. Jaishankar", "year": "2024", "url": "https://www.youtube.com/watch?v=N2wP8shgUmw&t=451s"}, {"video_id": "wZ1Tnv4Q3VQ", "guest": "Chirag Paswan", "year": "2025", "url": "https://www.youtube.com/watch?v=wZ1Tnv4Q3VQ&t=412s"}, {"video_id": "relBIq9JtWQ", "guest": "Chirag Paswan", "year": "2024", "url": "https://www.youtube.com/watch?v=relBIq9JtWQ&t=179s"}, {"video_id": "mSecXmV4mlg", "guest": "Sudesh Mahto", "year": "2024", "url": "https://www.youtube.com/watch?v=mSecXmV4mlg&t=221s"}, {"video_id": "YNxXjcnjWNQ", "guest": "Ashish Shelar", "year": "2024", "url": "https://www.youtube.com/watch?v=YNxXjcnjWNQ&t=244s"}, {"video_id": "cC1UKKrVwlI", "guest": "Ashok Mittal", "year": "2026", "url": "https://www.youtube.com/watch?v=cC1UKKrVwlI&t=267s"}, {"video_id": "TlvKX41DFEM", "guest": "Prashant Kishor", "year": "2024", "url": "https://www.youtube.com/watch?v=TlvKX41DFEM&t=266s"}, {"video_id": "0Kmp7PIPboo", "guest": "Asaduddin Owaisi", "year": "2022", "url": "https://www.youtube.com/watch?v=0Kmp7PIPboo&t=113s"}, {"video_id": "HkuDHGkdXdE", "guest": "Asaduddin Owaisi", "year": "2024", "url": "https://www.youtube.com/watch?v=HkuDHGkdXdE&t=300s"}, {"video_id": "rQw6J0vYfi0", "guest": "Mehbooba Mufti", "year": "2023", "url": "https://www.youtube.com/watch?v=rQw6J0vYfi0&t=391s"}, {"video_id": "UgM0z33LLqc", "guest": "Kanhaiya Kumar", "year": "2025", "url": "https://www.youtube.com/watch?v=UgM0z33LLqc&t=250s"}, {"video_id": "_pKhg2F0fmU", "guest": "Kanhaiya Kumar", "year": "2024", "url": "https://www.youtube.com/watch?v=_pKhg2F0fmU&t=160s"}, {"video_id": "ErhnmmuXR3s", "guest": "Kanhaiya Kumar", "year": "2020", "url": "https://www.youtube.com/watch?v=ErhnmmuXR3s&t=43s"}, {"video_id": "iv0ddCl8A4E", "guest": "Tejashwi Yadav", "year": "2024", "url": "https://www.youtube.com/watch?v=iv0ddCl8A4E&t=0s"}, {"video_id": "vAlB7m7tec4", "guest": "Ashok Gehlot", "year": "2023", "url": "https://www.youtube.com/watch?v=vAlB7m7tec4&t=441s"}, {"video_id": "1df-ceHr66o", "guest": "Kumari Selja", "year": "2024", "url": "https://www.youtube.com/watch?v=1df-ceHr66o&t=258s"}, {"video_id": "-3s_9ncugZA", "guest": "Omar Abdullah", "year": "2024", "url": "https://www.youtube.com/watch?v=-3s_9ncugZA&t=286s"}, {"video_id": "kChmfpAao4I", "guest": "Pappu Yadav", "year": "2024", "url": "https://www.youtube.com/watch?v=kChmfpAao4I&t=55s"}, {"video_id": "VXQYWs3yoD0", "guest": "Pappu Yadav", "year": "2025", "url": "https://www.youtube.com/watch?v=VXQYWs3yoD0&t=127s"}, {"video_id": "rfdSPVGs6KI", "guest": "Bima Bharti", "year": "2024", "url": "https://www.youtube.com/watch?v=rfdSPVGs6KI&t=0s"}, {"video_id": "zYxPAID9pZ0", "guest": "Shashi Tharoor", "year": "2024", "url": "https://www.youtube.com/watch?v=zYxPAID9pZ0&t=0s"}, {"video_id": "apXcdlk2pEk", "guest": "Chandrashekhar Azad", "year": "2024", "url": "https://www.youtube.com/watch?v=apXcdlk2pEk&t=64s"}, {"video_id": "-tlLsIuqu7c", "guest": "Akhil Gogoi", "year": "2026", "url": "https://www.youtube.com/watch?v=-tlLsIuqu7c&t=200s"}, {"video_id": "-4TyWAj7NVw", "guest": "Chirag Paswan", "year": "2021", "url": "https://www.youtube.com/watch?v=-4TyWAj7NVw&t=80s"}, {"video_id": "xhkO0bto-m4", "guest": "Himanta Biswa Sarma", "year": "2024", "url": "https://www.youtube.com/watch?v=xhkO0bto-m4&t=67s"}];
+const KEY = "politics-second-coder-v1";
+const S = JSON.parse(localStorage.getItem(KEY) || '{"t":{},"o":{}}');
+const save = () => { localStorage.setItem(KEY, JSON.stringify(S)); count(); };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const TOPICS = [["acc","accountability"],["sec","security"],["ele","elections"],["rel","religion/caste"],["pol","policy"],["oth","other political"],["non","not political"]];
+function radios(name, cur, opts) {
+  return opts.map(([v, l]) => `<label><input type="radio" name="${name}" value="${v}" ${String(cur) === String(v) ? "checked" : ""}> ${l}</label>`).join(" ");
+}
+function renderTitles() {
+  document.getElementById("tlist").innerHTML = TITLES.map((t, i) => {
+    const c = S.t[t.code_id] || {};
+    return `<div class="item" id="t_${t.code_id}"><div class="id">${i + 1} · ${t.code_id}</div><p class="title">${esc(t.title)}</p>
+      <fieldset><legend>gov</legend>${radios("gov_" + t.code_id, c.gov, [[-1, "−1"], [0, "0"], [1, "+1"]])}</fieldset>
+      <fieldset><legend>opp</legend>${radios("opp_" + t.code_id, c.opp, [[-1, "−1"], [0, "0"], [1, "+1"]])}</fieldset>
+      <fieldset><legend>topic</legend><select aria-label="topic for ${t.code_id}" name="topic_${t.code_id}"><option value="">choose</option>
+        ${TOPICS.map(([v, l]) => `<option value="${v}" ${c.topic === v ? "selected" : ""}>${v}: ${l}</option>`).join("")}</select></fieldset></div>`;
+  }).join("");
+}
+function renderOpeners() {
+  document.getElementById("olist").innerHTML = OPENERS.map((o, i) => {
+    const c = S.o[o.video_id] || {};
+    return `<div class="item" id="o_${o.video_id}"><div class="id">${i + 1} · ${o.video_id} · ${esc(o.year)}</div>
+      <p class="title">${esc(o.guest)} · <a href="${o.url}" target="_blank" rel="noopener noreferrer">open at the welcome</a></p>
+      <fieldset><legend>adversarial</legend>${radios("adv_" + o.video_id, c.adversarial, [[1, "1"], [0, "0"]])}</fieldset>
+      <fieldset><legend>damaging issue</legend>${radios("dmg_" + o.video_id, c.damaging_issue, [[1, "1"], [0, "0"]])}</fieldset>
+      <label><input type="checkbox" name="cant_${o.video_id}" ${c.cant_code ? "checked" : ""}> can't code</label>
+      <label>note <input type="text" name="note_${o.video_id}" value="${esc(c.note || "")}" size="30"></label></div>`;
+  }).join("");
+}
+function count() {
+  let nt = 0, no = 0;
+  TITLES.forEach(t => { const c = S.t[t.code_id] || {}; const d = c.gov !== undefined && c.opp !== undefined && c.topic;
+    if (d) nt++; const el = document.getElementById("t_" + t.code_id); if (el) el.classList.toggle("done", !!d); });
+  OPENERS.forEach(o => { const c = S.o[o.video_id] || {}; const d = c.cant_code || (c.adversarial !== undefined && c.damaging_issue !== undefined);
+    if (d) no++; const el = document.getElementById("o_" + o.video_id); if (el) el.classList.toggle("done", !!d); });
+  document.getElementById("nt").textContent = nt; document.getElementById("no").textContent = no;
+}
+document.addEventListener("change", e => {
+  const [f, id] = [e.target.name.split("_")[0], e.target.name.slice(e.target.name.indexOf("_") + 1)];
+  if (["gov", "opp", "topic"].includes(f)) { S.t[id] = S.t[id] || {}; S.t[id][f] = e.target.value; }
+  else { const k = {adv: "adversarial", dmg: "damaging_issue", cant: "cant_code", note: "note"}[f];
+    S.o[id] = S.o[id] || {}; S.o[id][k] = e.target.type === "checkbox" ? e.target.checked : e.target.value; }
+  save();
+});
+const today = () => new Date().toISOString().slice(0, 10);
+const csvq = v => /[",\n]/.test(String(v)) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v);
+function download(name, rows) {
+  const blob = new Blob([rows.map(r => r.map(csvq).join(",")).join("\n") + "\n"], {type: "text/csv"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click();
+}
+document.getElementById("dl_t").onclick = () => download("second_coder_titles.csv", [["code_id", "gov", "opp", "topic", "coder", "coded_on"],
+  ...TITLES.filter(t => S.t[t.code_id]).map(t => { const c = S.t[t.code_id]; return [t.code_id, c.gov ?? "", c.opp ?? "", c.topic ?? "", "owner", today()]; })]);
+document.getElementById("dl_o").onclick = () => download("second_coder_openers.csv", [["video_id", "adversarial", "damaging_issue", "cant_code", "note", "coder", "coded_on"],
+  ...OPENERS.filter(o => S.o[o.video_id]).map(o => { const c = S.o[o.video_id];
+    return [o.video_id, c.cant_code ? "" : (c.adversarial ?? ""), c.cant_code ? "" : (c.damaging_issue ?? ""), c.cant_code ? 1 : 0, c.note || "", "owner", today()]; })]);
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.querySelectorAll("main section").forEach(s => s.hidden = s.id !== b.dataset.tab);
+});
+renderTitles(); renderOpeners(); count();
+</script>
+</body>
+</html>

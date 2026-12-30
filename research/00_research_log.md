@@ -45,3 +45,8 @@ Started 2026-12-12. Phase 1 (research, hypotheses, feasibility) is in progress. 
 - Pre-registered sections 11-13 (commit 67eed28), then locked nine model forecasts (96b1b12). The ECI had not announced the 2027 schedule on 2026-12-30; terms end Manipur 13 Mar, Goa 14 Mar, Punjab 16 Mar, Uttarakhand 28 Mar and UP 22 May 2027.
 - Exit-poll rule R1 backtested: not validated (H12b missed, 6/11). `tools/exit_poll_night.py` shows raw and corrected side by side; `tools/score_results.py` scores every forecast row, exit poll and open channel call for a state once results are in.
 - Cash transfers coded for all 2016-2026 state elections and the 2027 states.
+
+## 2026-12-30: second-coder kit and media stance tracker (PR group C)
+
+- `research/coding/second_coder/index.html`: 80 blind titles and 27 interview openers for the owner to code, with the codebook. `analysis/second_coder.py` computes κ and re-runs H2 and H4 when the owner's two CSV files arrive. Until then it reproduces the original numbers.
+- Media tracker: ten channels (five Hindi, three English siblings, ABP Sanjha and Puthiya Thalaimurai), Jul–Dec 2026, 883 titles coded blind. Government-critical titles are rare outside Ravish Kumar; English and Hindi siblings do not differ. Ravish's level is below the earlier 800-title sample, partly because the second coding was stricter (test-retest κ 0.72 on 73 videos). That is the reason the second coder matters.
