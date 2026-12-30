@@ -194,9 +194,11 @@ def test_assembly_dataset_agrees_with_curated_file_on_incumbency():
 def test_weekly_pulse_print_only_writes_nothing(sandbox):
     sandbox.copy(*AUDIT_TREE, "tools/weekly_pulse.py")
     sandbox.copy("data/youtube/TheLallantop/videos_inventory.csv")
-    before = {p for p in sandbox.root.rglob("*") if p.is_file()}
+    def files():  # bytecode caches are Python's, not the script's
+        return {p for p in sandbox.root.rglob("*") if p.is_file() and "__pycache__" not in p.parts}
+    before = files()
     r = sandbox.run("tools/weekly_pulse.py", "--today", "2027-04-15", "--print-only")
-    after = {p for p in sandbox.root.rglob("*") if p.is_file()}
+    after = files()
     assert after == before
     assert "**Overdue:**" not in r.stdout or "uttar-pradesh-2027" not in r.stdout  # resolves by 2027-04-30
     assert "Due within 60 days: `uttar-pradesh-2027`" in r.stdout
