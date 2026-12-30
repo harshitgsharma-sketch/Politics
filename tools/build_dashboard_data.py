@@ -82,6 +82,29 @@ W = W.assign(key=W.year.astype(str) + " " + W.state, scheme=W.in_force_before_po
              bjp_incumbent=W.incumbent.str.contains("BJP|NDA|Mahayuti").astype(int))
 out(W[["key", "year", "state", "incumbent", "scheme", "bjp_incumbent", "incumbent_returned"]], "cash_transfers.csv")
 
+# 7b. delimitation simulator: four maps x 2024 seats by state and party (dashboard/delimitation.html)
+def huntington_hill(p, house):
+    import heapq, math
+    seats, heap = [1] * len(p), [(-x / math.sqrt(2), i) for i, x in enumerate(p)]
+    heapq.heapify(heap)
+    for _ in range(house - len(p)):
+        _, i = heapq.heappop(heap)
+        seats[i] += 1
+        heapq.heappush(heap, (-p[i] / math.sqrt(seats[i] * (seats[i] + 1)), i))
+    return seats
+
+
+POP = pd.read_csv(ROOT / "data/delimitation/state_population.csv")
+POP["pop_2027"] = (POP.pop_2026 * (POP.pop_2031 / POP.pop_2026) ** 0.2).round(-3).astype(int)  # geometric interpolation
+POP["hh2011"] = huntington_hill(POP.pop_2011.tolist(), 824)
+POP["hh2027"] = huntington_hill(POP.pop_2027.tolist(), 824)
+PB = pd.read_csv(ROOT / "data/delimitation/ls2024_party_by_state.csv")
+SIM = PB.merge(POP[["state", "region", "ls_seats_now", "ls_seats_bill", "hh2011", "hh2027", "pop_2011", "pop_2027"]],
+               on="state", validate="m:1").rename(columns={"seats": "seats_2024", "ls_seats_bill": "bill"})
+SIM.insert(0, "key", SIM.state + "|" + SIM.party)
+out(SIM[["key", "state", "region", "party", "bloc", "seats_2024", "ls_seats_now", "bill", "hh2011", "hh2027", "pop_2011", "pop_2027"]],
+    "delimitation_sim.csv")
+
 # 9. provenance status by file (from the audit's output)
 P = json.loads((DD / "provenance.json").read_text())
 rows = [{"file": f["file"], "values": f["values"], **{k: f["status"].get(k, 0) for k in ["compiled", "estimate", "approximate", "unverified"]},

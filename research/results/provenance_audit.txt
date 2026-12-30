@@ -1,6 +1,6 @@
-PROVENANCE AUDIT of dashboard/data: 3409 data values in 21 files
+PROVENANCE AUDIT of dashboard/data: 4225 data values in 22 files
   covered by a ledger rule: 100%
-  status mix: compiled 2974, unverified 359, estimate 48, approximate 28
+  status mix: compiled 3620, unverified 337, estimate 240, approximate 28
 
 C1 assembly.csv vs Wikipedia infoboxes (winner_seats, total_seats)
   FAIL = a single party's seats or the house size disagree; WARN = an alliance total the infobox does not list
@@ -64,8 +64,11 @@ C8 data/elections/state_assembly_2004_2026.csv: row-level provenance and overlap
   WARN C8: 2026 West Bengal: assembly.csv winner_seats 207 (BJP) is neither the largest party (BJP 208) nor the largest bloc (NDA 208)
   44/55 overlapping rows agree with assembly.csv on house size and winner seats
 
+C9 delimitation_sim.csv: 2024 party seats and the four seat maps
+  36/36 states agree; maps sum to ls_seats_now 543, bill 824, hh2011 824, hh2027 824
+
 SUMMARY
-  values cross-checked against an independent source: 286 (264 pass, 4 explained, 18 alliance totals unconfirmed, 0 fail)
+  values cross-checked against an independent source: 574 (552 pass, 4 explained, 18 alliance totals unconfirmed, 0 fail)
   C7 WARNs are mid-term changes of government (Karnataka 2019, MP 2020, Maharashtra 2022): the 'incumbent' at the next
   poll was the party that took over mid-term, so incumbent_returned is correct; the check flags them for a human
   FAIL 0  WARN 33

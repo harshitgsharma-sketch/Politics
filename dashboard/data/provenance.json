@@ -15,12 +15,12 @@
   },
   {
    "file": "attention_votes.csv",
-   "values": 231,
+   "values": 198,
    "sources": [
     "S12"
    ],
    "status": {
-    "compiled": 231
+    "compiled": 198
    },
    "cross_checked": 0,
    "check_failures": 0
@@ -72,6 +72,21 @@
     "compiled": 144
    },
    "cross_checked": 0,
+   "check_failures": 0
+  },
+  {
+   "file": "delimitation_sim.csv",
+   "values": 864,
+   "sources": [
+    "S02",
+    "S10",
+    "S12"
+   ],
+   "status": {
+    "compiled": 672,
+    "estimate": 192
+   },
+   "cross_checked": 288,
    "check_failures": 0
   },
   {
@@ -196,12 +211,12 @@
   },
   {
    "file": "provenance_status.csv",
-   "values": 147,
+   "values": 154,
    "sources": [
     "S14"
    ],
    "status": {
-    "compiled": 147
+    "compiled": 154
    },
    "cross_checked": 0,
    "check_failures": 0
@@ -233,13 +248,13 @@
   },
   {
    "file": "states.csv",
-   "values": 132,
+   "values": 110,
    "sources": [
     "S09",
     "S10"
    ],
    "status": {
-    "unverified": 110,
+    "unverified": 88,
     "compiled": 22
    },
    "cross_checked": 44,
