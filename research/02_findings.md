@@ -2,6 +2,11 @@
 
 Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md), which were written before any test. Deviations from the plan are in that file's change log. Each result links to the script that produces it and the output file it writes; every number below can be regenerated with `.venv/bin/python <script>`.
 
+**Read this first.** These are the results of tests written down before they were run; the method comes before the verdict.
+- One coder (Claude) coded the titles and interview openers. A second-coder study is set up (`research/coding/second_coder/`), but no second codes exist yet.
+- Channel inventories are relevance-ranked search results, not every upload.
+- "Not supported" means the data did not show the effect, not that the effect is absent.
+
 **Scorecard**
 
 | # | Idea | Hypothesis | Verdict |
@@ -84,11 +89,11 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 
 - **H4a: not supported.** 11/27 = 41% [25%, 59%] of first questions are adversarial (binomial vs 50%: p = 0.44). The **teaser montages** before the welcome are almost always adversarial, and that is likely where the channel's "tough on everyone" reputation comes from. The first real question is as often biographical (Gadkari, Jaishankar, Gehlot, Mehbooba) or logistical.
 - **H4b: inconclusive.** NDA guests got adversarial openers 4/9 (44%), INDIA/other guests 7/18 (39%); Fisher p = 1.0. The 90% CI for the difference is [−28, +39] pp, so equivalence within ±20 pp is **not shown** (TOST p = 0.24). There is no sign of favouring one side, but 27 interviews cannot prove evenness.
-- **H4c: not supported.** 5/27 = 19% target the guest's headline controversy: Tejashwi (land-for-jobs), Selja (Hooda rift), Owaisi 2022 (B-team), Pappu 2024 and Chirag 2021. None of the six BJP guests got a headline-controversy opener; 1 of 6 got an adversarial one, against 10 of 21 others (exploratory, Fisher p = 0.35).
+- **H4c: not supported.** 5/27 = 19% target the guest's headline controversy: Tejashwi (land-for-jobs), Selja (Hooda rift), Owaisi 2022 (B-team), Pappu Yadav 2024 and Chirag Paswan 2021. None of the six BJP guests got a headline-controversy opener; 1 of 6 got an adversarial one, against 10 of 21 others (exploratory, Fisher p = 0.35).
 - Caveats:
   - one coder;
   - guest selection (who agrees to sit down);
-  - two Kanhaiya interviews and two Owaisi, Pappu and Chirag interviews each weigh the sample.
+  - two Kanhaiya interviews and two Owaisi, Pappu Yadav and Chirag Paswan interviews each weigh the sample.
 
 ## 5. UP 2027
 

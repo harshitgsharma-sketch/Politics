@@ -4,3 +4,5 @@ __pycache__/
 # raw third-party transcripts and page caches stay local (public repo)
 data/transcripts/
 data/cache/
+# built site (tools/build_site.py)
+_site/
