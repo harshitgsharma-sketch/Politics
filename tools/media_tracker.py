@@ -254,7 +254,9 @@ def cmd_series():
     (out / "media_tracker_summary.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
     dash = S[["label", "language", "month", "n", "gov_crit", "gov_crit_lo", "gov_crit_hi", "opp_crit", "slant_mean", "thin"]]
-    dash.rename(columns={"label": "channel"}).round(4).to_csv(ROOT / "dashboard/data/media_tracker.csv", index=False)
+    dash = dash.rename(columns={"label": "channel"})
+    dash.insert(0, "key", dash.channel + "|" + dash.month)
+    dash.round(4).to_csv(ROOT / "dashboard/data/media_tracker.csv", index=False)
 
 
 if __name__ == "__main__":
