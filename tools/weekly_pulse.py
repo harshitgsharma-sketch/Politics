@@ -1,6 +1,8 @@
 """Idea 10: weekly pulse. One dated note that says what needs attention this week.
 
-Usage: .venv/bin/python tools/weekly_pulse.py [--today YYYY-MM-DD]
+Usage: .venv/bin/python tools/weekly_pulse.py [--today YYYY-MM-DD] [--print-only]
+  --print-only  read-only run: print the note, write nothing (the audit runs with --no-write too). This is the mode
+                for an unattended scheduled task.
 Offline by default: it reads what is in the repo. Refreshing the channel inventories is a separate, slower step
 (tools/run_inventories.sh) - see tools/weekly_pulse.md for the full loop.
 Output: research/pulse/<date>.md
@@ -15,6 +17,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 PY = sys.executable
 today = sys.argv[sys.argv.index("--today") + 1] if "--today" in sys.argv else date.today().isoformat()
+PRINT_ONLY = "--print-only" in sys.argv
 soon = (date.fromisoformat(today) + timedelta(days=60)).isoformat()
 out = [f"# Weekly pulse, {today}", ""]
 
@@ -48,7 +51,8 @@ for d in sorted((ROOT / "data/youtube").iterdir()):
     out.append(f"- {d.name}: {n} inventory rows, newest upload month {newest[:7] or 'unknown'}{flag}")
 
 # 3. provenance audit
-r = subprocess.run([PY, str(ROOT / "tools/audit_provenance.py")], capture_output=True, text=True, cwd=ROOT)
+r = subprocess.run([PY, str(ROOT / "tools/audit_provenance.py")] + (["--no-write"] if PRINT_ONLY else []),
+                   capture_output=True, text=True, cwd=ROOT)
 tail = [l.strip() for l in r.stdout.splitlines() if __import__("re").match(r"(FAIL \d|values cross-checked)", l.strip())]
 out += ["", "## Provenance audit", f"- exit code {r.returncode} ({'clean' if r.returncode == 0 else 'FAILURES - fix before the next dashboard upload'})"]
 out += [f"- {l}" for l in tail]
@@ -65,8 +69,9 @@ if r.returncode:
 todo.append("Skim new Lallantop uploads for dated, checkable calls and add them to knowledge/predictions.csv.")
 out += [f"{i}. {t}" for i, t in enumerate(todo, 1)]
 
-p = ROOT / "research/pulse" / f"{today}.md"
-p.parent.mkdir(parents=True, exist_ok=True)
-p.write_text("\n".join(out) + "\n")
 print("\n".join(out))
-print(f"\nwrote {p.relative_to(ROOT)}")
+if not PRINT_ONLY:
+    p = ROOT / "research/pulse" / f"{today}.md"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text("\n".join(out) + "\n")
+    print(f"\nwrote {p.relative_to(ROOT)}")

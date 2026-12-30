@@ -1,0 +1,37 @@
+key,field,value,reason,source
+2014 Andhra Pradesh,seats_polled_infobox,175,"The 2014 article covers undivided AP; its infobox sums both successor states","Wikipedia '2014 Andhra Pradesh Legislative Assembly election', section 'Andhra Pradesh Results' (ECI)"
+2014 Andhra Pradesh,winner_party,TDP,"Infobox mixes AP and Telangana",same section
+2014 Andhra Pradesh,winner_party_seats,102,"Infobox 117 = AP 102 + Telangana 15",same section
+2014 Andhra Pradesh,winner_party_vote_pct,44.9,"Infobox share is for undivided AP",same section (vote-share chart)
+2014 Andhra Pradesh,runner_party,YSRCP,"Infobox mixes AP and Telangana",same section
+2014 Andhra Pradesh,runner_party_seats,67,"Infobox 70 = AP 67 + Telangana 3",same section
+2014 Andhra Pradesh,runner_party_vote_pct,44.6,"Infobox share is for undivided AP",same section (vote-share chart)
+2014 Andhra Pradesh,largest_bloc,NDA,"TDP + BJP pre-poll alliance",same section (results by party)
+2014 Andhra Pradesh,largest_bloc_seats,106,"TDP 102 + BJP 4",same section (results by party)
+2014 Andhra Pradesh,largest_bloc_seats_basis,article section,,
+2014 Andhra Pradesh,incumbent_party,PR,"President's rule from March 2014 until the new governments took office",same article infobox (before_election: President's rule)
+2014 Andhra Pradesh,govt_party_after,TDP,"Infobox lists both successor states' CMs",same article infobox (after_election)
+2014 Andhra Pradesh,cm_after,N. Chandrababu Naidu,"Infobox lists both successor states' CMs",same article infobox (after_election)
+2014 Telangana,seats_polled_infobox,119,"'2014 Telangana Legislative Assembly election' redirects to the undivided-AP article","Wikipedia '2014 Andhra Pradesh Legislative Assembly election', section 'Telangana Results' (ECI)"
+2014 Telangana,winner_party,BRS,"TRS, renamed BRS in 2022",same section
+2014 Telangana,winner_party_seats,63,,same section (results by party)
+2014 Telangana,winner_party_vote_pct,34.3,,same section (vote-share chart)
+2014 Telangana,runner_party,INC,,same section
+2014 Telangana,runner_party_seats,21,,same section (results by party)
+2014 Telangana,runner_party_vote_pct,25.2,,same section (vote-share chart)
+2014 Telangana,largest_bloc,BRS,"TRS contested alone",same section (results by party)
+2014 Telangana,largest_bloc_seats,63,,same section
+2014 Telangana,largest_bloc_seats_basis,article section,,
+2014 Telangana,incumbent_party,PR,"New state; President's rule in undivided AP from March 2014",same article infobox
+2014 Telangana,govt_party_after,BRS,,same article infobox (after_election)
+2014 Telangana,cm_after,K. Chandrashekar Rao,,same article infobox (after_election)
+2005 Bihar (Oct),incumbent_party,PR,"Infobox before_party says Janata Dal; Bihar was under President's rule from March 2005 after the hung February assembly","Wikipedia 'October 2005 Bihar Legislative Assembly election' (background section)"
+2005 Bihar (Feb),govt_party_after,PR,"No government was formed; President's rule followed (infobox shows a nonpartisan placeholder)","Wikipedia 'February 2005 Bihar Legislative Assembly election'"
+2009 Jharkhand,incumbent_party,PR,"Infobox before_party says IND (Madhu Koda, CM until Aug 2008); President's rule was in force from January 2009 until the poll","Wikipedia '2009 Jharkhand Legislative Assembly election' and 'List of chief ministers of Jharkhand'"
+2013 Delhi,govt_party_after,AAP,"Infobox after_party says BJP; Arvind Kejriwal (AAP) formed a minority government with INC support on 28 Dec 2013","Wikipedia '2013 Delhi Legislative Assembly election' (government formation) and 'List of chief ministers of Delhi'"
+2013 Delhi,cm_after,Arvind Kejriwal,same as above,same as above
+2007 Uttar Pradesh,largest_bloc,BSP,"BSP contested alone; the infobox's 'UPA' label for BSP would merge it with INC",Wikipedia '2007 Uttar Pradesh Legislative Assembly election' (results by party)
+2007 Uttar Pradesh,largest_bloc_seats,206,,same
+2007 Uttar Pradesh,largest_bloc_seats_basis,party,,
+2024 Maharashtra,incumbent_govt_returned,yes,"Mahayuti (BJP-SHS-NCP) government returned; the CM post passed from SHS to BJP",dashboard/data/assembly.csv (curated) and Wikipedia '2024 Maharashtra Legislative Assembly election'
+2025 Bihar,incumbent_govt_returned,yes,"NDA government returned; the CM post passed from JD(U) to BJP",dashboard/data/assembly.csv (curated) and Wikipedia '2025 Bihar Legislative Assembly election'

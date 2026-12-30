@@ -32,3 +32,10 @@ Started 2026-12-12. Phase 1 (research, hypotheses, feasibility) is in progress. 
 2. Choose comparison channels for idea 2 (pro-government Hindi, opposition-leaning, English, regional) and run `inventory.py` on each.
 3. Exact-date enrichment job (watch pages).
 4. In-page transcript feature extractor (opening question, lexicons for caste, nationalism and criticism of government vs opposition).
+
+## 2026-12-30: foundations and the bigger election dataset (PR group A)
+
+- CI (`.github/workflows/ci.yml`): provenance audit, forecast scorer and pytest on every push and PR, from `requirements-dev.txt`. The raw Wikipedia cache stays gitignored; CI reads the parsed infobox fields committed in `data/provenance/wiki_infoboxes.json`, and the audit gives byte-identical output with or without the cache.
+- `data/elections/`: 138 state assembly elections 2004-2026 at state level plus seat-level winner/runner-up tables for the five early-2027 states (2007-2022). Built from Wikipedia raw wikitext (the API returns HTTP 429 here; LokDhaba refuses connections), every row traced to its article and a SHA-256 of the text parsed. 36 hand corrections, each with a reason, in `assembly_overrides.csv`. Incumbency coding agrees with the curated `dashboard/data/assembly.csv` on all 55 overlapping elections.
+- Seat-level quality varies by article layout; each election carries `eci_cited` and `totals_match_infobox` flags (13 of 20 elections match the infobox party totals exactly). See `data/elections/README.md`.
+- Weekly pulse gained `--print-only` (writes nothing) for an unattended, read-only scheduled task; the task text is in `tools/weekly_pulse.md`.

@@ -10,7 +10,10 @@
    C5 calls.csv vs knowledge/predictions.csv
    C6 states.csv 2026 ruling bloc vs the 2026 snapshot in state_history.csv
    C7 assembly.csv incumbent_returned vs the previous winner in the same state
-Usage: .venv/bin/python tools/audit_provenance.py   (exit code 1 if any check FAILS)
+   C8 data/elections/state_assembly_2004_2026.csv: every row traced to a Wikipedia article + hash; overlap with assembly.csv
+Usage: .venv/bin/python tools/audit_provenance.py [--no-write]   (exit code 1 if any check FAILS)
+   --no-write prints the report without rewriting research/results/provenance_audit.txt or dashboard/data/provenance.json
+   Without data/cache/wiki/ (e.g. in CI) the infobox checks read data/provenance/wiki_infoboxes.json instead.
 Output: research/results/provenance_audit.txt and dashboard/data/provenance.json (per-file status for the page)
 """
 import json
@@ -20,6 +23,7 @@ from pathlib import Path
 
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 ROOT = Path(__file__).resolve().parents[1]
 DD = ROOT / "dashboard/data"
 WIKI = ROOT / "data/cache/wiki"
@@ -103,37 +107,18 @@ def mark(f, k, fld, ok):
     checked[(f, k, fld)] = "pass" if ok else "fail"
 
 
-def infobox(text):
-    m = re.search(r"\{\{\s*Infobox (?:election|legislative election)(.*?)\n\}\}", text, re.S | re.I)
-    body = m.group(1) if m else text[:30000]
-    fields = {}
-    for k, v in re.findall(r"\n[ \t]*\|[ \t]*([a-z_]+\d*)[ \t]*=[ \t]*([^\n]*)", body):
-        fields.setdefault(k.strip(), v.strip())
-    return fields
+from wikiparse import ALIAS, abbrev, clean, infobox, num  # noqa: E402  (shared parser; tools/ is on sys.path)
+
+EXTRACT_FILE = ROOT / "data/provenance/wiki_infoboxes.json"
+EXTRACT = json.loads(EXTRACT_FILE.read_text(encoding="utf-8")) if EXTRACT_FILE.exists() else {}
 
 
-def num(s):
-    s = re.sub(r"<ref.*?(</ref>|/>)", "", str(s))
-    s = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", s)
-    m = re.search(r"(\d[\d,]*\.?\d*)", s.replace("'''", ""))
-    return float(m.group(1).replace(",", "")) if m else None
-
-
-ALIAS = {"ALL INDIA TRINAMOOL CONGRESS": "TMC", "TRINAMOOL CONGRESS": "TMC", "ALL INDIA ANNA DRAVIDA MUNNETRA KAZHAGAM": "AIADMK",
-         "DRAVIDA MUNNETRA KAZHAGAM": "DMK", "COMMUNIST PARTY OF INDIA (MARXIST)": "CPI(M)", "JHARKHAND MUKTI MORCHA": "JMM",
-         "ZORAM PEOPLE'S MOVEMENT": "ZPM", "NATIONAL PEOPLE'S PARTY": "NPP", "BIJU JANATA DAL": "BJD", "SIKKIM KRANTIKARI MORCHA": "SKM",
-         "TELUGU DESAM PARTY": "TDP", "JAMMU & KASHMIR NATIONAL CONFERENCE": "NC", "JAMMU AND KASHMIR NATIONAL CONFERENCE": "NC",
-         "NATIONALIST DEMOCRATIC PROGRESSIVE PARTY": "NDPP", "TAMILAGA VETTRI KAZHAGAM": "TVK"}
-
-
-def abbrev(name):
-    n = clean(name).upper()
-    return ALIAS.get(n, "".join(w[0] for w in re.findall(r"[A-Z]+", n) if w not in ("OF", "AND")))
-
-
-def clean(s):
-    s = re.sub(r"<ref.*?(</ref>|/>)", "", str(s))
-    return re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]|'''|\{\{[^}]*\}\}", r"\1", s).strip()
+def wiki_fields(stem):
+    """Infobox fields of a cached Wikipedia article, or of the committed extract when the raw cache is absent (CI)."""
+    t = WIKI / f"{stem}.txt"
+    if t.exists():
+        return infobox(t.read_text(encoding="utf-8"))
+    return EXTRACT.get(stem)
 
 
 say("C1 assembly.csv vs Wikipedia infoboxes (winner_seats, total_seats)")
@@ -143,11 +128,10 @@ EXC = {(r.row_key, r.field): r.explanation for r in EX.itertuples()}
 A = pd.read_csv(DD / "assembly.csv")
 n_ok = 0
 for r in A.itertuples():
-    t = WIKI / f"{r.year}_{r.state.replace(' ', '_')}_Legislative_Assembly_election.txt"
-    if not t.exists():
-        warn("C1", f"{r.key}: no cached article")
+    ib = wiki_fields(f"{r.year}_{r.state.replace(' ', '_')}_Legislative_Assembly_election")
+    if ib is None:
+        warn("C1", f"{r.key}: no cached article or extract")
         continue
-    ib = infobox(t.read_text(encoding="utf-8"))
     tot = num(ib.get("seats_for_election", ""))
     seats, allis = {}, {}
     for k, v in ib.items():
@@ -192,7 +176,10 @@ say("")
 say("C2 lok_sabha.csv vs general-election infoboxes and ls2024_by_state.csv")
 L = pd.read_csv(DD / "lok_sabha.csv")
 for r in L.itertuples():
-    ib = infobox((WIKI / f"{r.year}_Indian_general_election.txt").read_text(encoding="utf-8"))
+    ib = wiki_fields(f"{r.year}_Indian_general_election")
+    if ib is None:
+        warn("C2", f"{r.year}: no cached article or extract")
+        continue
     names = {i: clean(v) for k, v in ib.items() if (i := re.fullmatch(r"party(\d+)", k)) and (i := i.group(1))}
     def get(party, fld):
         for i, nm in names.items():
@@ -300,6 +287,37 @@ for st, g in A.groupby("state"):
         prev = r
 say("")
 
+say("C8 data/elections/state_assembly_2004_2026.csv: row-level provenance and overlap with assembly.csv")
+SA_FILE = ROOT / "data/elections/state_assembly_2004_2026.csv"
+if SA_FILE.exists():
+    SA = pd.read_csv(SA_FILE)
+    miss = SA[SA.source_article.isna() | SA.source_sha256.isna() | SA.source_url.isna()]
+    for r in miss.itertuples():
+        fail("C8", f"{r.key}: no source article / hash")
+    say(f"  {len(SA) - len(miss)}/{len(SA)} rows carry a source article, URL and content hash")
+    no_ib = [k for k, a in zip(SA.key, SA.source_article) if wiki_fields(str(a).replace(" ", "_")) is None]
+    for k in no_ib:
+        fail("C8", f"{k}: source article neither cached nor in the committed infobox extract")
+    A2 = pd.read_csv(DD / "assembly.csv").set_index("key")
+    agree = n_ov = 0
+    for r in SA.itertuples():
+        if r.key not in A2.index:
+            continue
+        n_ov += 1
+        a = A2.loc[r.key]
+        ok_t = r.house_size == a.total_seats
+        ok_w = a.winner_seats in {r.winner_party_seats, r.largest_bloc_seats}
+        if not ok_t:
+            fail("C8", f"{r.key}: house_size {r.house_size} vs assembly.csv total_seats {a.total_seats}")
+        if not ok_w:
+            warn("C8", f"{r.key}: assembly.csv winner_seats {a.winner_seats} ({a.winner}) is neither the largest party "
+                       f"({r.winner_party} {r.winner_party_seats}) nor the largest bloc ({r.largest_bloc} {r.largest_bloc_seats})")
+        agree += ok_t and ok_w
+    say(f"  {agree}/{n_ov} overlapping rows agree with assembly.csv on house size and winner seats")
+else:
+    warn("C8", "dataset not built yet")
+say("")
+
 # ------------------------------------------------------------------ summary + page file
 COV["check"] = [checked.get((f, k, fld), "") for f, k, fld in zip(COV.file, COV.key, COV.field)]
 say("SUMMARY")
@@ -314,7 +332,9 @@ for f, g in COV.groupby("file"):
     per.append({"file": f, "values": int(len(g)), "sources": sorted(set(g.source.dropna())),
                 "status": g.status.value_counts().to_dict(),
                 "cross_checked": int((g.check != "").sum()), "check_failures": int((g.check == "fail").sum())})
-(DD / "provenance.json").write_text(json.dumps({"audited_on": pd.Timestamp.today().date().isoformat(), "files": per,
+NO_WRITE = "--no-write" in sys.argv
+if not NO_WRITE:
+    (DD / "provenance.json").write_text(json.dumps({"audited_on": pd.Timestamp.today().date().isoformat(), "files": per,
                                                 "sources": SRC.fillna("").to_dict("records")}, indent=1, ensure_ascii=False))
-(ROOT / "research/results/provenance_audit.txt").write_text("\n".join(lines) + "\n")
+    (ROOT / "research/results/provenance_audit.txt").write_text("\n".join(lines) + "\n")
 sys.exit(1 if fails else 0)
