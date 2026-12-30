@@ -1,0 +1,61 @@
+key,channel,language,month,n,gov_crit,gov_crit_lo,gov_crit_hi,opp_crit,slant_mean,thin
+ABP Sanjha|2026-07,ABP Sanjha,pa,2026-07,15,0.0667,0.0119,0.2982,0.0,0.0,0
+ABP Sanjha|2026-08,ABP Sanjha,pa,2026-08,6,0.0,0.0,0.3903,0.3333,0.3333,1
+ABP Sanjha|2026-09,ABP Sanjha,pa,2026-09,13,0.0,0.0,0.2281,0.1538,0.1538,0
+ABP Sanjha|2026-10,ABP Sanjha,pa,2026-10,8,0.0,0.0,0.3244,0.0,0.0,0
+ABP Sanjha|2026-11,ABP Sanjha,pa,2026-11,13,0.0769,0.0137,0.3331,0.0,-0.0769,0
+ABP Sanjha|2026-12,ABP Sanjha,pa,2026-12,12,0.0,0.0,0.2425,0.1667,0.1667,0
+India Today|2026-07,India Today,en,2026-07,15,0.0,-0.0,0.2039,0.0,-0.0667,0
+India Today|2026-08,India Today,en,2026-08,14,0.0714,0.0127,0.3147,0.0,-0.0714,0
+India Today|2026-09,India Today,en,2026-09,15,0.0,-0.0,0.2039,0.0,0.0667,0
+India Today|2026-10,India Today,en,2026-10,15,0.0,-0.0,0.2039,0.1333,0.1333,0
+India Today|2026-11,India Today,en,2026-11,15,0.0,-0.0,0.2039,0.1333,0.0667,0
+India Today|2026-12,India Today,en,2026-12,14,0.0,0.0,0.2153,0.0,0.0714,0
+NDTV|2026-07,NDTV,en,2026-07,15,0.0,-0.0,0.2039,0.0667,0.0667,0
+NDTV|2026-08,NDTV,en,2026-08,15,0.0,-0.0,0.2039,0.0,0.0667,0
+NDTV|2026-09,NDTV,en,2026-09,14,0.0,0.0,0.2153,0.0,0.0,0
+NDTV|2026-10,NDTV,en,2026-10,14,0.0714,0.0127,0.3147,0.0714,0.0714,0
+NDTV|2026-11,NDTV,en,2026-11,15,0.0,-0.0,0.2039,0.0,0.0,0
+NDTV|2026-12,NDTV,en,2026-12,14,0.0,0.0,0.2153,0.0,0.0,0
+Puthiya Thalaimurai|2026-07,Puthiya Thalaimurai,ta,2026-07,13,0.1538,0.0433,0.4224,0.0769,-0.0769,0
+Puthiya Thalaimurai|2026-08,Puthiya Thalaimurai,ta,2026-08,14,0.0,0.0,0.2153,0.0,0.0,0
+Puthiya Thalaimurai|2026-09,Puthiya Thalaimurai,ta,2026-09,15,0.0,-0.0,0.2039,0.0667,0.0667,0
+Puthiya Thalaimurai|2026-10,Puthiya Thalaimurai,ta,2026-10,14,0.0,0.0,0.2153,0.0,0.0,0
+Puthiya Thalaimurai|2026-11,Puthiya Thalaimurai,ta,2026-11,15,0.0,-0.0,0.2039,0.0,0.0667,0
+Puthiya Thalaimurai|2026-12,Puthiya Thalaimurai,ta,2026-12,15,0.0,-0.0,0.2039,0.0667,0.1333,0
+Republic Bharat|2026-07,Republic Bharat,hi,2026-07,14,0.0,0.0,0.2153,0.1429,0.1429,0
+Republic Bharat|2026-08,Republic Bharat,hi,2026-08,14,0.0,0.0,0.2153,0.2143,0.2857,0
+Republic Bharat|2026-09,Republic Bharat,hi,2026-09,14,0.0,0.0,0.2153,0.3571,0.4286,0
+Republic Bharat|2026-10,Republic Bharat,hi,2026-10,15,0.0,-0.0,0.2039,0.0,0.0,0
+Republic Bharat|2026-11,Republic Bharat,hi,2026-11,15,0.0667,0.0119,0.2982,0.2,0.2,0
+Republic Bharat|2026-12,Republic Bharat,hi,2026-12,13,0.0,0.0,0.2281,0.1538,0.1538,0
+Republic World|2026-07,Republic World,en,2026-07,15,0.0,-0.0,0.2039,0.0,0.0,0
+Republic World|2026-08,Republic World,en,2026-08,15,0.0,-0.0,0.2039,0.1333,0.1333,0
+Republic World|2026-09,Republic World,en,2026-09,14,0.0,0.0,0.2153,0.2857,0.4286,0
+Republic World|2026-10,Republic World,en,2026-10,15,0.0,-0.0,0.2039,0.1333,0.1333,0
+Republic World|2026-11,Republic World,en,2026-11,15,0.0,-0.0,0.2039,0.0667,0.2,0
+Republic World|2026-12,Republic World,en,2026-12,14,0.0,0.0,0.2153,0.0714,0.1429,0
+The Lallantop|2026-07,The Lallantop,hi,2026-07,15,0.0,-0.0,0.2039,0.0,0.0,0
+The Lallantop|2026-08,The Lallantop,hi,2026-08,12,0.0833,0.0149,0.3539,0.0,-0.0833,0
+The Lallantop|2026-09,The Lallantop,hi,2026-09,13,0.0,0.0,0.2281,0.0769,0.0769,0
+The Lallantop|2026-10,The Lallantop,hi,2026-10,11,0.0909,0.0162,0.3774,0.0909,0.0,0
+The Lallantop|2026-11,The Lallantop,hi,2026-11,10,0.2,0.0567,0.5098,0.1,-0.1,0
+The Lallantop|2026-12,The Lallantop,hi,2026-12,14,0.0,0.0,0.2153,0.0714,0.0714,0
+Aaj Tak|2026-07,Aaj Tak,hi,2026-07,14,0.0,0.0,0.2153,0.0,0.0,0
+Aaj Tak|2026-08,Aaj Tak,hi,2026-08,15,0.0,-0.0,0.2039,0.0667,0.0667,0
+Aaj Tak|2026-09,Aaj Tak,hi,2026-09,15,0.0667,0.0119,0.2982,0.0,-0.0667,0
+Aaj Tak|2026-10,Aaj Tak,hi,2026-10,15,0.0,-0.0,0.2039,0.0,0.0,0
+Aaj Tak|2026-11,Aaj Tak,hi,2026-11,13,0.0769,0.0137,0.3331,0.0,-0.0769,0
+Aaj Tak|2026-12,Aaj Tak,hi,2026-12,15,0.0,-0.0,0.2039,0.0667,0.0667,0
+NDTV India|2026-07,NDTV India,hi,2026-07,14,0.0714,0.0127,0.3147,0.1429,0.1429,0
+NDTV India|2026-08,NDTV India,hi,2026-08,13,0.0769,0.0137,0.3331,0.0769,0.0,0
+NDTV India|2026-09,NDTV India,hi,2026-09,15,0.0,-0.0,0.2039,0.0,0.0,0
+NDTV India|2026-10,NDTV India,hi,2026-10,15,0.0,-0.0,0.2039,0.1333,0.1333,0
+NDTV India|2026-11,NDTV India,hi,2026-11,14,0.0,0.0,0.2153,0.0,0.0,0
+NDTV India|2026-12,NDTV India,hi,2026-12,13,0.0769,0.0137,0.3331,0.2308,0.1538,0
+Ravish Kumar|2026-07,Ravish Kumar,hi,2026-07,14,0.4286,0.2138,0.6741,0.0,-0.4286,0
+Ravish Kumar|2026-08,Ravish Kumar,hi,2026-08,14,0.2143,0.0757,0.4759,0.0714,-0.2857,0
+Ravish Kumar|2026-09,Ravish Kumar,hi,2026-09,14,0.2143,0.0757,0.4759,0.0,-0.2143,0
+Ravish Kumar|2026-10,Ravish Kumar,hi,2026-10,15,0.2,0.0705,0.4519,0.0,-0.2667,0
+Ravish Kumar|2026-11,Ravish Kumar,hi,2026-11,13,0.2308,0.0818,0.5026,0.0,-0.2308,0
+Ravish Kumar|2026-12,Ravish Kumar,hi,2026-12,14,0.0,0.0,0.2153,0.1429,0.1429,0

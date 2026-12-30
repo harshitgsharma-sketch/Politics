@@ -1,0 +1,51 @@
+MEDIA STANCE TRACKER (pre-registered in research/01_hypotheses.md section 15)
+883 coded titles; 831 political after dropping topic=non; months 2026-07..2026-12
+
+government-critical share by channel-month (political titles):
+month               2026-07 2026-08 2026-09 2026-10 2026-11 2026-12
+label                                                              
+ABP Sanjha               7%      0%      0%      0%      8%      0%
+Aaj Tak                  0%      0%      7%      0%      8%      0%
+India Today              0%      7%      0%      0%      0%      0%
+NDTV                     0%      0%      0%      7%      0%      0%
+NDTV India               7%      8%      0%      0%      0%      8%
+Puthiya Thalaimurai     15%      0%      0%      0%      0%      0%
+Ravish Kumar            43%     21%     21%     20%     23%      0%
+Republic Bharat          0%      0%      0%      0%      7%      0%
+Republic World           0%      0%      0%      0%      0%      0%
+The Lallantop            0%      8%      0%      9%     20%      0%
+
+H15a English channel vs its Hindi sibling, pooled government-critical share (Fisher exact, two-sided):
+  India Today     1/88 = 1%  vs Aaj Tak         2/87 = 2%   p = 0.621
+  NDTV            1/87 = 1%  vs NDTV India      3/84 = 4%   p = 0.362
+  Republic World  0/88 = 0%  vs Republic Bharat 1/85 = 1%   p = 0.491
+
+H15b stability across months (chi-square homogeneity; where expected counts < 5, the p-value is a
+  seeded permutation test with margins fixed, the Monte Carlo form of Fisher-Freeman-Halton, 10,000 reps):
+  ABP Sanjha           chi2 =   2.9 dof 5  p = 1.000 (permutation)
+  India Today          chi2 =   5.3 dof 5  p = 0.316 (permutation)
+  NDTV                 chi2 =   5.3 dof 5  p = 0.489 (permutation)
+  Puthiya Thalaimurai  chi2 =  11.5 dof 5  p = 0.020 (permutation)
+  Republic Bharat      chi2 =   4.7 dof 5  p = 1.000 (permutation)
+  Republic World       no government-critical titles in any month, or one month only
+  The Lallantop        chi2 =   7.1 dof 5  p = 0.152 (permutation)
+  Aaj Tak              chi2 =   4.3 dof 5  p = 0.420 (permutation)
+  NDTV India           chi2 =   3.4 dof 5  p = 0.471 (permutation)
+  Ravish Kumar         chi2 =   7.7 dof 5  p = 0.178 (permutation)
+
+H15c continuity: Jul-Dec 2026 tracker vs Feb-Dec 2026 in the 800-title sample (government-critical share):
+  The Lallantop   tracker 5% (n=75); 800-sample 6% [3%, 14%] -> inside
+  Aaj Tak         tracker 2% (n=87); 800-sample 0% [-0%, 5%] -> inside
+  Republic Bharat tracker 1% (n=85); 800-sample 3% [1%, 9%] -> inside
+  NDTV India      tracker 4% (n=84); 800-sample 1% [0%, 7%] -> inside
+  Ravish Kumar    tracker 21% (n=84); 800-sample 49% [38%, 60%] -> OUTSIDE
+
+Diagnostic (not pre-registered): 800-sample restricted to the same months (Jul-Dec 2026):
+  The Lallantop   tracker 5% (n=75); 800-sample Jul-Dec 6% (n=47) [2%, 17%]
+  Aaj Tak         tracker 2% (n=87); 800-sample Jul-Dec 0% (n=65) [0%, 6%]
+  Republic Bharat tracker 1% (n=85); 800-sample Jul-Dec 2% (n=53) [0%, 10%]
+  NDTV India      tracker 4% (n=84); 800-sample Jul-Dec 0% (n=66) [0%, 6%]
+  Ravish Kumar    tracker 21% (n=84); 800-sample Jul-Dec 39% (n=51) [27%, 53%]
+
+Diagnostic: test-retest on 73 videos coded in both samples (same coder, blind both times):
+  gov agreement 93%, kappa 0.72; -1 then 0: 4, 0 then -1: 1

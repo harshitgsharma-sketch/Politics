@@ -208,6 +208,22 @@ def series(key, codes):
     return D, pd.DataFrame(rows)
 
 
+def perm_homogeneity(month, crit, chi2_obs, reps=10000, seed=2027):
+    """P(chi2 >= observed) when the critical labels are shuffled across titles (row and column margins fixed)."""
+    rng = np.random.default_rng(seed)
+    _, m = np.unique(month, return_inverse=True)
+    crit = np.asarray(crit, dtype=int)
+    n_m = np.bincount(m).astype(float)
+    p = crit.mean()
+    e1, e0 = n_m * p, n_m * (1 - p)
+
+    def chi2(o1):
+        return ((o1 - e1) ** 2 / e1).sum() + (((n_m - o1) - e0) ** 2 / e0).sum()
+
+    hits = sum(chi2(np.bincount(m, weights=rng.permutation(crit), minlength=len(n_m))) >= chi2_obs - 1e-9 for _ in range(reps))
+    return (hits + 1) / (reps + 1)
+
+
 def cmd_series():
     from scipy import stats
     key = pd.read_csv(COD / "sample_key.csv", dtype=str)
@@ -232,12 +248,16 @@ def cmd_series():
                 t = [[(a.gov == -1).sum(), (a.gov != -1).sum()], [(b.gov == -1).sum(), (b.gov != -1).sum()]]
                 L.append(f"  {c[0]:15s} {t[0][0]}/{len(a)} = {t[0][0] / len(a):.0%}  vs {CHANNELS[c[3]][0]:15s} "
                          f"{t[1][0]}/{len(b)} = {t[1][0] / len(b):.0%}   p = {stats.fisher_exact(t)[1]:.3f}")
-    L += ["", "H15b stability across months (chi-square homogeneity; small expected counts make this a rough check):"]
+    L += ["", "H15b stability across months (chi-square homogeneity; where expected counts < 5, the p-value is a",
+          "  seeded permutation test with margins fixed, the Monte Carlo form of Fisher-Freeman-Halton, 10,000 reps):"]
     for h, g in D.groupby("channel"):
         tab = pd.crosstab(g.month, g.gov == -1)
         if tab.shape[0] > 1 and tab.shape[1] == 2:
             chi2, p, dof, exp = stats.chi2_contingency(tab)
-            L.append(f"  {CHANNELS[h][0]:20s} chi2 = {chi2:5.1f} dof {dof}  p = {p:.3f}{'  (expected counts < 5)' if (exp < 5).any() else ''}")
+            how = "chi2"
+            if (exp < 5).any():
+                p, how = perm_homogeneity(g.month.to_numpy(), (g.gov == -1).to_numpy(), chi2), "permutation"
+            L.append(f"  {CHANNELS[h][0]:20s} chi2 = {chi2:5.1f} dof {dof}  p = {p:.3f} ({how})")
         else:
             L.append(f"  {CHANNELS[h][0]:20s} no government-critical titles in any month, or one month only")
     L += ["", "H15c continuity: Jul-Dec 2026 tracker vs Feb-Dec 2026 in the 800-title sample (government-critical share):"]
@@ -251,6 +271,23 @@ def cmd_series():
             v = (a.gov == -1).mean()
             L.append(f"  {CHANNELS[h][0]:15s} tracker {v:.0%} (n={len(a)}); 800-sample {(b.gov.astype(int) == -1).mean():.0%} "
                      f"[{lo:.0%}, {hi:.0%}] -> {'inside' if lo <= v <= hi else 'OUTSIDE'}")
+    # Diagnostics added after H15c flagged a miss (not pre-registered; change log 16).
+    L += ["", "Diagnostic (not pre-registered): 800-sample restricted to the same months (Jul-Dec 2026):"]
+    same = k800[k800.approx_date.str[:7] >= "2026-07"]
+    for h in [h for h, c in CHANNELS.items() if c[1] == "hi"]:
+        a, b = D[D.channel == h], same[same.channel == h]
+        if len(a) and len(b):
+            lo, hi = wilson(int((b.gov.astype(int) == -1).sum()), len(b))
+            L.append(f"  {CHANNELS[h][0]:15s} tracker {(a.gov == -1).mean():.0%} (n={len(a)}); 800-sample Jul-Dec "
+                     f"{(b.gov.astype(int) == -1).mean():.0%} (n={len(b)}) [{lo:.0%}, {hi:.0%}]")
+    both = k800.merge(key.merge(codes, on="code_id"), on="video_id", suffixes=("_o", "_t"))
+    if len(both):
+        o, t = both.gov_o.astype(int), both.gov_t.astype(int)
+        po = (o == t).mean()
+        pe = sum((o == v).mean() * (t == v).mean() for v in (-1, 0, 1))
+        L += ["", f"Diagnostic: test-retest on {len(both)} videos coded in both samples (same coder, blind both times):",
+              f"  gov agreement {po:.0%}, kappa {(po - pe) / (1 - pe):.2f}; -1 then 0: {int(((o == -1) & (t == 0)).sum())}, "
+              f"0 then -1: {int(((o == 0) & (t == -1)).sum())}"]
     (out / "media_tracker_summary.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
     dash = S[["label", "language", "month", "n", "gov_crit", "gov_crit_lo", "gov_crit_hi", "opp_crit", "slant_mean", "thin"]]

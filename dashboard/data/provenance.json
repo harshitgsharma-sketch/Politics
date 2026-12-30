@@ -171,6 +171,18 @@
    "check_failures": 0
   },
   {
+   "file": "media_tracker.csv",
+   "values": 600,
+   "sources": [
+    "S12"
+   ],
+   "status": {
+    "compiled": 600
+   },
+   "cross_checked": 0,
+   "check_failures": 0
+  },
+  {
    "file": "outlook.json",
    "values": 36,
    "sources": [
@@ -184,12 +196,12 @@
   },
   {
    "file": "provenance_status.csv",
-   "values": 140,
+   "values": 147,
    "sources": [
     "S14"
    ],
    "status": {
-    "compiled": 140
+    "compiled": 147
    },
    "cross_checked": 0,
    "check_failures": 0

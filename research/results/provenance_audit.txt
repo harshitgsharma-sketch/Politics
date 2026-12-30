@@ -1,6 +1,6 @@
-PROVENANCE AUDIT of dashboard/data: 2802 data values in 20 files
+PROVENANCE AUDIT of dashboard/data: 3409 data values in 21 files
   covered by a ledger rule: 100%
-  status mix: compiled 2367, unverified 359, estimate 48, approximate 28
+  status mix: compiled 2974, unverified 359, estimate 48, approximate 28
 
 C1 assembly.csv vs Wikipedia infoboxes (winner_seats, total_seats)
   FAIL = a single party's seats or the house size disagree; WARN = an alliance total the infobox does not list

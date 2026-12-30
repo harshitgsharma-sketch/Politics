@@ -28,6 +28,7 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 | | | H8c lead-lag | **Testable for Bihar only** |
 | 9 | Provenance | 100% of values sourced | **Met**: 1,114 values; 286 cross-checked, 0 failures |
 | 10 | Weekly pulse | operational | see `tools/weekly_pulse.md` |
+| 11 | Media tracker (2026-12-30) | H15a English vs Hindi sibling differ; H15b stable by month; H15c continuous with the 800-title sample | **H15a not supported; H15b holds (1 of 9 rejects); H15c holds for 4 of 5** (Ravish misses, partly coder drift) |
 
 ---
 
@@ -132,6 +133,15 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 - **Locked 2026-12-30** (`analysis/forecast_2027.py`, nine rows in `knowledge/forecasts.csv`, hashed in `knowledge/forecasts.lock`). UP: P(NDA majority) 0.39, P(SP+INC majority) 0.58, NDA median 185 seats with a very wide 80% interval (107-318), because the 2022 assembly and 2024 Lok Sabha baselines disagree by 115 seats. Punjab AAP majority 0.77, Uttarakhand BJP 0.48, Goa BJP 0.33, Manipur BJP 0.33.
 - The models use only past results and a historical anti-incumbency swing (median -7 pp margin change over 86 elections). They carry no polls and, outside UP, no 2024 signal; that is why the Punjab model (0.77) sits far above the judgement forecast (0.35).
 - **Exit-poll correction R1: not validated.** In a leave-one-election-out backtest over 11 elections the corrected 80% ranges covered 69% of outcomes (raw ranges 10%), but the corrected poll of polls beat the raw one in only 6 of 11 elections (7 needed). Exit polls in India miss by about a fifth of the House either way; a bias correction does not fix that.
+
+## 11. Media stance tracker, Jul–Dec 2026 (section 15)
+
+`tools/media_tracker.py` → `results/media_tracker_summary.txt`, `dashboard/data/media_tracker.csv`. Ten channels, six months, a seeded draw of 15 political long-form titles per channel-month (883 titles, 831 political). Coded blind by one coder (Claude). Punjabi and Tamil titles were coded by a non-native coder.
+- **Government-critical titles are rare everywhere except Ravish Kumar** (21% of his political titles). Every other channel is between 0% and 5%. Titles that criticise the opposition are more common than titles that criticise the government on Republic Bharat (18% vs 1%), Republic World (11% vs 0%) and NDTV India (10% vs 4%).
+- **H15a, English vs Hindi sibling: no difference.** India Today vs Aaj Tak 1% vs 2% (p = 0.62); NDTV vs NDTV India 1% vs 4% (p = 0.36); Republic World vs Republic Bharat 0% vs 1% (p = 0.49). With rates this low, the test can only rule out large gaps.
+- **H15b, month-to-month stability: holds for 8 of 9 testable channels.** Puthiya Thalaimurai is the exception (p = 0.02, two critical titles in July, none later). With ten tests, one hit at p < 0.05 is about what chance gives.
+- **H15c, continuity with the 800-title sample: four of five Hindi channels inside, Ravish Kumar outside** (21% vs 49%). Part of the gap is timing, since his critical share was already lower from August. Part is coder drift: on 73 videos coded twice, the second coding was stricter (κ 0.72; change log 16). Treat the tracker's levels as one coding's levels; the owner's second coding (section 14) is the check.
+- Channel ownership is in `knowledge/channels/tracker_channels.md`. It is noted for context, not as an explanation that was tested.
 
 ## What would change these conclusions
 
