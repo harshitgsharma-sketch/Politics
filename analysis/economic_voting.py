@@ -148,7 +148,7 @@ def main(reps=REPS):
         ci = m.conf_int()
         for k in Z.columns:
             L.append(f"  {k:18s} coef {m.params[k]:+.2f} [{ci.loc[k, 0]:+.2f}, {ci.loc[k, 1]:+.2f}]  p={m.pvalues[k]:.3f}")
-        L.append(f"  n = {len(X)} polls ({X.poll_year.min()}-{X.poll_year.max()})")
+        L.append(f"  n = {len(X)} polls ({int(X.poll_year.min())}-{int(X.poll_year.max())})")
     except Exception as e:  # noqa
         L.append(f"  logit failed: {e}")
     L += ["", f"coverage: rain {D.departure_pct.notna().sum()}/{len(D)}, GSDP {D.rel_growth.notna().sum()}/{len(D)} "

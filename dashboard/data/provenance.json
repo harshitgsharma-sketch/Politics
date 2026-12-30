@@ -211,12 +211,12 @@
   },
   {
    "file": "provenance_status.csv",
-   "values": 154,
+   "values": 147,
    "sources": [
     "S14"
    ],
    "status": {
-    "compiled": 154
+    "compiled": 147
    },
    "cross_checked": 0,
    "check_failures": 0
@@ -393,6 +393,30 @@
    "locator": "data/elections/ (built by tools/build_assembly_dataset.py and tools/parse_wiki_seats.py)",
    "accessed_on": "2026-12-30",
    "notes": "Each row carries its article, URL and a SHA-256 of the parsed wikitext; audit C8 checks them; hand corrections in data/elections/assembly_overrides.csv"
+  },
+  {
+   "source_id": "S16",
+   "kind": "reanalysis",
+   "title": "ERA5 daily precipitation via the Open-Meteo archive API, June-September totals at fixed points per state",
+   "locator": "https://archive-api.open-meteo.com/v1/archive (raw cached in data/cache/econ/)",
+   "accessed_on": "2026-12-30",
+   "notes": "Points listed in tools/fetch_econ.py; first fifteen states use CURIOSITY-LAB's points"
+  },
+  {
+   "source_id": "S17",
+   "kind": "official-via-encyclopedia",
+   "title": "Nominal GSDP at current prices FY2011-12 to 2022-23 (PRS state budgets, as tabulated in Wikipedia)",
+   "locator": "https://en.wikipedia.org/wiki/List_of_Indian_states_and_union_territories_by_GDP (raw cached in data/cache/wiki/)",
+   "accessed_on": "2026-12-30",
+   "notes": "Growth from levels agrees with the article's growth table within 0.6 pts in 98% of state-years"
+  },
+  {
+   "source_id": "S18",
+   "kind": "official",
+   "title": "World Bank WDI: India consumer price inflation (FP.CPI.TOTL.ZG)",
+   "locator": "https://api.worldbank.org/v2/country/IND/indicator/FP.CPI.TOTL.ZG",
+   "accessed_on": "2026-12-30",
+   "notes": "National series; no open state-level CPI in text form was found"
   }
  ]
 }

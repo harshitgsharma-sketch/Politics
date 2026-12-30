@@ -1,0 +1,131 @@
+key,state,poll_year,ret,nda_inc,departure_pct,rel_growth,g,cpi_inflation_pct
+2004 Andhra Pradesh,Andhra Pradesh,2004,0,0,13.41,,,3.806
+2004 Arunachal Pradesh,Arunachal Pradesh,2004,1,0,6.83,,,3.806
+2004 Karnataka,Karnataka,2004,1,0,-31.45,,,3.806
+2004 Maharashtra,Maharashtra,2004,1,0,-9.92,,,3.806
+2004 Odisha,Odisha,2004,1,0,11.52,,,3.806
+2004 Sikkim,Sikkim,2004,1,0,1.33,,,3.806
+2005 Bihar (Feb),Bihar,2005,0,0,-9.35,,,3.767
+2005 Haryana,Haryana,2005,0,0,-28.72,,,3.767
+2005 Jharkhand,Jharkhand,2005,1,1,-18.1,,,3.767
+2006 Assam,Assam,2006,1,0,-21.35,,,4.246
+2006 Kerala,Kerala,2006,0,0,3.43,,,4.246
+2006 Puducherry,Puducherry,2006,1,0,10.74,,,4.246
+2006 Tamil Nadu,Tamil Nadu,2006,0,0,-22.12,,,4.246
+2006 West Bengal,West Bengal,2006,1,0,-20.44,,,4.246
+2007 Goa,Goa,2007,1,0,23.22,,,5.797
+2007 Gujarat,Gujarat,2007,1,1,81.18,,,5.797
+2007 Himachal Pradesh,Himachal Pradesh,2007,0,0,-25.3,,,5.797
+2007 Manipur,Manipur,2007,1,0,-38.28,,,5.797
+2007 Punjab,Punjab,2007,0,0,-10.97,,,5.797
+2007 Uttar Pradesh,Uttar Pradesh,2007,0,0,-29.14,,,5.797
+2007 Uttarakhand,Uttarakhand,2007,0,0,-23.29,,,5.797
+2008 Chhattisgarh,Chhattisgarh,2008,1,1,9.21,,,6.373
+2008 Delhi,Delhi,2008,1,0,29.83,,,6.373
+2008 Jammu and Kashmir,Jammu and Kashmir,2008,0,0,-7.37,,,6.373
+2008 Madhya Pradesh,Madhya Pradesh,2008,1,1,-1.92,,,6.373
+2008 Meghalaya,Meghalaya,2008,0,0,29.75,,,6.373
+2008 Mizoram,Mizoram,2008,0,0,-7.96,,,6.373
+2008 Rajasthan,Rajasthan,2008,0,1,-0.36,,,6.373
+2008 Tripura,Tripura,2008,1,0,29.9,,,6.373
+2009 Andhra Pradesh,Andhra Pradesh,2009,1,0,8.72,,,8.349
+2009 Arunachal Pradesh,Arunachal Pradesh,2009,1,0,-27.2,,,8.349
+2009 Haryana,Haryana,2009,1,0,-33.35,,,8.349
+2009 Maharashtra,Maharashtra,2009,1,0,10.38,,,8.349
+2009 Odisha,Odisha,2009,1,0,22.98,,,8.349
+2009 Sikkim,Sikkim,2009,1,0,8.45,,,8.349
+2010 Bihar,Bihar,2010,1,0,-10.21,,,10.882
+2011 Assam,Assam,2011,1,0,-2.24,,,11.989
+2011 Kerala,Kerala,2011,0,0,30.5,,,11.989
+2011 Puducherry,Puducherry,2011,0,0,89.23,,,11.989
+2011 Tamil Nadu,Tamil Nadu,2011,0,0,77.17,,,11.989
+2011 West Bengal,West Bengal,2011,0,0,-18.47,,,11.989
+2012 Goa,Goa,2012,0,0,26.18,,,8.912
+2012 Gujarat,Gujarat,2012,1,1,-28.81,,,8.912
+2012 Himachal Pradesh,Himachal Pradesh,2012,0,1,-9.27,,,8.912
+2012 Manipur,Manipur,2012,1,0,8.81,,,8.912
+2012 Punjab,Punjab,2012,1,0,3.01,,,8.912
+2012 Uttar Pradesh,Uttar Pradesh,2012,0,0,23.23,,,8.912
+2012 Uttarakhand,Uttarakhand,2012,0,1,2.68,,,8.912
+2013 Chhattisgarh,Chhattisgarh,2013,1,1,-5.48,-1.2,12.3,9.479
+2013 Delhi,Delhi,2013,0,0,1.12,0.34,13.84,9.479
+2013 Karnataka,Karnataka,2013,0,1,-8.11,1.25,14.75,9.479
+2013 Madhya Pradesh,Madhya Pradesh,2013,1,1,37.36,7.21,20.71,9.479
+2013 Meghalaya,Meghalaya,2013,1,0,12.19,,,9.479
+2013 Mizoram,Mizoram,2013,1,0,1.55,1.7,15.2,9.479
+2013 Nagaland,Nagaland,2013,1,0,-7.91,,,9.479
+2013 Rajasthan,Rajasthan,2013,0,0,24.39,0.0,13.5,9.479
+2013 Tripura,Tripura,2013,1,0,-23.89,,,9.479
+2014 Arunachal Pradesh,Arunachal Pradesh,2014,1,0,-35.72,2.91,16.22,10.018
+2014 Haryana,Haryana,2014,0,0,-40.05,1.74,15.05,10.018
+2014 Jammu and Kashmir,Jammu and Kashmir,2014,0,0,9.57,-3.57,9.74,10.018
+2014 Jharkhand,Jharkhand,2014,0,0,-11.7,2.27,15.77,10.018
+2014 Maharashtra,Maharashtra,2014,0,0,-16.88,-0.29,13.02,10.018
+2014 Odisha,Odisha,2014,1,0,-8.97,-0.02,13.29,10.018
+2014 Sikkim,Sikkim,2014,1,0,4.56,-0.96,12.35,10.018
+2015 Bihar,Bihar,2015,1,0,-13.22,-1.96,8.15,6.666
+2016 Assam,Assam,2016,0,0,0.5,5.78,16.47,4.907
+2016 Kerala,Kerala,2016,0,0,-19.68,-1.05,9.64,4.907
+2016 Puducherry,Puducherry,2016,0,0,-19.58,7.22,17.91,4.907
+2016 Tamil Nadu,Tamil Nadu,2016,1,0,-1.53,-1.01,9.68,4.907
+2016 West Bengal,West Bengal,2016,1,0,22.94,0.34,11.03,4.907
+2017 Goa,Goa,2017,1,1,4.83,4.45,15.14,4.948
+2017 Gujarat,Gujarat,2017,1,1,88.0,1.58,13.43,4.948
+2017 Himachal Pradesh,Himachal Pradesh,2017,0,0,29.31,-1.88,9.97,4.948
+2017 Manipur,Manipur,2017,0,0,4.62,-2.96,7.73,4.948
+2017 Punjab,Punjab,2017,0,0,-30.03,-0.84,9.85,4.948
+2017 Uttar Pradesh,Uttar Pradesh,2017,0,0,8.3,1.76,12.45,4.948
+2017 Uttarakhand,Uttarakhand,2017,0,0,0.94,-0.95,9.74,4.948
+2018 Chhattisgarh,Chhattisgarh,2018,0,1,-0.89,-4.18,7.59,3.328
+2018 Karnataka,Karnataka,2018,0,0,23.55,-1.37,10.4,3.328
+2018 Madhya Pradesh,Madhya Pradesh,2018,0,1,17.79,0.0,11.77,3.328
+2018 Meghalaya,Meghalaya,2018,0,0,-1.21,-2.61,9.24,3.328
+2018 Mizoram,Mizoram,2018,0,0,1.48,0.99,12.76,3.328
+2018 Nagaland,Nagaland,2018,0,0,47.78,-0.59,11.26,3.328
+2018 Rajasthan,Rajasthan,2018,0,1,17.73,-2.31,9.46,3.328
+2018 Telangana,Telangana,2018,1,0,32.71,2.16,13.93,3.328
+2018 Tripura,Tripura,2018,0,0,49.12,-1.99,9.86,3.328
+2019 Andhra Pradesh,Andhra Pradesh,2019,0,0,-3.59,0.18,11.14,3.939
+2019 Arunachal Pradesh,Arunachal Pradesh,2019,1,1,28.83,1.77,12.73,3.939
+2019 Haryana,Haryana,2019,1,1,-26.89,-1.55,9.41,3.939
+2019 Jharkhand,Jharkhand,2019,0,1,10.94,2.34,13.3,3.939
+2019 Maharashtra,Maharashtra,2019,0,1,29.17,-3.48,7.48,3.939
+2019 Odisha,Odisha,2019,1,0,43.15,2.26,13.22,3.939
+2019 Sikkim,Sikkim,2019,0,0,29.91,-1.6,9.36,3.939
+2020 Bihar,Bihar,2020,1,0,44.17,2.14,10.2,3.73
+2020 Delhi,Delhi,2020,1,0,-10.26,-2.04,8.92,3.73
+2021 Assam,Assam,2021,1,1,-15.39,-0.84,-2.03,6.623
+2021 Kerala,Kerala,2021,1,0,50.93,-3.88,-5.07,6.623
+2021 Puducherry,Puducherry,2021,0,0,46.86,-1.02,-2.21,6.623
+2021 Tamil Nadu,Tamil Nadu,2021,0,0,38.06,3.77,2.58,6.623
+2021 West Bengal,West Bengal,2021,1,0,28.77,-1.98,-3.17,6.623
+2022 Goa,Goa,2022,1,1,-8.85,0.02,-1.17,5.131
+2022 Gujarat,Gujarat,2022,1,1,55.43,2.02,18.86,5.131
+2022 Himachal Pradesh,Himachal Pradesh,2022,0,1,-12.19,-3.28,13.56,5.131
+2022 Manipur,Manipur,2022,1,1,-7.06,1.07,-0.12,5.131
+2022 Punjab,Punjab,2022,0,0,-32.97,1.9,0.71,5.131
+2022 Uttar Pradesh,Uttar Pradesh,2022,1,1,8.81,-2.05,-3.24,5.131
+2022 Uttarakhand,Uttarakhand,2022,1,1,-42.77,-4.51,-5.7,5.131
+2023 Chhattisgarh,Chhattisgarh,2023,0,0,21.39,-1.18,13.12,6.699
+2023 Karnataka,Karnataka,2023,0,1,31.67,0.46,14.76,6.699
+2023 Madhya Pradesh,Madhya Pradesh,2023,1,1,19.6,-0.25,14.05,6.699
+2023 Meghalaya,Meghalaya,2023,1,0,-68.09,1.44,15.74,6.699
+2023 Mizoram,Mizoram,2023,0,0,-24.73,0.67,14.97,6.699
+2023 Nagaland,Nagaland,2023,1,0,39.16,-8.68,8.16,6.699
+2023 Rajasthan,Rajasthan,2024,0,0,42.8,-0.67,13.63,5.649
+2023 Telangana,Telangana,2023,0,0,23.21,2.4,16.7,6.699
+2023 Tripura,Tripura,2023,1,1,-16.3,-0.4,16.44,6.699
+2024 Andhra Pradesh,Andhra Pradesh,2024,0,0,5.3,,,5.649
+2024 Arunachal Pradesh,Arunachal Pradesh,2024,1,1,82.29,,,5.649
+2024 Haryana,Haryana,2024,1,1,53.16,,,5.649
+2024 Jharkhand,Jharkhand,2024,1,0,33.45,,,5.649
+2024 Maharashtra,Maharashtra,2024,1,0,54.5,,,5.649
+2024 Odisha,Odisha,2024,0,0,12.57,,,5.649
+2024 Sikkim,Sikkim,2024,1,0,-30.75,,,5.649
+2025 Bihar,Bihar,2025,1,0,-16.42,,,4.953
+2025 Delhi,Delhi,2025,0,0,86.26,,,4.953
+2026 Assam,Assam,2026,1,1,-14.38,,,2.399
+2026 Kerala,Kerala,2026,0,0,3.57,,,2.399
+2026 Puducherry,Puducherry,2026,1,0,36.44,,,2.399
+2026 Tamil Nadu,Tamil Nadu,2026,0,0,50.11,,,2.399
+2026 West Bengal,West Bengal,2026,0,0,7.7,,,2.399

@@ -34,6 +34,7 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 | 9 | Provenance | 100% of values sourced | **Met**: 1,114 values; 286 cross-checked, 0 failures |
 | 10 | Weekly pulse | operational | see `tools/weekly_pulse.md` |
 | 11 | Media tracker (2026-12-30) | H15a English vs Hindi sibling differ; H15b stable by month; H15c continuous with the 800-title sample | **H15a not supported; H15b holds (1 of 9 rejects); H15c holds for 4 of 5** (Ravish misses, partly coder drift) |
+| 12 | Economic voting (2026-12-30) | H16a-c rain, growth, inflation raise or lower incumbent return | **Not supported** (all Holm p = 1.0; BJP/NDA incumbency still matters) |
 
 ---
 
@@ -147,6 +148,16 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 - **H15b, month-to-month stability: holds for 8 of 9 testable channels.** Puthiya Thalaimurai is the exception (p = 0.02, two critical titles in July, none later). With ten tests, one hit at p < 0.05 is about what chance gives.
 - **H15c, continuity with the 800-title sample: four of five Hindi channels inside, Ravish Kumar outside** (21% vs 49%). Part of the gap is timing, since his critical share was already lower from August. Part is coder drift: on 73 videos coded twice, the second coding was stricter (κ 0.72; change log 16). Treat the tracker's levels as one coding's levels; the owner's second coding (section 14) is the check.
 - Channel ownership is in `knowledge/channels/tracker_channels.md`. It is noted for context, not as an explanation that was tested.
+
+## 12. Economic voting (section 16)
+
+`analysis/economic_voting.py` → `results/economic_voting_summary.txt`. The outcome is whether the incumbent government was returned, across 130 state elections from 2004 to 2026 (52% were).
+- **H16a rain: not supported.** A drier pre-election monsoon does not lower incumbent return. Within polling year r = +0.04 (one-sided p = 0.34, n = 128): +2 points of return probability per SD of rain [−7, +11]. This matches CURIOSITY-LAB's monsoon chain, which found nothing for sitting MPs (r = −0.02). Cole, Healy & Werker's 1977–1999 result for state assemblies does not show up in 2004–2026.
+- **H16b growth: not supported.** Nominal GSDP growth relative to the same year's state median, in the last full financial year before the poll: r = +0.01 (p = 0.46, n = 63, polls 2013–2024 only).
+- **H16c inflation: not supported.** National CPI inflation in the year before the poll has the wrong sign (r = +0.06). With about 20 distinct years, this test has little power.
+- H16d (extreme rain either way, secondary): r = +0.14 in the direction opposite to the prediction, two-sided p = 0.17.
+- **BJP/NDA incumbency is again the strongest predictor** (logit coefficient +1.3 [0.2, 2.4] with all three exposures in the model, n = 65), as in H7.
+- Caveats: rain is two reanalysis points per state; GSDP is revised and nominal; state-level inflation was not available. An earlier run with 18 polling dates missing gave the same verdicts (change log 18).
 
 ## What would change these conclusions
 

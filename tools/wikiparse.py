@@ -161,20 +161,26 @@ DATE = re.compile(r"\{\{\s*(?:start and end dates|start date|end date|date range
                   r"(?:\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2}))?", re.I)
 MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august", "september",
                                        "october", "november", "december"], 1)}
+MONTHS.update({m[:3]: i for m, i in list(MONTHS.items())})
+MONTHS["sept"] = 9
 
 
 def poll_dates(s):
     """(first, last) polling day as ISO strings from an infobox election_date value, or (None, None)."""
-    m = DATE.search(str(s))
-    if m:
-        a = f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
-        b = f"{int(m.group(4)):04d}-{int(m.group(5)):02d}-{int(m.group(6)):02d}" if m.group(4) else a
-        return a, b
+    # named parameters such as df=yes may come before the date ({{Start date|df=yes|2010|10|21}})
+    s2 = re.sub(r"\|\s*(?:df|mf)\s*=\s*\w*\s*(?=\|)", "", str(s), flags=re.I)
+    dates = []
+    for m in DATE.finditer(s2):
+        dates.append(f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}")
+        if m.group(4):
+            dates.append(f"{int(m.group(4)):04d}-{int(m.group(5)):02d}-{int(m.group(6)):02d}")
+    if dates:
+        return min(dates), max(dates)
     txt = clean(s).lower()
     found = []
-    for d, mon, y in re.findall(r"(\d{1,2})(?:st|nd|rd|th)?\s+(" + "|".join(MONTHS) + r")\s*,?\s*(\d{4})", txt):
+    for d, mon, y in re.findall(r"(\d{1,2})(?:st|nd|rd|th)?\s+(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + r")\.?\s*,?\s*(\d{4})", txt):
         found.append(f"{int(y):04d}-{MONTHS[mon]:02d}-{int(d):02d}")
-    for mon, d, y in re.findall(r"(" + "|".join(MONTHS) + r")\s+(\d{1,2}),?\s*(\d{4})", txt):
+    for mon, d, y in re.findall(r"(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + r")\.?\s+(\d{1,2}),?\s*(\d{4})", txt):
         found.append(f"{int(y):04d}-{MONTHS[mon]:02d}-{int(d):02d}")
     if found:
         return min(found), max(found)
