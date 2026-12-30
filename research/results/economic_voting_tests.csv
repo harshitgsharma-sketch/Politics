@@ -1,0 +1,5 @@
+test,n,r,p_one_sided,p_holm,effect_per_sd,lo,hi
+H16a rain departure (drier hurts),128,0.039,0.3384,1.0,0.0201,-0.0723,0.1125
+H16b relative GSDP growth,63,0.013,0.4612,1.0,0.0063,-0.1267,0.1393
+H16c national CPI inflation,130,0.0559,0.7036,1.0,0.028,-0.087,0.1431
+H16d |rain departure| (secondary),128,0.1368,0.9161,,0.0703,-0.0198,0.1604

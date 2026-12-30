@@ -1,0 +1,17 @@
+ECONOMIC VOTING (pre-registered in research/01_hypotheses.md section 16)
+130 state elections with a yes/no incumbent outcome; returned 52%
+
+H16a rain departure (drier hurts)      n=128  r=+0.039 (r > 0)  p=0.338  Holm p=1.000  return prob. per SD +0.020 [-0.072, +0.113]  -> does not hold up
+H16b relative GSDP growth              n= 63  r=+0.013 (r > 0)  p=0.461  Holm p=1.000  return prob. per SD +0.006 [-0.127, +0.139]  -> does not hold up
+H16c national CPI inflation            n=130  r=+0.056 (r < 0)  p=0.704  Holm p=1.000  return prob. per SD +0.028 [-0.087, +0.143]  -> does not hold up
+H16d |rain departure| (secondary)      n=128  r=+0.137 (r < 0 (two-sided reported))  p=0.168  return prob. per SD +0.070 [-0.020, +0.160]
+
+Robustness: logit of return on all three exposures (standardised) + BJP/NDA incumbent, polls with all data:
+  departure_pct      coef +0.09 [-0.45, +0.63]  p=0.741
+  rel_growth         coef -0.01 [-0.53, +0.52]  p=0.983
+  cpi_inflation_pct  coef +0.34 [-0.20, +0.89]  p=0.217
+  nda_inc            coef +1.31 [+0.20, +2.41]  p=0.021
+  n = 65 polls (2013-2024)
+
+coverage: rain 130/130, GSDP 65/130 (FY2012-13..2022-23 only), CPI 130/130
+Link: CURIOSITY-LAB's monsoon chain (C1) found r = -0.02 for sitting MPs, Lok Sabha 1967-2019.

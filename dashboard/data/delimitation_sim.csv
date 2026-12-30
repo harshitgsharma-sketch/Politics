@@ -1,0 +1,97 @@
+key,state,region,party,bloc,seats_2024,ls_seats_now,bill,hh2011,hh2027,pop_2011,pop_2027
+Andaman and Nicobar Islands|BJP,Andaman and Nicobar Islands,East,BJP,nda,1,1,2,1,1,381000,407000
+Andhra Pradesh|TDP,Andhra Pradesh,South,TDP,nda,16,25,38,34,31,49577000,53802000
+Andhra Pradesh|YSRCP,Andhra Pradesh,South,YSRCP,other,4,25,38,34,31,49577000,53802000
+Andhra Pradesh|BJP,Andhra Pradesh,South,BJP,nda,3,25,38,34,31,49577000,53802000
+Andhra Pradesh|JSP,Andhra Pradesh,South,JSP,nda,2,25,38,34,31,49577000,53802000
+Arunachal Pradesh|BJP,Arunachal Pradesh,Northeast,BJP,nda,2,2,3,1,1,1384000,1617000
+Assam|BJP,Assam,Northeast,BJP,nda,9,14,21,21,21,31206000,37008000
+Assam|INC,Assam,Northeast,INC,india,3,14,21,21,21,31206000,37008000
+Assam|AGP,Assam,Northeast,AGP,nda,1,14,21,21,21,31206000,37008000
+Assam|UPPL,Assam,Northeast,UPPL,nda,1,14,21,21,21,31206000,37008000
+Bihar|BJP,Bihar,Hindi belt,BJP,nda,12,40,60,71,76,104099000,133975000
+Bihar|JD(U),Bihar,Hindi belt,JD(U),nda,12,40,60,71,76,104099000,133975000
+Bihar|LJPRV,Bihar,Hindi belt,LJPRV,nda,5,40,60,71,76,104099000,133975000
+Bihar|RJD,Bihar,Hindi belt,RJD,india,4,40,60,71,76,104099000,133975000
+Bihar|INC,Bihar,Hindi belt,INC,india,3,40,60,71,76,104099000,133975000
+Bihar|CPI(ML)L,Bihar,Hindi belt,CPI(ML)L,india,2,40,60,71,76,104099000,133975000
+Bihar|HAMS,Bihar,Hindi belt,HAMS,nda,1,40,60,71,76,104099000,133975000
+Bihar|IND,Bihar,Hindi belt,IND,other,1,40,60,71,76,104099000,133975000
+Chandigarh|INC,Chandigarh,North,INC,india,1,1,2,1,1,1056000,1277000
+Chhattisgarh|BJP,Chhattisgarh,Hindi belt,BJP,nda,10,11,17,17,18,25545000,31507000
+Chhattisgarh|INC,Chhattisgarh,Hindi belt,INC,india,1,11,17,17,18,25545000,31507000
+Dadra and Nagar Haveli and Daman and Diu|BJP,Dadra and Nagar Haveli and Daman and Diu,West,BJP,nda,1,2,3,1,1,587000,1672000
+Dadra and Nagar Haveli and Daman and Diu|IND,Dadra and Nagar Haveli and Daman and Diu,West,IND,other,1,2,3,1,1,587000,1672000
+Delhi|BJP,Delhi,North,BJP,nda,7,7,11,11,13,16788000,22929000
+Goa|BJP,Goa,West,BJP,nda,1,2,3,1,1,1458000,1605000
+Goa|INC,Goa,West,INC,india,1,2,3,1,1,1458000,1605000
+Gujarat|BJP,Gujarat,West,BJP,nda,25,26,39,41,43,60440000,74840000
+Gujarat|INC,Gujarat,West,INC,india,1,26,39,41,43,60440000,74840000
+Haryana|BJP,Haryana,North,BJP,nda,5,10,15,17,18,25351000,31622000
+Haryana|INC,Haryana,North,INC,india,5,10,15,17,18,25351000,31622000
+Himachal Pradesh|BJP,Himachal Pradesh,North,BJP,nda,4,4,6,5,4,6865000,7605000
+Jammu and Kashmir|BJP,Jammu and Kashmir,North,BJP,nda,2,5,8,8,8,12267000,13988000
+Jammu and Kashmir|JKN,Jammu and Kashmir,North,JKN,india,2,5,8,8,8,12267000,13988000
+Jammu and Kashmir|IND,Jammu and Kashmir,North,IND,other,1,5,8,8,8,12267000,13988000
+Jharkhand|BJP,Jharkhand,Hindi belt,BJP,nda,8,14,21,22,24,32988000,41399000
+Jharkhand|JMM,Jharkhand,Hindi belt,JMM,india,3,14,21,22,24,32988000,41399000
+Jharkhand|INC,Jharkhand,Hindi belt,INC,india,2,14,21,22,24,32988000,41399000
+Jharkhand|AJSU,Jharkhand,Hindi belt,AJSU,nda,1,14,21,22,24,32988000,41399000
+Karnataka|BJP,Karnataka,South,BJP,nda,17,28,42,41,40,61095000,69297000
+Karnataka|INC,Karnataka,South,INC,india,9,28,42,41,40,61095000,69297000
+Karnataka|JD(S),Karnataka,South,JD(S),nda,2,28,42,41,40,61095000,69297000
+Kerala|INC,Kerala,South,INC,india,14,20,30,23,21,33406000,36304000
+Kerala|IUML,Kerala,South,IUML,india,2,20,30,23,21,33406000,36304000
+Kerala|BJP,Kerala,South,BJP,nda,1,20,30,23,21,33406000,36304000
+Kerala|CPI(M),Kerala,South,CPI(M),india,1,20,30,23,21,33406000,36304000
+Kerala|KEC(M),Kerala,South,KEC(M),india,1,20,30,23,21,33406000,36304000
+Kerala|RSP,Kerala,South,RSP,india,1,20,30,23,21,33406000,36304000
+Ladakh|IND,Ladakh,North,IND,other,1,1,2,1,1,274000,306000
+Lakshadweep|INC,Lakshadweep,South,INC,india,1,1,2,1,1,64000,70000
+Madhya Pradesh|BJP,Madhya Pradesh,Hindi belt,BJP,nda,29,29,44,49,52,72627000,90533000
+Maharashtra|INC,Maharashtra,West,INC,india,13,48,72,76,74,112374000,130126000
+Maharashtra|BJP,Maharashtra,West,BJP,nda,9,48,72,76,74,112374000,130126000
+Maharashtra|SS(UBT),Maharashtra,West,SS(UBT),india,9,48,72,76,74,112374000,130126000
+Maharashtra|NCP(SP),Maharashtra,West,NCP(SP),india,8,48,72,76,74,112374000,130126000
+Maharashtra|SHS,Maharashtra,West,SHS,nda,7,48,72,76,74,112374000,130126000
+Maharashtra|IND,Maharashtra,West,IND,other,1,48,72,76,74,112374000,130126000
+Maharashtra|NCP,Maharashtra,West,NCP,nda,1,48,72,76,74,112374000,130126000
+Manipur|INC,Manipur,Northeast,INC,india,2,2,3,2,2,2856000,3337000
+Meghalaya|INC,Meghalaya,Northeast,INC,india,1,2,3,2,2,2967000,3467000
+Meghalaya|VPP,Meghalaya,Northeast,VPP,other,1,2,3,2,2,2967000,3467000
+Mizoram|ZPM,Mizoram,Northeast,ZPM,other,1,1,2,1,1,1097000,1282000
+Nagaland|INC,Nagaland,Northeast,INC,india,1,1,2,1,1,1979000,2312000
+Odisha|BJP,Odisha,East,BJP,nda,20,21,32,28,26,41974000,44743000
+Odisha|INC,Odisha,East,INC,india,1,21,32,28,26,41974000,44743000
+Puducherry|INC,Puducherry,South,INC,india,1,1,2,1,1,1248000,1796000
+Punjab|INC,Punjab,North,INC,india,7,13,20,19,18,27743000,31470000
+Punjab|AAP,Punjab,North,AAP,india,3,13,20,19,18,27743000,31470000
+Punjab|IND,Punjab,North,IND,other,2,13,20,19,18,27743000,31470000
+Punjab|SAD,Punjab,North,SAD,other,1,13,20,19,18,27743000,31470000
+Rajasthan|BJP,Rajasthan,Hindi belt,BJP,nda,14,25,38,46,48,68548000,84341000
+Rajasthan|INC,Rajasthan,Hindi belt,INC,india,8,25,38,46,48,68548000,84341000
+Rajasthan|BAP,Rajasthan,Hindi belt,BAP,india,1,25,38,46,48,68548000,84341000
+Rajasthan|CPI(M),Rajasthan,Hindi belt,CPI(M),india,1,25,38,46,48,68548000,84341000
+Rajasthan|RLTP,Rajasthan,Hindi belt,RLTP,india,1,25,38,46,48,68548000,84341000
+Sikkim|SKM,Sikkim,Northeast,SKM,nda,1,1,2,1,1,611000,714000
+Tamil Nadu|DMK,Tamil Nadu,South,DMK,india,22,39,59,49,44,72147000,77653000
+Tamil Nadu|INC,Tamil Nadu,South,INC,india,9,39,59,49,44,72147000,77653000
+Tamil Nadu|CPI,Tamil Nadu,South,CPI,india,2,39,59,49,44,72147000,77653000
+Tamil Nadu|CPI(M),Tamil Nadu,South,CPI(M),india,2,39,59,49,44,72147000,77653000
+Tamil Nadu|VCK,Tamil Nadu,South,VCK,india,2,39,59,49,44,72147000,77653000
+Tamil Nadu|IUML,Tamil Nadu,South,IUML,india,1,39,59,49,44,72147000,77653000
+Tamil Nadu|MDMK,Tamil Nadu,South,MDMK,india,1,39,59,49,44,72147000,77653000
+Telangana|BJP,Telangana,South,BJP,nda,8,17,26,24,22,35004000,38750000
+Telangana|INC,Telangana,South,INC,india,8,17,26,24,22,35004000,38750000
+Telangana|AIMIM,Telangana,South,AIMIM,other,1,17,26,24,22,35004000,38750000
+Tripura|BJP,Tripura,Northeast,BJP,nda,2,2,3,3,3,3674000,4293000
+Uttar Pradesh|SP,Uttar Pradesh,Hindi belt,SP,india,37,80,120,135,140,199812000,244653000
+Uttar Pradesh|BJP,Uttar Pradesh,Hindi belt,BJP,nda,33,80,120,135,140,199812000,244653000
+Uttar Pradesh|INC,Uttar Pradesh,Hindi belt,INC,india,6,80,120,135,140,199812000,244653000
+Uttar Pradesh|RLD,Uttar Pradesh,Hindi belt,RLD,nda,2,80,120,135,140,199812000,244653000
+Uttar Pradesh|AD(S),Uttar Pradesh,Hindi belt,AD(S),nda,1,80,120,135,140,199812000,244653000
+Uttar Pradesh|ASP(KR),Uttar Pradesh,Hindi belt,ASP(KR),other,1,80,120,135,140,199812000,244653000
+Uttarakhand|BJP,Uttarakhand,Hindi belt,BJP,nda,5,5,8,7,7,10086000,12097000
+West Bengal|AITC,West Bengal,East,AITC,india,29,42,63,62,58,91276000,100849000
+West Bengal|BJP,West Bengal,East,BJP,nda,12,42,63,62,58,91276000,100849000
+West Bengal|INC,West Bengal,East,INC,india,1,42,63,62,58,91276000,100849000

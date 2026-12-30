@@ -1,0 +1,97 @@
+state,party,party_full,bloc,seats,source,source_sha256
+Andaman and Nicobar Islands,BJP,Bharatiya Janata Party,nda,1,S02,630815aaf101c77f
+Andhra Pradesh,TDP,Telugu Desam Party,nda,16,S02,630815aaf101c77f
+Andhra Pradesh,YSRCP,YSR Congress Party,other,4,S02,630815aaf101c77f
+Andhra Pradesh,BJP,Bharatiya Janata Party,nda,3,S02,630815aaf101c77f
+Andhra Pradesh,JSP,Jana Sena Party,nda,2,S02,630815aaf101c77f
+Arunachal Pradesh,BJP,Bharatiya Janata Party,nda,2,S02,630815aaf101c77f
+Assam,BJP,Bharatiya Janata Party,nda,9,S02,630815aaf101c77f
+Assam,INC,Indian National Congress,india,3,S02,630815aaf101c77f
+Assam,AGP,Asom Gana Parishad,nda,1,S02,630815aaf101c77f
+Assam,UPPL,United People's Party Liberal,nda,1,S02,630815aaf101c77f
+Bihar,BJP,Bharatiya Janata Party,nda,12,S02,630815aaf101c77f
+Bihar,JD(U),Janata Dal (United),nda,12,S02,630815aaf101c77f
+Bihar,LJPRV,Lok Janshakti Party (Ram Vilas),nda,5,S02,630815aaf101c77f
+Bihar,RJD,Rashtriya Janata Dal,india,4,S02,630815aaf101c77f
+Bihar,INC,Indian National Congress,india,3,S02,630815aaf101c77f
+Bihar,CPI(ML)L,Communist Party of India (Marxist-Leninist) Liberation,india,2,S02,630815aaf101c77f
+Bihar,HAMS,Hindustani Awam Morcha,nda,1,S02,630815aaf101c77f
+Bihar,IND,Independent,other,1,S02,630815aaf101c77f
+Chandigarh,INC,Indian National Congress,india,1,S02,630815aaf101c77f
+Chhattisgarh,BJP,Bharatiya Janata Party,nda,10,S02,630815aaf101c77f
+Chhattisgarh,INC,Indian National Congress,india,1,S02,630815aaf101c77f
+Dadra and Nagar Haveli and Daman and Diu,BJP,Bharatiya Janata Party,nda,1,S02,630815aaf101c77f
+Dadra and Nagar Haveli and Daman and Diu,IND,Independent,other,1,S02,630815aaf101c77f
+Delhi,BJP,Bharatiya Janata Party,nda,7,S02,630815aaf101c77f
+Goa,BJP,Bharatiya Janata Party,nda,1,S02,630815aaf101c77f
+Goa,INC,Indian National Congress,india,1,S02,630815aaf101c77f
+Gujarat,BJP,Bharatiya Janata Party,nda,25,S02,630815aaf101c77f
+Gujarat,INC,Indian National Congress,india,1,S02,630815aaf101c77f
+Haryana,BJP,Bharatiya Janata Party,nda,5,S02,630815aaf101c77f
+Haryana,INC,Indian National Congress,india,5,S02,630815aaf101c77f
+Himachal Pradesh,BJP,Bharatiya Janata Party,nda,4,S02,630815aaf101c77f
+Jammu and Kashmir,BJP,Bharatiya Janata Party,nda,2,S02,630815aaf101c77f
+Jammu and Kashmir,JKN,Jammu and Kashmir National Conference,india,2,S02,630815aaf101c77f
+Jammu and Kashmir,IND,Independent,other,1,S02,630815aaf101c77f
+Jharkhand,BJP,Bharatiya Janata Party,nda,8,S02,630815aaf101c77f
+Jharkhand,JMM,Jharkhand Mukti Morcha,india,3,S02,630815aaf101c77f
+Jharkhand,INC,Indian National Congress,india,2,S02,630815aaf101c77f
+Jharkhand,AJSU,All Jharkhand Students Union,nda,1,S02,630815aaf101c77f
+Karnataka,BJP,Bharatiya Janata Party,nda,17,S02,630815aaf101c77f
+Karnataka,INC,Indian National Congress,india,9,S02,630815aaf101c77f
+Karnataka,JD(S),Janata Dal (Secular),nda,2,S02,630815aaf101c77f
+Kerala,INC,Indian National Congress,india,14,S02,630815aaf101c77f
+Kerala,IUML,Indian Union Muslim League,india,2,S02,630815aaf101c77f
+Kerala,BJP,Bharatiya Janata Party,nda,1,S02,630815aaf101c77f
+Kerala,CPI(M),Communist Party of India (Marxist),india,1,S02,630815aaf101c77f
+Kerala,KEC(M),Kerala Congress (M),india,1,S02,630815aaf101c77f
+Kerala,RSP,Revolutionary Socialist Party (India),india,1,S02,630815aaf101c77f
+Ladakh,IND,Independent,other,1,S02,630815aaf101c77f
+Lakshadweep,INC,Indian National Congress,india,1,S02,630815aaf101c77f
+Madhya Pradesh,BJP,Bharatiya Janata Party,nda,29,S02,630815aaf101c77f
+Maharashtra,INC,Indian National Congress,india,13,S02,630815aaf101c77f
+Maharashtra,BJP,Bharatiya Janata Party,nda,9,S02,630815aaf101c77f
+Maharashtra,SS(UBT),Shiv Sena (Uddhav Balasaheb Thackeray),india,9,S02,630815aaf101c77f
+Maharashtra,NCP(SP),Nationalist Congress Party - Sharadchandra Pawar,india,8,S02,630815aaf101c77f
+Maharashtra,SHS,Shiv Sena,nda,7,S02,630815aaf101c77f
+Maharashtra,IND,Independent,other,1,S02,630815aaf101c77f
+Maharashtra,NCP,Nationalist Congress Party,nda,1,S02,630815aaf101c77f
+Manipur,INC,Indian National Congress,india,2,S02,630815aaf101c77f
+Meghalaya,INC,Indian National Congress,india,1,S02,630815aaf101c77f
+Meghalaya,VPP,Voice of the People Party (Meghalaya),other,1,S02,630815aaf101c77f
+Mizoram,ZPM,Zoram People's Movement,other,1,S02,630815aaf101c77f
+Nagaland,INC,Indian National Congress,india,1,S02,630815aaf101c77f
+Odisha,BJP,Bharatiya Janata Party,nda,20,S02,630815aaf101c77f
+Odisha,INC,Indian National Congress,india,1,S02,630815aaf101c77f
+Puducherry,INC,Indian National Congress,india,1,S02,630815aaf101c77f
+Punjab,INC,Indian National Congress,india,7,S02,630815aaf101c77f
+Punjab,AAP,Aam Aadmi Party,india,3,S02,630815aaf101c77f
+Punjab,IND,Independent,other,2,S02,630815aaf101c77f
+Punjab,SAD,Shiromani Akali Dal,other,1,S02,630815aaf101c77f
+Rajasthan,BJP,Bharatiya Janata Party,nda,14,S02,630815aaf101c77f
+Rajasthan,INC,Indian National Congress,india,8,S02,630815aaf101c77f
+Rajasthan,BAP,Bharat Adivasi Party,india,1,S02,630815aaf101c77f
+Rajasthan,CPI(M),Communist Party of India (Marxist),india,1,S02,630815aaf101c77f
+Rajasthan,RLTP,Rashtriya Loktantrik Party,india,1,S02,630815aaf101c77f
+Sikkim,SKM,Sikkim Krantikari Morcha,nda,1,S02,630815aaf101c77f
+Tamil Nadu,DMK,Dravida Munnetra Kazhagam,india,22,S02,630815aaf101c77f
+Tamil Nadu,INC,Indian National Congress,india,9,S02,630815aaf101c77f
+Tamil Nadu,CPI,Communist Party of India,india,2,S02,630815aaf101c77f
+Tamil Nadu,CPI(M),Communist Party of India (Marxist),india,2,S02,630815aaf101c77f
+Tamil Nadu,VCK,Viduthalai Chiruthaigal Katchi,india,2,S02,630815aaf101c77f
+Tamil Nadu,IUML,Indian Union Muslim League,india,1,S02,630815aaf101c77f
+Tamil Nadu,MDMK,Marumalarchi Dravida Munnetra Kazhagam,india,1,S02,630815aaf101c77f
+Telangana,BJP,Bharatiya Janata Party,nda,8,S02,630815aaf101c77f
+Telangana,INC,Indian National Congress,india,8,S02,630815aaf101c77f
+Telangana,AIMIM,All India Majlis-e-Ittehadul Muslimeen,other,1,S02,630815aaf101c77f
+Tripura,BJP,Bharatiya Janata Party,nda,2,S02,630815aaf101c77f
+Uttar Pradesh,SP,Samajwadi Party,india,37,S02,630815aaf101c77f
+Uttar Pradesh,BJP,Bharatiya Janata Party,nda,33,S02,630815aaf101c77f
+Uttar Pradesh,INC,Indian National Congress,india,6,S02,630815aaf101c77f
+Uttar Pradesh,RLD,Rashtriya Lok Dal,nda,2,S02,630815aaf101c77f
+Uttar Pradesh,AD(S),Apna Dal (Sonelal),nda,1,S02,630815aaf101c77f
+Uttar Pradesh,ASP(KR),Azad Samaj Party (Kanshi Ram),other,1,S02,630815aaf101c77f
+Uttarakhand,BJP,Bharatiya Janata Party,nda,5,S02,630815aaf101c77f
+West Bengal,AITC,All India Trinamool Congress,india,29,S02,630815aaf101c77f
+West Bengal,BJP,Bharatiya Janata Party,nda,12,S02,630815aaf101c77f
+West Bengal,INC,Indian National Congress,india,1,S02,630815aaf101c77f

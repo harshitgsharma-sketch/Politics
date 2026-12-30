@@ -11,6 +11,8 @@
    C6 states.csv 2026 ruling bloc vs the 2026 snapshot in state_history.csv
    C7 assembly.csv incumbent_returned vs the previous winner in the same state
    C8 data/elections/state_assembly_2004_2026.csv: every row traced to a Wikipedia article + hash; overlap with assembly.csv
+   C9 delimitation_sim.csv: 2024 party seats sum to the audited bloc table, seat maps match the Delimitation Order / bill
+      and each 824-seat map sums to 824
 Usage: .venv/bin/python tools/audit_provenance.py [--no-write]   (exit code 1 if any check FAILS)
    --no-write prints the report without rewriting research/results/provenance_audit.txt or dashboard/data/provenance.json
    Without data/cache/wiki/ (e.g. in CI) the infobox checks read data/provenance/wiki_infoboxes.json instead.
@@ -55,10 +57,10 @@ ROWKEY = {"assembly.csv": "key", "lok_sabha.csv": "year", "gdp.csv": "label", "c
           "state_history.csv": "state", "outlook.json": "id", "scenarios.json": "id", "events.json": "title",
           "findings.csv": "id", "media_channels.csv": "key", "interview_openers.csv": "video_id", "attention_votes.csv": "key",
           "exit_polls.csv": "election", "forecast_benchmark.csv": "election", "up_swing.csv": "swing_pp", "delimitation.csv": "state",
-          "cash_transfers.csv": "key", "provenance_status.csv": "file", "media_tracker.csv": "key"}
+          "cash_transfers.csv": "key", "provenance_status.csv": "file", "media_tracker.csv": "key", "delimitation_sim.csv": "key"}
 TEXT_ONLY = {"why", "watch", "story", "needs", "means", "detail", "evidence", "claim", "title", "question", "name",
              "event", "figure", "state", "key", "id", "label", "fiscal_year", "video_id", "who",
-             "idea", "verdict", "tone", "key_result", "first_q_summary", "guest", "file"}
+             "idea", "verdict", "tone", "key_result", "first_q_summary", "guest", "file", "party"}
 
 
 def cells():
@@ -317,6 +319,32 @@ if SA_FILE.exists():
 else:
     warn("C8", "dataset not built yet")
 say("")
+
+DS_FILE = DD / "delimitation_sim.csv"
+if DS_FILE.exists():
+    say("C9 delimitation_sim.csv: 2024 party seats and the four seat maps")
+    DS = pd.read_csv(DS_FILE)
+    REF = S24.set_index("state")
+    POPF = pd.read_csv(ROOT / "data/delimitation/state_population.csv", encoding="utf-8-sig").set_index("state")
+    n_ok = 0
+    for st, g in DS.groupby("state"):
+        b = g.groupby("bloc").seats_2024.sum()
+        r = REF.loc[st]
+        ok = (g.seats_2024.sum() == r.total_seats and b.get("nda", 0) == r.nda_seats and b.get("india", 0) == r.india_seats
+              and b.get("other", 0) == r.other_seats and (g.ls_seats_now == POPF.loc[st].ls_seats_now).all()
+              and (g.bill == POPF.loc[st].ls_seats_bill).all())
+        for fld in ["seats_2024", "ls_seats_now", "bill"]:
+            for k in g.key:
+                mark("delimitation_sim.csv", k, fld, ok)
+        n_ok += ok
+        if not ok:
+            fail("C9", f"{st}: party seats or seat maps disagree with ls2024_by_state.csv / state_population.csv")
+    one = DS.drop_duplicates("state")
+    for m in ["bill", "hh2011", "hh2027"]:
+        if one[m].sum() != 824:
+            fail("C9", f"{m} sums to {one[m].sum()}, not 824")
+    say(f"  {n_ok}/{DS.state.nunique()} states agree; maps sum to " + ", ".join(f"{m} {one[m].sum()}" for m in ["ls_seats_now", "bill", "hh2011", "hh2027"]))
+    say("")
 
 # ------------------------------------------------------------------ summary + page file
 COV["check"] = [checked.get((f, k, fld), "") for f, k, fld in zip(COV.file, COV.key, COV.field)]

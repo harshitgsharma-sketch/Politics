@@ -2,6 +2,11 @@
 
 Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md), which were written before any test. Deviations from the plan are in that file's change log. Each result links to the script that produces it and the output file it writes; every number below can be regenerated with `.venv/bin/python <script>`.
 
+**Read this first.** These are the results of tests written down before they were run; the method comes before the verdict.
+- One coder (Claude) coded the titles and interview openers. A second-coder study is set up (`research/coding/second_coder/`), but no second codes exist yet.
+- Channel inventories are relevance-ranked search results, not every upload.
+- "Not supported" means the data did not show the effect, not that the effect is absent.
+
 **Scorecard**
 
 | # | Idea | Hypothesis | Verdict |
@@ -29,6 +34,7 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 | 9 | Provenance | 100% of values sourced | **Met**: 1,114 values; 286 cross-checked, 0 failures |
 | 10 | Weekly pulse | operational | see `tools/weekly_pulse.md` |
 | 11 | Media tracker (2026-12-30) | H15a English vs Hindi sibling differ; H15b stable by month; H15c continuous with the 800-title sample | **H15a not supported; H15b holds (1 of 9 rejects); H15c holds for 4 of 5** (Ravish misses, partly coder drift) |
+| 12 | Economic voting (2026-12-30) | H16a-c rain, growth, inflation raise or lower incumbent return | **Not supported** (all Holm p = 1.0; BJP/NDA incumbency still matters) |
 
 ---
 
@@ -84,11 +90,11 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 
 - **H4a: not supported.** 11/27 = 41% [25%, 59%] of first questions are adversarial (binomial vs 50%: p = 0.44). The **teaser montages** before the welcome are almost always adversarial, and that is likely where the channel's "tough on everyone" reputation comes from. The first real question is as often biographical (Gadkari, Jaishankar, Gehlot, Mehbooba) or logistical.
 - **H4b: inconclusive.** NDA guests got adversarial openers 4/9 (44%), INDIA/other guests 7/18 (39%); Fisher p = 1.0. The 90% CI for the difference is [−28, +39] pp, so equivalence within ±20 pp is **not shown** (TOST p = 0.24). There is no sign of favouring one side, but 27 interviews cannot prove evenness.
-- **H4c: not supported.** 5/27 = 19% target the guest's headline controversy: Tejashwi (land-for-jobs), Selja (Hooda rift), Owaisi 2022 (B-team), Pappu 2024 and Chirag 2021. None of the six BJP guests got a headline-controversy opener; 1 of 6 got an adversarial one, against 10 of 21 others (exploratory, Fisher p = 0.35).
+- **H4c: not supported.** 5/27 = 19% target the guest's headline controversy: Tejashwi (land-for-jobs), Selja (Hooda rift), Owaisi 2022 (B-team), Pappu Yadav 2024 and Chirag Paswan 2021. None of the six BJP guests got a headline-controversy opener; 1 of 6 got an adversarial one, against 10 of 21 others (exploratory, Fisher p = 0.35).
 - Caveats:
   - one coder;
   - guest selection (who agrees to sit down);
-  - two Kanhaiya interviews and two Owaisi, Pappu and Chirag interviews each weigh the sample.
+  - two Kanhaiya interviews and two Owaisi, Pappu Yadav and Chirag Paswan interviews each weigh the sample.
 
 ## 5. UP 2027
 
@@ -142,6 +148,16 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 - **H15b, month-to-month stability: holds for 8 of 9 testable channels.** Puthiya Thalaimurai is the exception (p = 0.02, two critical titles in July, none later). With ten tests, one hit at p < 0.05 is about what chance gives.
 - **H15c, continuity with the 800-title sample: four of five Hindi channels inside, Ravish Kumar outside** (21% vs 49%). Part of the gap is timing, since his critical share was already lower from August. Part is coder drift: on 73 videos coded twice, the second coding was stricter (κ 0.72; change log 16). Treat the tracker's levels as one coding's levels; the owner's second coding (section 14) is the check.
 - Channel ownership is in `knowledge/channels/tracker_channels.md`. It is noted for context, not as an explanation that was tested.
+
+## 12. Economic voting (section 16)
+
+`analysis/economic_voting.py` → `results/economic_voting_summary.txt`. The outcome is whether the incumbent government was returned, across 130 state elections from 2004 to 2026 (52% were).
+- **H16a rain: not supported.** A drier pre-election monsoon does not lower incumbent return. Within polling year r = +0.04 (one-sided p = 0.34, n = 128): +2 points of return probability per SD of rain [−7, +11]. This matches CURIOSITY-LAB's monsoon chain, which found nothing for sitting MPs (r = −0.02). Cole, Healy & Werker's 1977–1999 result for state assemblies does not show up in 2004–2026.
+- **H16b growth: not supported.** Nominal GSDP growth relative to the same year's state median, in the last full financial year before the poll: r = +0.01 (p = 0.46, n = 63, polls 2013–2024 only).
+- **H16c inflation: not supported.** National CPI inflation in the year before the poll has the wrong sign (r = +0.06). With about 20 distinct years, this test has little power.
+- H16d (extreme rain either way, secondary): r = +0.14 in the direction opposite to the prediction, two-sided p = 0.17.
+- **BJP/NDA incumbency is again the strongest predictor** (logit coefficient +1.3 [0.2, 2.4] with all three exposures in the model, n = 65), as in H7.
+- Caveats: rain is two reanalysis points per state; GSDP is revised and nominal; state-level inflation was not available. An earlier run with 18 polling dates missing gave the same verdicts (change log 18).
 
 ## What would change these conclusions
 

@@ -22,6 +22,8 @@ jobs:
         run: pip install -r requirements-dev.txt
       - name: Provenance audit (no network; reads the committed infobox extract)
         run: python tools/audit_provenance.py --no-write
+      - name: Wording check (loaded language, party parity)
+        run: python tools/wording_check.py
       - name: Score the forecast ledger
         run: python tools/score_forecasts.py
       - name: Tests (fixtures only, no network)

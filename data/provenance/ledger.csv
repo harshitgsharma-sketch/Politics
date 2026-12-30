@@ -26,3 +26,10 @@ cash_transfers.csv,incumbent_returned,*,S15,compiled,Joined from data/elections/
 cash_transfers.csv,*,*,S12,compiled,From data/welfare/women_cash_transfers.csv
 provenance_status.csv,*,*,S14,compiled,
 media_tracker.csv,*,*,S12,compiled,"From research/coding/tracker/ (blind codes, one coder) via tools/media_tracker.py series; titles from YouTube channel search inventories"
+delimitation_sim.csv,*,*,S12,compiled,Built by tools/build_dashboard_data.py (section 7b) for dashboard/delimitation.html
+delimitation_sim.csv,seats_2024,*,S02,compiled,"2024 winners by constituency (tools/parse_ls2024_parties.py); the audit (C9) checks state and bloc totals against data/delimitation/ls2024_by_state.csv"
+delimitation_sim.csv,ls_seats_now,*,S10,compiled,Delimitation Order 2008; the audit (C9) checks it against data/delimitation/state_population.csv
+delimitation_sim.csv,bill,*,S10,compiled,"Current seats x1.5 rounded up (132nd Amendment Bill 2026, research/00_research_log.md)"
+delimitation_sim.csv,pop_2011,*,S12,compiled,Census 2011 (data/delimitation/state_population.csv)
+delimitation_sim.csv,pop_2027,*,S12,estimate,Geometric interpolation of the NCP 2020 Table 21 projections for 2026 and 2031
+delimitation_sim.csv,hh2027,*,S12,estimate,Huntington-Hill apportionment of 824 seats on the interpolated 2027 population
