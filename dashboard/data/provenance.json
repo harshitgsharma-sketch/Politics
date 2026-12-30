@@ -51,13 +51,13 @@
   },
   {
    "file": "cash_transfers.csv",
-   "values": 270,
+   "values": 325,
    "sources": [
-    "S01",
-    "S12"
+    "S12",
+    "S15"
    ],
    "status": {
-    "compiled": 270
+    "compiled": 325
    },
    "cross_checked": 0,
    "check_failures": 0

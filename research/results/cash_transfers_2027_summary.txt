@@ -1,0 +1,26 @@
+H7, 2027 ROUND AND EXPANDED SAMPLE (pre-registered in research/01_hypotheses.md section 13)
+
+H7a robustness re-run on every 2016-2026 state election with an incumbent government: n = 65
+  scheme in force                              returned  9/14 = 64%  (95% CI 39%-84%)
+  no scheme in force                           returned 21/51 = 41%  (95% CI 29%-55%)
+  Fisher exact: odds ratio 2.57, p = 0.143  (original 54-election result, which stands: OR 1.5, p = 0.75)
+
+H7-27c(i) falsification: announced but unpaid schemes vs no scheme
+  announced, unpaid at polling                 returned  0/ 1 = 0%  (95% CI 0%-79%)
+  (one case; a pattern needs more)
+
+H7-27a fresh scheme (first paid <= 12 months before polling) vs no scheme, 2016-2026 part of the pooled sample:
+  fresh scheme                                 returned  5/ 7 = 71%  (95% CI 36%-92%)
+  no scheme, none announced                    returned 21/50 = 42%  (95% CI 29%-56%)
+  Fisher one-sided p = 0.145 (not the confirmatory test: these cases were seen when H7d was proposed)
+
+2027 cases, coded on 2026-12-30 before any polling day:
+  Uttar Pradesh    BJP-led NDA  CM Kamal Yojana (Mukhyamantri Karmasheel Atmanirbhar fresh  (confidence medium)
+  Punjab           AAP          Mukh Mantri Mawan Dheeyan Satkar Yojana              fresh  (confidence low)
+  Uttarakhand      BJP          Beni-Bhuli Yojana                                    fresh  (confidence low)
+  Goa              BJP          Griha Aadhar                                         old  (confidence medium)
+  Manipur          PR           WE Manipur (seed grant to SHG women)                 excluded (no incumbent govt)  (confidence low)
+  Gujarat          BJP          -                                                    to code  (confidence nan)
+  Himachal Pradesh INC          -                                                    to code  (confidence nan)
+
+H7-27a/b confirmatory test: awaiting 2027 results (add the 2027 rows to data/elections/state_assembly_2004_2026.csv).

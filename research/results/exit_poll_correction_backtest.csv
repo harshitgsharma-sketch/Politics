@@ -1,0 +1,112 @@
+election,pollster,alliance,actual,raw_hit,corr_hit,raw_err_pct,corr_err_pct
+2024 Indian general election,ABP News-CVoter,NDA,293,False,True,13.812154696132596,20.756599140577038
+2024 Indian general election,Agni News Services,INDIA,234,False,True,5.524861878453039,12.469306322897479
+2024 Indian general election,DB Live,INDIA,234,False,True,7.550644567219153,14.495089011663593
+2024 Indian general election,Dainik Bhaskar,NDA,293,True,True,4.23572744014733,11.381556510469956
+2024 Indian general election,India News-Dynamics,NDA,293,False,True,14.3646408839779,21.30908532842234
+2024 Indian general election,India TV-CNX,NDA,293,False,True,17.12707182320442,24.071516267648864
+2024 Indian general election,India Today-Axis My India,NDA,293,False,True,16.206261510128915,23.150705954573354
+2024 Indian general election,NDTV-Jan Ki Baat,NDA,293,False,True,15.469613259668508,22.41405770411295
+2024 Indian general election,News Nation,NDA,293,False,True,12.338858195211786,19.283302639656227
+2024 Indian general election,News18-CNBC TV18,NDA,293,False,True,12.707182320441989,19.65162676488643
+2024 Indian general election,Pratik-Classifiction,NDA,293,False,True,5.156537753222836,1.7879066912216048
+2024 Indian general election,Republic TV-Matrize,NDA,293,False,True,12.338858195211786,19.283302639656227
+2024 Indian general election,Republic TV-PMarq,NDA,293,False,True,12.154696132596685,19.099140577041126
+2024 Indian general election,TV9 Bharatvarsh-People's Insight-Polstrat,NDA,293,False,True,9.760589318600369,16.70503376304481
+2024 Indian general election,Times Now-ETG,NDA,293,False,True,11.970534069981584,18.914978514426025
+2024 Haryana Legislative Assembly election,DHRUV,INDIA,37,False,False,22.22222222222222,27.77777777777778
+2024 Haryana Legislative Assembly election,Dainik Bhaskar,INDIA,37,False,True,13.333333333333334,2.2648523293090506
+2024 Haryana Legislative Assembly election,India Today - CVoter,INDIA,37,False,False,18.88888888888889,24.444444444444443
+2024 Haryana Legislative Assembly election,Matrize,INDIA,37,False,False,23.88888888888889,38.888888888888886
+2024 Haryana Legislative Assembly election,People's Insight,BJP,48,False,True,5.555555555555555,5.089285714285717
+2024 Haryana Legislative Assembly election,Politique Marquer,INDIA,37,False,False,21.11111111111111,26.666666666666668
+2024 Haryana Legislative Assembly election,South First - People's Pulse,INDIA,37,False,False,20.0,25.555555555555557
+2024 Jammu and Kashmir Legislative Assembly election,Axis My India,JKNC+,49,False,True,10.0,3.6507936507936494
+2024 Jammu and Kashmir Legislative Assembly election,Gulistan News,JKNC+,49,False,True,17.22222222222222,14.753086419753087
+2024 Jammu and Kashmir Legislative Assembly election,India Today - CVoter,JKNC+,49,False,True,5.555555555555555,3.08641975308642
+2024 Jammu and Kashmir Legislative Assembly election,South First - People's Pulse,JKNC+,49,True,True,1.1111111111111112,1.3580246913580238
+2024 Maharashtra Legislative Assembly election,Axis My India,Mahayuti,235,False,True,15.972222222222221,9.623015873015877
+2024 Maharashtra Legislative Assembly election,CNX Exit Poll,Mahayuti,235,False,True,22.743055555555557,22.956730769230766
+2024 Maharashtra Legislative Assembly election,Dainik Bhaskar,MVA,50,False,True,32.11805555555556,23.333525168815225
+2024 Maharashtra Legislative Assembly election,Electoral Edge,MVA,50,False,False,34.72222222222222,34.50854700854701
+2024 Maharashtra Legislative Assembly election,JVC,Mahayuti,235,False,False,26.5625,26.776175213675213
+2024 Maharashtra Legislative Assembly election,KK Survey and strategies,Mahayuti,235,False,True,3.4722222222222223,3.6858974358974357
+2024 Maharashtra Legislative Assembly election,Lokshahi-Marathi Rudra,Mahayuti,235,False,False,27.77777777777778,27.991452991452988
+2024 Maharashtra Legislative Assembly election,Matrize,Mahayuti,235,False,True,26.041666666666668,18.105158730158728
+2024 Maharashtra Legislative Assembly election,P-MARQ,Mahayuti,235,False,False,28.819444444444443,29.033119658119656
+2024 Maharashtra Legislative Assembly election,People's Insight,Mahayuti,235,False,True,7.638888888888889,14.702380952380956
+2024 Maharashtra Legislative Assembly election,People's Pulse,Mahayuti,235,False,False,17.36111111111111,45.73243114909783
+2024 Maharashtra Legislative Assembly election,Poll Diary,Mahayuti,235,False,False,28.125,28.338675213675213
+2024 Maharashtra Legislative Assembly election,Today's Chanakya,Mahayuti,235,False,True,20.833333333333332,22.976190476190478
+2024 Jharkhand Legislative Assembly election,Axis My India,MGB,56,True,True,2.4691358024691357,7.530864197530866
+2024 Jharkhand Legislative Assembly election,Chanakya Strategies,NDA,24,False,False,29.012345679012345,47.03955656336609
+2024 Jharkhand Legislative Assembly election,Dainik Bhaskar,NDA,24,False,True,17.901234567901234,9.116704181160902
+2024 Jharkhand Legislative Assembly election,Electoral Edge,MGB,56,False,True,17.28395061728395,11.927903962894758
+2024 Jharkhand Legislative Assembly election,Matrize,NDA,24,False,False,25.308641975308642,40.30864197530864
+2024 Jharkhand Legislative Assembly election,P Marq,MGB,56,False,True,17.28395061728395,11.927903962894758
+2024 Jharkhand Legislative Assembly election,People's Insight,NDA,24,False,True,22.22222222222222,23.26388888888889
+2024 Jharkhand Legislative Assembly election,People's Pulse,NDA,24,False,False,30.246913580246915,24.856193189526525
+2024 Jharkhand Legislative Assembly election,Times Now - JVC,NDA,24,False,False,22.22222222222222,27.578268876611414
+2025 Delhi Legislative Assembly election,Axis My India,NDA,48,True,True,2.857142857142857,12.857142857142858
+2025 Delhi Legislative Assembly election,CNX,NDA,48,False,True,10.0,12.970679012345679
+2025 Delhi Legislative Assembly election,Chanakya Strategies,NDA,48,False,True,9.285714285714286,8.741496598639458
+2025 Delhi Legislative Assembly election,DV Research,NDA,48,False,True,11.428571428571429,8.45789241622575
+2025 Delhi Legislative Assembly election,JVC,NDA,48,False,True,8.571428571428571,5.600749559082893
+2025 Delhi Legislative Assembly election,Matrize,NDA,48,False,True,15.0,7.0634920634920615
+2025 Delhi Legislative Assembly election,Mind Brink,NDA,48,True,True,2.142857142857143,0.8278218694885352
+2025 Delhi Legislative Assembly election,P-Marq,NDA,48,True,True,5.714285714285714,2.743606701940036
+2025 Delhi Legislative Assembly election,People's Insight,NDA,48,False,True,8.571428571428571,9.613095238095234
+2025 Delhi Legislative Assembly election,People's Pulse - Codemo,NDA,48,False,True,10.714285714285714,13.684964726631392
+2025 Delhi Legislative Assembly election,Poll Diary,NDA,48,True,True,2.857142857142857,0.11353615520282087
+2025 Delhi Legislative Assembly election,SAS Group,NDA,48,False,True,12.142857142857142,9.172178130511465
+2025 Delhi Legislative Assembly election,Superbo-Poll,NDA,48,False,True,10.714285714285714,7.7436067019400365
+2025 Delhi Legislative Assembly election,Today's Chanakya,NDA,48,True,True,4.285714285714286,14.70238095238095
+2025 Delhi Legislative Assembly election,Weepreside,NDA,48,True,True,1.4285714285714286,4.399250440917107
+2025 Bihar Legislative Assembly election,Axis My India,NDA,202,False,True,29.218106995884774,22.86890064667843
+2025 Bihar Legislative Assembly election,Chanakya Strategies,NDA,202,False,True,27.983539094650205,18.69782480893592
+2025 Bihar Legislative Assembly election,DV Research,NDA,202,False,False,23.662551440329217,24.089901867679647
+2025 Bihar Legislative Assembly election,Dainik Bhaskar,NDA,202,False,False,20.37037037037037,35.98765432098765
+2025 Bihar Legislative Assembly election,IANS-Matrize,NDA,202,False,True,18.51851851851852,18.94586894586895
+2025 Bihar Legislative Assembly election,JVC Poll,NDA,202,False,False,24.48559670781893,24.912947135169357
+2025 Bihar Legislative Assembly election,P-Marq,NDA,202,False,True,20.5761316872428,21.00348211459323
+2025 Bihar Legislative Assembly election,People's Insight,NDA,202,False,False,25.308641975308642,32.3721340388007
+2025 Bihar Legislative Assembly election,Peoples Pulse,NDA,202,False,True,23.045267489711936,23.47261791706236
+2025 Bihar Legislative Assembly election,TIF Research,NDA,202,False,True,19.753086419753085,20.180436847103515
+2026 West Bengal Legislative Assembly election,Chanakya Strategies,BJP,208,False,True,18.027210884353742,8.741496598639452
+2026 West Bengal Legislative Assembly election,Matrize,BJP,208,False,True,18.537414965986393,10.600907029478455
+2026 West Bengal Legislative Assembly election,P-MARQ,BJP,208,False,True,15.476190476190476,13.170194003527339
+2026 West Bengal Legislative Assembly election,People's Pulse,AITC+,80,False,False,34.863945578231295,29.47322518751091
+2026 West Bengal Legislative Assembly election,Poll Diary,BJP,208,False,True,17.517006802721088,15.21101033005795
+2026 Tamil Nadu Legislative Assembly election,Agni News Agency,SPA,73,False,False,41.02564102564103,47.97008547008547
+2026 Tamil Nadu Legislative Assembly election,Axis My India,TVK,108,True,True,0.42735042735042733,10.42735042735043
+2026 Tamil Nadu Legislative Assembly election,Chanakya Strategies,SPA,73,False,False,33.97435897435897,52.00156985871273
+2026 Tamil Nadu Legislative Assembly election,JVC,AIADMK+,53,False,False,36.111111111111114,43.05555555555556
+2026 Tamil Nadu Legislative Assembly election,Kamakhya Analytics,SPA,73,False,True,5.769230769230769,12.713675213675213
+2026 Tamil Nadu Legislative Assembly election,Matrize,SPA,73,False,False,23.076923076923077,38.07692307692308
+2026 Tamil Nadu Legislative Assembly election,Minnambalam,SPA,73,False,False,35.042735042735046,41.98717948717949
+2026 Tamil Nadu Legislative Assembly election,P Marq,SPA,73,False,False,26.495726495726494,33.44017094017094
+2026 Tamil Nadu Legislative Assembly election,People Insight,SPA,73,False,False,24.786324786324787,31.73076923076923
+2026 Tamil Nadu Legislative Assembly election,People's Pulse,SPA,73,False,True,26.495726495726494,19.229412562745896
+2026 Tamil Nadu Legislative Assembly election,Political Laboratory,SPA,73,False,False,27.564102564102566,34.50854700854701
+2026 Tamil Nadu Legislative Assembly election,Praja Poll,SPA,73,False,False,36.324786324786324,43.26923076923077
+2026 Tamil Nadu Legislative Assembly election,Spick Media,AIADMK+,53,False,False,30.982905982905983,37.927350427350426
+2026 Tamil Nadu Legislative Assembly election,Today's Chanakya,SPA,73,False,False,22.22222222222222,32.638888888888886
+2026 Tamil Nadu Legislative Assembly election,Vote Vibe,AIADMK+,53,False,False,28.205128205128204,35.14957264957265
+2026 Kerala Legislative Assembly election,Axis My India,UDF,102,False,True,10.0,3.650793650793653
+2026 Kerala Legislative Assembly election,Chanakya Strategies,UDF,102,False,True,18.571428571428573,9.285714285714286
+2026 Kerala Legislative Assembly election,Journo Mirror,UDF,102,False,True,21.071428571428573,21.498778998779002
+2026 Kerala Legislative Assembly election,Manorama News-CVoter,UDF,102,False,True,10.0,10.427350427350431
+2026 Kerala Legislative Assembly election,Matrize,UDF,102,False,True,21.071428571428573,13.134920634920633
+2026 Kerala Legislative Assembly election,P-Marq,UDF,102,False,True,19.285714285714285,19.713064713064718
+2026 Kerala Legislative Assembly election,People Insight,UDF,102,False,True,22.142857142857142,22.570207570207575
+2026 Kerala Legislative Assembly election,People's Pulse,UDF,102,False,False,15.714285714285714,44.08560575227242
+2026 Kerala Legislative Assembly election,Times Now-JVC,UDF,102,False,True,17.142857142857142,17.570207570207575
+2026 Kerala Legislative Assembly election,Today's Chanakya,UDF,102,False,False,23.571428571428573,25.714285714285715
+2026 Assam Legislative Assembly election,Axis My India,NDA,102,False,True,6.349206349206349,3.6507936507936463
+2026 Assam Legislative Assembly election,JVC,NDA,102,False,True,5.9523809523809526,4.8412698412698365
+2026 Assam Legislative Assembly election,Janmat,NDA,102,False,True,7.5396825396825395,6.428571428571424
+2026 Assam Legislative Assembly election,Matrize,NDA,102,False,True,7.936507936507937,7.063492063492068
+2026 Assam Legislative Assembly election,P-Marq,NDA,102,False,True,11.11111111111111,9.999999999999996
+2026 Assam Legislative Assembly election,Peoples Pulse,NDA,102,False,True,11.904761904761905,10.79365079365079
+2026 Assam Legislative Assembly election,Today's Chanakya,NDA,102,True,True,0.0,8.273809523809522
+2026 Assam Legislative Assembly election,Vote Vibe,NDA,102,False,True,5.555555555555555,4.44444444444444

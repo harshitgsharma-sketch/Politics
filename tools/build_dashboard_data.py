@@ -72,9 +72,10 @@ out(pd.read_csv(RES / "up_swing_curve.csv"), "up_swing.csv")
 D = pd.read_csv(RES / "delimitation_by_state.csv")[["state", "region", "ls_seats_now", "bill", "pop2026"]]
 out(D, "delimitation.csv")
 
-# 8. women's cash transfers joined to results
+# 8. women's cash transfers joined to results: every 2016-2026 state election (incumbency from data/elections/)
 W = pd.read_csv(ROOT / "data/welfare/women_cash_transfers.csv")
-S = pd.read_csv(DD / "assembly.csv")
+S = pd.read_csv(ROOT / "data/elections/state_assembly_2004_2026.csv").rename(columns={"incumbent_govt_returned": "incumbent_returned"})
+S = S[S.year >= 2016]
 W = W.merge(S[["year", "state", "incumbent_returned"]], on=["year", "state"], validate="1:1")
 W = W[W.incumbent_returned.isin(["yes", "no"])]
 W = W.assign(key=W.year.astype(str) + " " + W.state, scheme=W.in_force_before_poll.astype(int),

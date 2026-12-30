@@ -109,6 +109,7 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 - **H7a: not supported.** Incumbents with a women's cash scheme in force were returned 7/12 (58%), against 20/42 without one (48%); OR 1.5, p = 0.75.
 - The stronger predictor is a **BJP/NDA incumbent** (OR 4.0, p = 0.017). BJP incumbents with a scheme were returned 6/6, and non-BJP incumbents with one 1/6.
 - Exploratory: fresh schemes (≤ 12 months before the poll) 5/7, against old schemes 2/5. This is not significant; it is a hypothesis for 2027.
+- **2027 round (section 13, coded 2026-12-30 before polling).** Fresh schemes in UP, Punjab and Uttarakhand; Goa's is old; Manipur is excluded (President's rule). The confirmatory test waits for the results. Robustness on all 65 elections 2016-2026 with an incumbent government: scheme in force 9/14 (64%) vs none 21/51 (41%), OR 2.6, p = 0.14. Still not significant; the original 54-election result stands.
 
 ## 8. Attention vs votes
 
@@ -125,6 +126,12 @@ Run on 2026-12-14 against the hypotheses in [01_hypotheses.md](01_hypotheses.md)
 - It cross-checks 286 of them against independent material in the repo (Wikipedia/ECI infoboxes, the Delimitation Order, the forecast ledger, the calls ledger): 264 pass and 4 are explained. Odisha 2019 and Bengal 2021 count results-day seats before deferred polls; Nagaland 2023 and Arunachal 2024 had seats won unopposed. The remaining 18 are alliance totals the infoboxes don't list. **0 fail.**
 - The audit caught one real error. `calls.csv` still showed the Yogi call as "open" after the ledger resolved it; this has been fixed.
 - Still unverified: GDP (MoSPI), the calendar, the events timeline and CM names (359 values). Labelling these is the point of the layer: the page can now say which numbers are checked.
+
+## 10. 2027 forecasts and exit-poll night
+
+- **Locked 2026-12-30** (`analysis/forecast_2027.py`, nine rows in `knowledge/forecasts.csv`, hashed in `knowledge/forecasts.lock`). UP: P(NDA majority) 0.39, P(SP+INC majority) 0.58, NDA median 185 seats with a very wide 80% interval (107-318), because the 2022 assembly and 2024 Lok Sabha baselines disagree by 115 seats. Punjab AAP majority 0.77, Uttarakhand BJP 0.48, Goa BJP 0.33, Manipur BJP 0.33.
+- The models use only past results and a historical anti-incumbency swing (median -7 pp margin change over 86 elections). They carry no polls and, outside UP, no 2024 signal; that is why the Punjab model (0.77) sits far above the judgement forecast (0.35).
+- **Exit-poll correction R1: not validated.** In a leave-one-election-out backtest over 11 elections the corrected 80% ranges covered 69% of outcomes (raw ranges 10%), but the corrected poll of polls beat the raw one in only 6 of 11 elections (7 needed). Exit polls in India miss by about a fifth of the House either way; a bias correction does not fix that.
 
 ## What would change these conclusions
 

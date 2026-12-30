@@ -1,0 +1,22 @@
+EXIT-POLL CORRECTION R1: leave-one-election-out backtest (pre-registered, research/01_hypotheses.md section 12)
+  11 elections, 111 pollster leader projections
+H12a coverage of the leader's actual seats, per poll: raw range 10% (11/111), corrected 80% range 69% (77/111)
+     pre-registered bar: corrected >= 60% and above raw -> MET
+H12b poll-of-polls leader error (% of House): raw median 18.9, corrected median 19.3; corrected better in 6/11 elections (sign test p = 1.000)
+     pre-registered bar: better in >= 7 of 11 -> NOT MET
+  verdict: R1 NOT validated: exit-poll night must show raw and corrected side by side with a warning
+
+                                            election   leader  actual  raw_mid  corr_mid  raw_err_pct  corr_err_pct  corr_hit  b_used_pct  same_leader_raw
+                        2024 Indian general election      NDA     293    360.0     397.7         12.3          19.3      True         6.9             True
+          2024 Haryana Legislative Assembly election    INDIA      37     55.0      60.0         20.0          25.6     False         5.6             True
+2024 Jammu and Kashmir Legislative Assembly election    JKNC+      49     42.0      46.0          7.8           3.4      True         4.4             True
+      2024 Maharashtra Legislative Assembly election Mahayuti     235    160.0     157.9         26.0          26.8     False        -0.7             True
+        2024 Jharkhand Legislative Assembly election      NDA      24     42.0      42.8         22.2          23.3      True         1.0             True
+            2025 Delhi Legislative Assembly election      NDA      48     46.0      48.6          2.9           0.8      True         3.7             True
+            2025 Bihar Legislative Assembly election      NDA     202    145.2     145.7         23.4          23.2      True         0.2             True
+      2026 West Bengal Legislative Assembly election      BJP     208    155.0     169.3         18.0          13.2      True         4.9             True
+       2026 Tamil Nadu Legislative Assembly election      SPA      73    131.0     149.4         24.8          32.6     False         7.9             True
+           2026 Kerala Legislative Assembly election      UDF     102     75.5      75.9         18.9          18.6      True         0.3             True
+            2026 Assam Legislative Assembly election      NDA     102     93.2      96.2          6.9           4.6      True         2.3             True
+
+R1 fitted on all 11 elections (used on exit-poll night): pooled b = +2.9% of House; 80% half-width 25.1% of House; pollster-specific b: Axis My India +8.2, Chanakya Strategies +13.7, Dainik Bhaskar -13.3, JVC +7.3, Matrize +11.5, P-Marq +15.2, People's Insight -5.6, People's Pulse -26.5, Today's Chanakya +0.0
