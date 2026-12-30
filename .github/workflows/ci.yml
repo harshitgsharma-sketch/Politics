@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"  # the pinned wheels cover 3.9 (local .venv) to 3.12; 3.9 is not offered on ubuntu-latest
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: Install
+        run: pip install -r requirements-dev.txt
+      - name: Provenance audit (no network; reads the committed infobox extract)
+        run: python tools/audit_provenance.py --no-write
+      - name: Score the forecast ledger
+        run: python tools/score_forecasts.py
+      - name: Tests (fixtures only, no network)
+        run: python -m pytest -q

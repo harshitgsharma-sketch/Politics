@@ -1,0 +1,5 @@
+# Analysis environment (matches the local .venv on Python 3.9; CI runs 3.12, which these versions also support)
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+statsmodels==0.14.6

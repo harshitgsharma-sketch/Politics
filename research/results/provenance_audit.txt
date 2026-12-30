@@ -49,8 +49,23 @@ C7 incumbent_returned vs the previous winner in the same state (party label matc
   WARN C7: 2023 Madhya Pradesh: incumbent_returned=yes but winners 'INC' -> 'BJP'
   WARN C7: 2024 Maharashtra: incumbent_returned=yes but winners 'MVA government (BJP largest with 105)' -> 'BJP-led Mahayuti'
 
+C8 data/elections/state_assembly_2004_2026.csv: row-level provenance and overlap with assembly.csv
+  138/138 rows carry a source article, URL and content hash
+  WARN C8: 2016 Assam: assembly.csv winner_seats 86 (BJP-led NDA) is neither the largest party (BJP 60) nor the largest bloc (NDA 60)
+  WARN C8: 2016 Kerala: assembly.csv winner_seats 91 (LDF) is neither the largest party (CPI(M) 58) nor the largest bloc (LDF 58)
+  WARN C8: 2018 Karnataka: assembly.csv winner_seats 117 (INC-JD(S) coalition (BJP largest with 104)) is neither the largest party (BJP 104) nor the largest bloc (BJP 104)
+  WARN C8: 2019 Haryana: assembly.csv winner_seats 50 (BJP with JJP) is neither the largest party (BJP 40) nor the largest bloc (NDA 40)
+  WARN C8: 2019 Maharashtra: assembly.csv winner_seats 154 (MVA government (BJP largest with 105)) is neither the largest party (BJP 105) nor the largest bloc (NDA 161)
+  WARN C8: 2019 Odisha: assembly.csv winner_seats 112 (BJD) is neither the largest party (BJD 113) nor the largest bloc (BJD 113)
+  WARN C8: 2020 Bihar: assembly.csv winner_seats 125 (NDA) is neither the largest party (RJD 75) nor the largest bloc (NDA 117)
+  WARN C8: 2021 West Bengal: assembly.csv winner_seats 213 (TMC) is neither the largest party (TMC 215) nor the largest bloc (TMC+ 215)
+  WARN C8: 2024 Jammu and Kashmir: assembly.csv winner_seats 48 (NC-INC) is neither the largest party (JKNC 42) nor the largest bloc (INDIA 49)
+  WARN C8: 2024 Maharashtra: assembly.csv winner_seats 235 (BJP-led Mahayuti) is neither the largest party (BJP 132) nor the largest bloc (Mahayuti 230)
+  WARN C8: 2026 West Bengal: assembly.csv winner_seats 207 (BJP) is neither the largest party (BJP 208) nor the largest bloc (NDA 208)
+  44/55 overlapping rows agree with assembly.csv on house size and winner seats
+
 SUMMARY
   values cross-checked against an independent source: 286 (264 pass, 4 explained, 18 alliance totals unconfirmed, 0 fail)
   C7 WARNs are mid-term changes of government (Karnataka 2019, MP 2020, Maharashtra 2022): the 'incumbent' at the next
   poll was the party that took over mid-term, so incumbent_returned is correct; the check flags them for a human
-  FAIL 0  WARN 22
+  FAIL 0  WARN 33

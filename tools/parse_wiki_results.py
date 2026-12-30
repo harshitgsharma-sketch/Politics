@@ -31,7 +31,7 @@ ACNO = re.compile(r"^[|!]\s*(\d{1,3})\s*$")
 
 rows = []
 for chunk in re.split(r"\n\|-", table):
-    lines = [l.strip() for l in chunk.split("\n") if l.strip().startswith(("|", "!"))]
+    lines = [l.strip() for l in chunk.split("\n") if l.strip().startswith(("|", "!")) and l.strip() != "|}"]
     name_i = next((i for i, l in enumerate(lines) if AC.search(l)), None)
     if name_i is None:
         continue
