@@ -273,3 +273,8 @@ Every change below was made after the hypotheses were written; the reason is giv
       - The 800-title sample restricted to the same months gives 39% [27%, 53%], still above the tracker.
       - 73 videos fell into both samples and were coded blind twice by the same coder: gov agreement 93%, κ 0.72. Four went from −1 to 0, one from 0 to −1.
     - So part of the gap is coder drift: the second coding was stricter. Levels from the two codings should not be compared directly. Comparisons inside the tracker, which was coded in one pass, are unaffected.
+17. **Section 16 data decisions (before any economic variable was joined to an election outcome).**
+    - The rain points were written into `tools/fetch_econ.py` (not `analysis/economic_voting.py`) before the first fetch.
+    - Andhra Pradesh gets two series: undivided (CURIOSITY-LAB's Hyderabad and Ongole points) for polls before 2014, and Vijayawada and Ongole from 2014. Telangana gets Hyderabad and Warangal.
+    - GSDP growth uses the article's own growth table where it has a value, because it is more precise than growth computed from rounded levels; computed growth fills the gaps.
+    - Open-Meteo answered HTTP 429 after five of eight requests, so the remaining points are fetched one per request, waiting out the quota window.
