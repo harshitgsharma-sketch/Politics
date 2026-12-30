@@ -175,6 +175,53 @@ Coding uses official scheme orders and budget speeches where available, otherwis
 
 ---
 
+## 14. Second coder for titles and interview openers (pre-registered 2026-12-30, before any second code exists)
+
+**Why.** Every title and opener code so far comes from one coder (Claude). The only reliability figure is a test-retest by that same coder. A human second coder, blind to the first coder's codes, tests whether H2 and H4 depend on who codes.
+
+**Sample.**
+- *Titles:* 80 of the 800 coded titles, stratified as 8 per channel × period cell. Drawn by `research/coding/build_second_coder.py` with seed 2028 from `title_sample_key.csv` and frozen in `research/coding/second_coder_sample.csv` before the owner codes anything. The page shows only the code_id, the title and the codebook; channel, period and the first coder's codes stay hidden.
+- *Interviews:* every codable row of `interview_openers.csv` (27). The page gives only the YouTube link at the welcome timestamp and the guest's name; the first coder's summary and codes are not shown. The second coder watches the opener and codes `adversarial` and `damaging_issue` by the codebook. They may mark a row "can't code".
+
+**Agreement measures** (`analysis/second_coder.py`):
+- Cohen's κ with a 95% bootstrap CI (2,000 resamples, seed 2028) for gov, opp, topic, adversarial and damaging_issue;
+- percent agreement and a confusion table for each field.
+- **Bar:** κ ≥ 0.60 counts as acceptable. If gov κ < 0.60, every H2 stance claim is labelled "coder-dependent" in the findings. If adversarial κ < 0.60, H4a/H4b are labelled the same way.
+
+**Agreed codes and the re-runs.**
+- (a) *Agreed set:* the double-coded items where both coders agree. Disagreements are dropped, not adjudicated.
+- (b) *Owner substitution:* the second coder's codes replace the first coder's for the 80 titles and the 27 openers.
+- H2a (χ² across channels on gov, Cramér's V) and H2d (the Lallantop closest to the five-channel centroid, bootstrap share) are re-run on the 800 titles under (a) and (b).
+- H4a (adversarial share, binomial vs 50%) and H4b (NDA vs others, TOST ±20 points) are re-run on the openers under (a) and (b).
+- **A conclusion "changes"** if a verdict in the findings scorecard flips (supported ↔ not supported), or if H2d's Lallantop P(closest) falls below 50%.
+
+**Threats.** The second coder is the repo owner, not an independent stranger. 80 titles give wide κ intervals when stance codes are rare (most titles are `0`), so κ for gov is reported with its prevalence. Title language can reveal the channel (Ravish's English titles).
+
+## 15. Media stance tracker: ten channels, month by month (pre-registered 2026-12-30, before the new inventories were fetched)
+
+**Channels.**
+- The five Hindi channels above.
+- Three English siblings, chosen so that each pairs with a Hindi channel of the same group: India Today (@IndiaToday ↔ Aaj Tak), NDTV (@NDTV ↔ NDTV India), Republic World (@RepublicWorld ↔ Republic Bharat).
+- Two regional channels: ABP Sanjha (@ABPSanjha, Punjabi; Punjab polls in 2027) and Puthiya Thalaimurai (@PuthiyathalaimuraiTV, Tamil). Ownership is noted in `knowledge/` when reported.
+
+**Monthly inventory.** `tools/media_tracker.py inventory` runs the shared query list for each channel; the regional channels also get state queries listed in their `queries.txt`. Long-form rows that may fall in the tracked months are enriched with exact publish dates by `tools/enrich_watch.py`. A video belongs to a month by its exact `publish_date`, never by "N months ago".
+
+**Fixed-size coded sample.**
+- *Months:* 2026-07 to 2026-12 for the first release (December runs to 2026-12-30); one more month each month after.
+- *Draw:* n = 15 long-form political titles per channel-month, by seeded random draw (seed 2027). "Political" uses the `title_lexicon` filter for Hindi and English channels; for the two regional channels it is the query match alone, because the lexicon is Hindi and English.
+- If fewer than 15 are eligible, all are taken and the cell is flagged.
+- Titles are coded blind with the codebook, shuffled across channels and months.
+- *Codebook addendum for regional channels:* a non-NDA state government (e.g. AAP in Punjab) is coded on the opp scale only when the title casts it against the Centre. Otherwise its actions are coded on gov when it is the subject of praise or blame. The addendum is logged in the codebook.
+
+**Series.** For each channel-month: the government-critical share, the opposition-critical share and the mean slant (gov − opp) among titles not coded `non`, with Wilson 95% intervals. A cell with fewer than 8 political titles is shown but greyed out.
+
+**Tests (descriptive first; all two-sided, α = 0.05):**
+- **H15a (language siblings):** pooled over the six months, each English channel's government-critical share differs from its Hindi sibling's (Fisher exact per pair). No direction is predicted.
+- **H15b (stability):** a channel's government-critical share is homogeneous across months (χ² homogeneity across the six months, or Fisher–Freeman–Halton where expected counts < 5). Rejections are listed. With 15 titles a month this has power only for large swings.
+- **H15c (continuity check):** for the five Hindi channels, the pooled Jul–Dec 2026 government-critical share lies within the 95% interval of the same channel's Feb–Dec 2026 share in the 800-title sample. A miss suggests drift, or coder drift between the two codings.
+
+**Threats.** Search inventories are relevance-ranked, not a census of uploads; every channel gets the same queries, so the bias is shared but not removed. One coder (Claude) codes the tracker; section 14 measures how much that matters. Regional-language titles are coded by a non-native coder.
+
 ## Change log (post-registration)
 
 Every change below was made after the hypotheses were written; the reason is given so a reader can judge whether it helped the result.
