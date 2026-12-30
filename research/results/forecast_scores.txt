@@ -1,7 +1,8 @@
-FORECAST LEDGER as of 2026-12-30: 22 locked forecasts
-  resolved 0, open 22, overdue for resolution 0
-  next to resolve: uttar-pradesh-2027 (2027-04-30, p=0.65); punjab-2027 (2027-04-30, p=0.35); president-2027 (2027-08-15, p=0.9); gujarat-2027 (2028-01-31, p=0.9); karnataka-2028 (2028-06-30, p=0.35)
+FORECAST LEDGER as of 2026-12-30: 31 locked forecasts
+  resolved 0, open 31, overdue for resolution 0
+  next to resolve: uttar-pradesh-2027 (2027-04-30, p=0.65); uttarakhand-2027-bjp-majority-model (2027-04-30, p=0.48); punjab-2027-aap-majority-model (2027-04-30, p=0.77); goa-2027-bjp-majority-model (2027-04-30, p=0.33); manipur-2027-bjp-majority-model (2027-04-30, p=0.33)
   2029 scenarios: unresolved; a uniform 4-way guess would score 0.750 multi-category Brier
+  set up-2027-nda-seats: 4 bands, unresolved
 
 CHANNEL CALLS (knowledge/predictions.csv): 5 logged
   TheLallantop: hit 1, miss 2, open 2; hit rate 33% of 3 scored

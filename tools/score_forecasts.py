@@ -47,7 +47,8 @@ for r in over.itertuples():
     say(f"  OVERDUE {r.id}: '{r.question}' (resolve by {r.resolves_by}) - rule: {r.resolution_rule}")
 nxt = opn[opn.resolves_by >= today].sort_values("resolves_by").head(5)
 say("  next to resolve: " + "; ".join(f"{r.id} ({r.resolves_by}, p={r.p})" for r in nxt.itertuples()))
-binary = res[~res.id.str.startswith("scenario-")]
+SETS = F.notes.fillna("").str.extract(r"set=([\w-]+)")[0]
+binary = res[~res.id.str.startswith("scenario-") & SETS.loc[res.index].isna()]
 if len(binary):
     say(f"  binary: mean Brier {brier(binary.p, binary.outcome).mean():.3f}, mean log score {logscore(binary.p, binary.outcome).mean():.3f} (n={len(binary)})")
     bins = pd.cut(binary.p, [0, .2, .4, .6, .8, 1.0])
@@ -59,6 +60,12 @@ if sc.outcome.notna().all():
     say(f"  2029 scenarios multi-category Brier: {brier(sc.p, sc.outcome).sum():.3f} (uniform guess = 0.75)")
 else:
     say(f"  2029 scenarios: unresolved; a uniform 4-way guess would score 0.750 multi-category Brier")
+for name, g in F[SETS.notna()].groupby(SETS[SETS.notna()]):
+    assert abs(g.p.sum() - 1) < 1e-9, f"set {name}: probabilities must sum to 1"
+    if g.outcome.notna().all():
+        say(f"  set {name}: multi-category Brier {brier(g.p, g.outcome).sum():.3f} (uniform guess = {1 - 1 / len(g):.3f})")
+    else:
+        say(f"  set {name}: {len(g)} bands, unresolved")
 say("")
 
 # ------------------------------------------------------------------ B. channel calls
