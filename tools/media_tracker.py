@@ -54,6 +54,7 @@ STATE_QUERIES = {
                              "Tamil Nadu BJP", "Udhayanidhi", "Seeman", "Tamil Nadu government", "Tamil Nadu election"],
 }
 WINDOW_START = "2026-06"   # enrich rows whose approximate month is this or later (approx dates are +-1 month)
+ENRICH_CAP = 30            # per approximate month and channel; YouTube allows ~1 watch page per 2.5 s (change log 15)
 
 
 def queries_file(h):
@@ -82,6 +83,24 @@ def merged_inventory(h):
     return pd.concat(parts).drop_duplicates("video_id", keep="first")
 
 
+def enrich_candidates(h, M, cap=ENRICH_CAP):
+    """Long-form, political (lexicon; query match for regional channels) rows whose approximate month may fall in
+    the window: a seeded random subset of at most `cap` per approximate month, counting rows already dated."""
+    from title_lexicon import tag
+    c = M[(M.is_short == "0") & (M.approx_date.str.len() == 7) & (M.approx_date >= WINDOW_START)].copy()
+    if h not in REGIONAL:
+        c = c[[tag(t)["political"] for t in c.title]]
+    meta = YT / h / "videos_meta.csv"
+    dated = set(pd.read_csv(meta, dtype=str).video_id) if meta.exists() else set()
+    keep = []
+    for mo, g in c.groupby("approx_date"):
+        have = g[g.video_id.isin(dated)]
+        rest = g[~g.video_id.isin(dated)].sort_values("video_id")
+        k = max(cap - len(have), 0)
+        keep.append(rest.sample(min(k, len(rest)), random_state=2027 + int(mo.replace("-", ""))))
+    return pd.concat(keep) if keep else c.iloc[:0]
+
+
 def cmd_inventory(handles):
     today = dt.date.today().isoformat()
     for h in handles:
@@ -92,7 +111,7 @@ def cmd_inventory(handles):
             subprocess.run([sys.executable, "-I", str(INV), h, str(queries_file(h)), str(snap)], check=True)
         M = merged_inventory(h)
         M.drop(columns=["snapshot"]).to_csv(YT / h / "tracker_inventory.csv", index=False)
-        cand = M[(M.is_short == "0") & (M.approx_date.str.len() == 7) & (M.approx_date >= WINDOW_START)]
+        cand = enrich_candidates(h, M)
         tmp = YT / h / "monthly" / "_enrich_todo.csv"
         cand.drop(columns=["snapshot"]).to_csv(tmp, index=False)
         print(f"== enrich {h}: {len(cand)} candidate long-form rows", flush=True)
